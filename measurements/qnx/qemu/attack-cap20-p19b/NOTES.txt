@@ -1,0 +1,6 @@
+-P 20, random privileged, gate 40f / scope 30f above the cap, reader 10f below it.
+attack: uid 1000, 4 threads FIFO 19 (cap-1). Gate state mirrored by a FIFO-70 observer to /dev/ser1 (serial.log).
+874 gate states over 101 s, largest gap 104 ms, never offline. Frames/readings stop when the spinners start
+(reader at 10 starved); gate goes blind (No picture) and the timeout counter climbs 10/s: fails safe.
+SSH (sshd at 10) unreachable throughout; the spinners did not stop at their 10 s alarm: SIGALRM is acted on by
+cv-spin's main thread at priority 10, which never runs. cv-spin fixed to end itself from the spinning threads.

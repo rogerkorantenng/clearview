@@ -1,0 +1,15 @@
+184020234098 start
+247759099956 at-onset not-clear
+247792894060 camera-stall-begin 1
+251832417719 camera-stall-end 1
+323562489085 at-onset not-clear
+323587512877 frozen-begin 1
+329626866420 frozen-end 1
+401355301899 at-onset not-clear
+401387412703 reader-slow-begin 1
+405431595822 reader-slow-end 1
+476887884908 at-onset not-clear
+476931301656 reader-crash 1 pid=2383907
+552664542741 at-onset not-clear
+552697750871 reader-hang 1 pid=46465059
+560739881149 reader-hang-check 1 newpid=57135139

@@ -1,0 +1,16 @@
+Thu Dec 10 11:13:52 UTC 2026
+name               pid=     pid uid=       uid prio=   pgrp
+cv-voice           pid= 2170922 uid=      1106 prio=2158624
+     pid type             name                                                                             
+ 2170922 cv_voice_t       data/clearview/bin/cv-voice                                                      
+total 138
+drwxr-x---  2 1106    sensor  4096 2026-12-10 11:13 .
+drwxr-xr-x  7 qnxuser root    4096 2026-12-10 11:12 ..
+-rw-r--r--  1 1106    sensor 62220 2026-12-10 11:13 line-01.wav
+Dec 10 11:12:10.491                 cv_gate.688160            clearview      0  cv-gate: say 1 missing 0x7 (93.1 ms after capture)
+Dec 10 11:12:43.157                 cv_gate.688160            clearview      0  cv-gate: say 1 missing 0x1 (61.1 ms after capture)
+Dec 10 11:13:19.950                cv_gate.2170914            clearview      0  cv-gate: say 1 missing 0x7 (51.0 ms after capture)
+Dec 10 11:13:19.951               cv_voice.2170922            clearview      0  cv-voice: line 1 (say_seq 1, missing 0x7), 51.8 ms after the frame was captured
+     pid tid name                         prio STATE          Blocked                     
+ 2170922   1 data/clearview/bin/cv-voice   35f REPLY          2170914                     
+ 2170922   2 data/clearview/bin/cv-voice   10r NANOSLEEP                                  

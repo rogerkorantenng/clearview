@@ -1,0 +1,62 @@
+{
+ "0.90": {
+  "two_structures": {
+   "threshold": 0.77,
+   "val_sensitivity": 0.5,
+   "val_specificity": 0.9006211180124224,
+   "val_frames": 2853
+  },
+  "triangle": {
+   "threshold": 0.785,
+   "val_sensitivity": 0.595,
+   "val_specificity": 0.9001222992254383,
+   "val_frames": 2853
+  },
+  "plate": {
+   "threshold": 0.8200000000000001,
+   "val_sensitivity": 0.4223744292237443,
+   "val_specificity": 0.9026915113871635,
+   "val_frames": 2853
+  }
+ },
+ "0.95": {
+  "two_structures": {
+   "threshold": 0.875,
+   "val_sensitivity": 0.317351598173516,
+   "val_specificity": 0.9519668737060042,
+   "val_frames": 2853
+  },
+  "triangle": {
+   "threshold": 0.895,
+   "val_sensitivity": 0.4125,
+   "val_specificity": 0.9502649816551162,
+   "val_frames": 2853
+  },
+  "plate": {
+   "threshold": 0.9,
+   "val_sensitivity": 0.24429223744292236,
+   "val_specificity": 0.9511387163561077,
+   "val_frames": 2853
+  }
+ },
+ "0.98": {
+  "two_structures": {
+   "threshold": 0.9299999999999999,
+   "val_sensitivity": 0.15296803652968036,
+   "val_specificity": 0.9805383022774327,
+   "val_frames": 2853
+  },
+  "triangle": {
+   "threshold": 0.9650000000000001,
+   "val_sensitivity": 0.24,
+   "val_specificity": 0.9800244598450877,
+   "val_frames": 2853
+  },
+  "plate": {
+   "threshold": 0.9450000000000001,
+   "val_sensitivity": 0.12100456621004566,
+   "val_specificity": 0.9821946169772257,
+   "val_frames": 2853
+  }
+ }
+}

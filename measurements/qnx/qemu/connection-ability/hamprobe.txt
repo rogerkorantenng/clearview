@@ -1,0 +1,13 @@
+== on -T cv_reader_t -u 1102:521 cv-hamprobe no-such-entity
+uid 1102 gid 521
+ham_connect: Operation not permitted
+== on -T cv_reader_t -u 1102:1102 cv-hamprobe no-such-entity
+uid 1102 gid 1102
+ham_connect: Operation not permitted
+== on -T cv_ham_t -u 1104:521 cv-hamprobe no-such-entity
+uid 1104 gid 521
+ham_connect: ok
+ham_detach_name(no-such-entity): No such file or directory
+== reader-type kill of the broker:
+kill(15802410, 9) : Operation not permitted
+rc=1

@@ -1,0 +1,51 @@
+# fix r1 item 2: endpoints in /var/run/clearview, anonymous frame ring handed out per pid (shm_create_handle)
+# 2026-12-10T11:05:25Z, own VM, cap20 IFS, typed stack from boot hook
+
+## as root: the run directory and its files
+total 16
+drwxrwx--T  2 root sensor 4096 2026-12-10 11:04 .
+drwxr-xr-x  8 root root   4096 2026-12-10 11:04 ..
+-rw-r-----  1 1101 sensor    9 2026-12-10 11:04 gate.ep
+-rw-r-----  1 1104 sensor    9 2026-12-10 11:04 hb.ep
+-rw-r-----  1 1102 sensor    9 2026-12-10 11:04 reader.ep
+-rw-r-----  1 1103 sensor    9 2026-12-10 11:04 scope.ep
+
+## /dev/shmem (no clearview names left)
+HAMHBeat
+HAMSharedMemA
+HAMSharedMemC
+HAMSharedMemE
+HAMSharedMemH
+HAMSharedMemR
+pci
+slogger2
+
+## ring asked for by each type (cv-snap, run by root via on -T/-u)
+$ on -T cv_monitor_t -u 1105:36,521 cv-snap
+frame 783 854x480
+rc=0
+$ on -T cv_reader_t -u 1102:521 cv-snap   (rc=4: it mapped the ring; fopen of the 1105-owned snap.ppm then failed)
+rc=4
+$ on -T cv_voice_t -u 1106:521 cv-snap
+cv-snap: ConnectAttach cv-scope: Operation not permitted
+rc=2
+$ on -T cv_gate_t -u 1101:521 cv-snap
+cv-snap: ConnectAttach cv-scope: Operation not permitted
+rc=2
+$ on -u 1107:521 cv-snap
+cv-snap: ConnectAttach cv-scope: Operation not permitted
+rc=2
+
+mode=clear blind="" missing="" intent=0 degraded=0 frame=783 late=0 timeouts=710
+
+## as qnxuser (uid 1000, groups qnxuser,screen)
+$ echo 1 2 > /var/run/clearview/gate.ep
+bash: line 1: /var/run/clearview/gate.ep: Permission denied
+rc=1
+$ cat /var/run/clearview/scope.ep
+cat: /var/run/clearview/scope.ep: Permission denied
+$ cv-snap /tmp/u.ppm
+cv-snap: cv-scope has not published its ring yet
+rc=2
+$ pre-create /dev/shmem/clearview.frames (old ring name)
+-rw-rw-rw-  2 qnxuser qnxuser 2 2026-12-10 11:05 /dev/shmem/clearview.frames

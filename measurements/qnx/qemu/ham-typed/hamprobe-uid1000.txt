@@ -1,0 +1,27 @@
+# 2026-11-15T15:25:57Z policy pushed, HAM started with on -T ham_t (CV_TYPED=1)
+ 2121766 ham_t            data/clearview/bin/ham                                                           
+ 2138149 ham_t            data/clearview/bin/ham                                                           
+ 2170921 cv_gate_t        data/clearview/bin/cv-gate                                                       
+ 2170922 cv_scope_t       data/clearview/bin/cv-scope                                                      
+ 2170923 cv_reader_t      data/clearview/bin/cv-reader                                                     
+cv-gate-hb
+cv-reader
+hung
+tell-gate-2170921
+## qnxuser (uid 1000, untyped, still in group sensor; lockdown NOT yet run)
+uid=1000(qnxuser) gid=1000(qnxuser) groups=1000(qnxuser),27(sudo),2001(abuild),36(screen),521(sensor)
+ldd:FATAL: Could not load library libham.so.2
+exit=1
+ls: /proc/ham: Operation not permitted
+## qnxuser (uid 1000, untyped, still in group sensor; lockdown NOT yet run), libham deployed
+uid=1000(qnxuser) gid=1000(qnxuser) groups=1000(qnxuser),27(sudo),2001(abuild),36(screen),521(sensor)
+uid 1000 gid 1000
+ham_connect: Operation not permitted
+exit=1
+ls: /proc/ham: Operation not permitted
+## root (untyped default type) for contrast, probing a non-existent entity so nothing is removed
+uid 0 gid 0
+ham_connect: ok
+ham_detach_name(no-such-entity): No such file or directory
+cv-gate-hb
+cv-reader

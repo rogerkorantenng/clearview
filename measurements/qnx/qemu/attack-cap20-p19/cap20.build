@@ -1,0 +1,292 @@
+###############################################################################
+#
+# IFS Build file
+#
+###############################################################################
+
+[search=<vmdir>/cap20/boot:~/qnx800/target/qnx/x86_64/boot/sys]
+
+[+dupignore]
+[+optional]
+
+
+[uid=0 gid=0 dperms=0555 perms=0555]
+
+[image=20m]
+[virtual=x86_64,multiboot ] boot = {
+    startup-x86 -D8250..115200 -zz -f 0,0,1000M
+    # Setting PATH and LD_LIBRARY_PATH here allows them to be set both for
+    # procnto as well as programs run from the IFS startup script.
+    PATH=/proc/boot:/system/bin
+    LD_LIBRARY_PATH=/proc/boot:/system/lib:/system/lib/dll
+    [+keeplinked uid=0 gid=0 perms=0700 ] CONFIG_PATH=/proc/boot:/system/etc procnto-smp-instr -P 20 -mr -d 022 -u 066  -F 2000
+}
+
+[+script] startup-script = {
+    procmgr_symlink /proc/boot/ksh /bin/ksh
+    procmgr_symlink /proc/boot/ksh /bin/sh
+    procmgr_symlink /data/var/tmp /tmp
+    procmgr_symlink /proc/boot/ldqnx-64.so.2 /usr/lib/ldqnx-64.so.2
+
+    procmgr_symlink /system/etc/terminfo /usr/share/terminfo
+    TERM=qansi
+    HOME=/data/home/root
+    PCI_BKWD_COMPAT_MODULE=/proc/boot/pci_bkwd_compat.so
+    PCI_SLOG_MODULE=pci_slog2.so
+    PCI_CAP_MODULE_DIR=/proc/boot
+    # ifs_env.~10.custom
+    # General setup required to be done in the IFS
+    # before most things get started
+
+    # TODO: review TERMINFO in more detail and readjust as required
+    procmgr_symlink /usr/etc/terminfo /usr/share/terminfo
+
+    # Demolauncher / QSC fontconfig has hardcoded system font path
+    procmgr_symlink /system/share/fonts /system/fonts
+
+    ALSA_CONFIG_PATH=/usr/etc/alsa/alsa.conf
+    FONTCONFIG_PATH=/etc/fonts
+    MM_INIT=/usr/lib/dll/mmedia
+    OMXIL_COMPONENT_PATH=/usr/lib/dll/omxil
+    TERM=xterm-256color
+
+    # TODO: review TERMINFO in more detail and readjust as required
+    #TERMINFO=/usr/etc/terminfo
+    TERMINFO=/usr/share/terminfo
+    TZDIR=/usr/share/zoneinfo
+    VIMRUNTIME=/usr/share/vim/vim91
+    #ifs_env.~11.custom
+    procmgr_symlink /usr/sbin/getty /sbin/getty
+    #50.builtin
+    setconf TIMEZONE UTC0
+    mount -uo noexec /dev/shmem
+    rtc hw
+# local/snippets/ifs_start.custom
+# Commands executed from ifs start-up script prior to invoking main start-up script or slm
+    #~30.builtin
+     slm -Vvv /proc/boot/slm.cfg -n /dev/slm-init &
+    #~80.builtin
+    waitfor /system
+
+    display_msg "Startup complete"
+    uname -a
+
+    reopen /dev/ser1
+}
+
+mount_fs.sh=mount_fs.sh
+
+#############################################
+### Toybox
+#############################################
+toybox=toybox
+[type=link] cat=toybox
+[type=link] chmod=toybox
+[type=link] dd=toybox
+[type=link] echo=toybox
+[type=link] ln=toybox
+[type=link] ls=toybox
+[type=link] rm=toybox
+[type=link] grep=toybox
+[type=link] sleep=toybox
+
+#############################################
+### Utilities
+#############################################
+on
+# waitfor and ability are same binary as on
+[type=link] waitfor=on
+[type=link] ability=on
+rtc
+setfacl
+ksh
+pidin
+# Allow sh to be found in PATH
+[type=link] sh=ksh
+mount
+umount
+getconf
+# getconf and setconf are same binary
+[type=link] setconf=getconf
+devc-ser8250
+slog2info
+
+
+#############################################
+### Services
+#############################################
+devb-eide
+slogger2
+fsevmgr
+
+#############################################
+### slm
+#############################################
+[perms=0444] slm.cfg=slm.cfg
+slm
+slmctl
+libexpat.so.2
+
+#############################################
+### PCI
+#############################################
+
+[perms=0444] pci_server.cfg = {
+[buscfg]
+DO_BUS_CONFIG=no
+
+[envars]
+PCI_DEBUG_MODULE=pci_debug2.so
+PCI_HW_MODULE=pci_hw-Intel_x86.so
+PCI_HW_CONFIG_FILE=/proc/boot/pci_hw.cfg
+}
+
+[perms=0444] pci_hw.cfg = {
+[interrupts]
+B0:D17:F0    A    18
+B0:D17:F0    B    19
+B0:D17:F0    C    16
+B0:D17:F0    D    17
+B3:D0:F0     A    18
+B3:D0:F0     B    19
+B3:D0:F0     C    16
+B3:D0:F0     D    17
+}
+
+pci_hw-Intel_x86.so
+pci_slog2.so
+pci_cap-0x01.so
+pci_cap-0x05.so
+pci_cap-0x10.so
+pci_cap-0x11.so
+pci_strings.so
+pci_bkwd_compat.so
+pci_debug2.so
+libpci_hw_common.so.3.0
+pci-server
+
+
+#############################################
+### Miscellaneous
+#############################################
+# Capture the build information
+
+[perms=0444] build/options=build/options
+[perms=0444] build/options.inc=build/options.inc
+[perms=0444] build/ifs.build=build/ifs.build
+[perms=0444] build/system.build=build/system.build
+[perms=0444] build/data.build=build/data.build
+
+[perms=0444] build.date=build.date
+
+#############################################
+### Customization
+#############################################
+
+[-autolink]
+
+libc.so.6
+ldqnx-64.so.2
+libgcc_s.so.1
+libm.so.3
+libcam.so.2
+io-blk.so
+cam-disk.so
+fs-qnx6.so
+fs-dos.so
+libslog2.so.1
+[type=link] libslog2.so=libslog2.so.1
+libcrypto.so.3
+libsocket.so.4
+[type=link] libsocket.so=libsocket.so.4
+libz.so.2
+libslog2shim.so.1
+libsecpol.so.1
+libpci.so.3.0
+libjson.so.1
+libslog2parse.so.1
+libjail.so.1
+libfsnotify.so.1
+
+
+libqcrypto.so.1.0
+qcrypto-openssl-3.so
+libqh.so.1
+libregex.so.1
+
+[uid=0 gid=0 perms=0444] qcrypto.conf={
+openssl-3 tags=*
+}
+#[type=link] /bin/ksh=/proc/boot/ksh
+#[type=link] /bin/sh=/proc/boot/ksh
+#[type=link] /bin/cp=/proc/boot/toybox
+#[type=link] /bin/rm=/proc/boot/toybox
+#[type=link] /usr/bin/ssh=/system/bin/ssh
+#[type=link] /tmp=/data/var/tmp
+#[type=link] /usr/share/terminfo=/system/etc/terminfo
+#[type=link] /etc=/data/var/etc
+#[type=link] /var=/data/var
+# local/snippets/ifs_files.custom
+# Placeholder for local list of files to add to ifs
+#############################################
+### QTD
+#############################################
+qtd_public_key.pem=qtd_public_key.pem
+fs-qtd.so=fs-qtd.so
+[perms=555] pci_patchup {
+#!/bin/sh
+chmod a+rx /dev/pci/server_id_1
+}
+serial_console/.profile = {
+MYPID=$$
+
+cti_usr1_trap() {
+  if [ "$PS1" == "# " ]; then
+    echo "Serial console is sourcing root's profile."
+    if [ -e /system/etc/profile ]; then
+      . /system/etc/profile
+    else
+      echo "ERROR: /system/etc/profile not found to source"
+    fi
+
+    if [ -e /data/home/root/.profile ]; then
+      . /data/home/root/.profile
+    else
+      echo "ERROR: /data/home/root/.profile not found to source"
+    fi
+  fi
+  trap - USR1
+\}
+trap cti_usr1_trap USR1
+
+export HOME=/data/home/root
+echo $MYPID > /dev/shmem/serial_console.pid
+}
+
+# general symlinks for FHS compatibility
+[type=link] /system=/usr
+
+[type=link] /home=/data/home
+[type=link] /root=/data/home/root
+
+[type=link] /etc=/system/etc
+[type=link] /var=/data/var
+[type=link] /tmp=/data/tmp
+
+[type=link] /dev/console=/dev/ser1
+
+# TODO: review further and re-enable later
+#[type=link] /bin/sh=/proc/boot/ksh
+#[type=link] /bin/login=/proc/boot/login
+#[type=link] /bin/pwd=/proc/boot/toybox
+
+# apk-specific symlinks
+[type=link] /sbin/apk=/usr/bin/apk
+
+[type=link] /bin=/usr/bin
+[type=link] /lib=/usr/lib
+
+[type=link] /x86_64=/
+
+# For ROS2
+[type=link] /opt=/usr/opt

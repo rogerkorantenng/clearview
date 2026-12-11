@@ -1,0 +1,12 @@
+Thu Dec 10 23:13:18 UTC 2026
+mode=watching blind="" missing="Two structures" intent=0 degraded=0 frame=349 late=0 timeouts=333
+  729120 cv-gate                  1101
+  729121 cv-scope                 1103
+  729122 cv-ham                   1104
+  729123 cv-voice                 1106
+  729124 cv-reader                1102
+ 1048607 cv-monitor               1105
+Dec 10 23:13:16.545                 cv_gate.729120            clearview      0  cv-gate: rejected a reading from pid 1441831 (not the reader)
+Dec 10 23:13:16.545                  cv_ham.729122            clearview      0  cv-ham: refused a beat from pid 1441831: reader 729124 is still alive
+Dec 10 23:13:16.581                 cv_gate.729120            clearview      0  cv-gate: rejected a reading from pid 1450025 (not the reader)
+Dec 10 23:13:16.581                  cv_ham.729122            clearview      0  cv-ham: refused a beat from pid 1450025: reader 729124 is still alive

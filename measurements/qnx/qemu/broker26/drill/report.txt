@@ -1,0 +1,147 @@
+{
+ "summary": {
+  "camera-stall": {
+   "n": 1,
+   "detected": 1,
+   "detect_ms": [
+    356.6
+   ],
+   "established_while_impaired": 0,
+   "recovered": 1
+  },
+  "frozen": {
+   "n": 1,
+   "detected": 1,
+   "detect_ms": [
+    504.7
+   ],
+   "established_while_impaired": 4,
+   "recovered": 1
+  },
+  "reader-slow": {
+   "n": 1,
+   "detected": 1,
+   "detect_ms": [
+    294.6
+   ],
+   "established_while_impaired": 0,
+   "recovered": 1
+  },
+  "reader-crash": {
+   "n": 1,
+   "detected": 1,
+   "detect_ms": [
+    351.5
+   ],
+   "established_while_impaired": 2,
+   "recovered": 1
+  },
+  "reader-hang": {
+   "n": 1,
+   "detected": 1,
+   "detect_ms": [
+    359.7
+   ],
+   "established_while_impaired": 3,
+   "recovered": 1
+  },
+  "gate-hang": {
+   "n": 1,
+   "detected": 1,
+   "detect_ms": [
+    505.7
+   ],
+   "established_while_impaired": 1,
+   "recovered": 1
+  },
+  "gate-kill": {
+   "n": 1,
+   "detected": 1,
+   "detect_ms": [
+    622.3
+   ],
+   "established_while_impaired": 6,
+   "recovered": 1
+  }
+ },
+ "faults": [
+  {
+   "fault": "camera-stall-begin 1",
+   "shown_before": "watching",
+   "drop_ms": 21.6,
+   "detect_ms": 356.6,
+   "shown": "blind:1",
+   "established_shown_while_impaired": 0,
+   "established_ms_from_onset": 0.0,
+   "back_ms_after_fault_start": 4175.2,
+   "fault_ms": 4055.3
+  },
+  {
+   "fault": "frozen-begin 1",
+   "shown_before": "clear",
+   "drop_ms": 295.5,
+   "detect_ms": 504.7,
+   "shown": "blind:7",
+   "established_shown_while_impaired": 4,
+   "established_ms_from_onset": 217.7,
+   "back_ms_after_fault_start": 6659.6,
+   "fault_ms": 6046.4
+  },
+  {
+   "fault": "reader-slow-begin 1",
+   "shown_before": "watching",
+   "drop_ms": 55.6,
+   "detect_ms": 294.6,
+   "shown": "blind:1",
+   "established_shown_while_impaired": 0,
+   "established_ms_from_onset": 0.0,
+   "back_ms_after_fault_start": 4030.7,
+   "fault_ms": null
+  },
+  {
+   "fault": "reader-crash 1 pid=2416676",
+   "shown_before": "clear",
+   "drop_ms": 351.5,
+   "detect_ms": 351.5,
+   "shown": "blind:1",
+   "established_shown_while_impaired": 2,
+   "established_ms_from_onset": 348.1,
+   "back_ms_after_fault_start": 1931.2,
+   "fault_ms": null
+  },
+  {
+   "fault": "reader-hang 1 pid=2789412",
+   "shown_before": "clear",
+   "drop_ms": 359.7,
+   "detect_ms": 359.7,
+   "shown": "blind:1",
+   "established_shown_while_impaired": 3,
+   "established_ms_from_onset": 269.0,
+   "back_ms_after_fault_start": 4364.9,
+   "fault_ms": null
+  },
+  {
+   "fault": "gate-hang 1 pid=2179104",
+   "shown_before": "clear",
+   "drop_ms": 505.7,
+   "detect_ms": 505.7,
+   "shown": "offline",
+   "established_shown_while_impaired": 1,
+   "established_ms_from_onset": 352.0,
+   "back_ms_after_fault_start": 3072.2,
+   "fault_ms": null
+  },
+  {
+   "fault": "gate-kill 1 pid=2908192",
+   "shown_before": "clear",
+   "drop_ms": 622.3,
+   "detect_ms": 622.3,
+   "shown": "offline",
+   "established_shown_while_impaired": 6,
+   "established_ms_from_onset": 605.8,
+   "back_ms_after_fault_start": 2171.4,
+   "fault_ms": null
+  }
+ ],
+ "states": 1391
+}

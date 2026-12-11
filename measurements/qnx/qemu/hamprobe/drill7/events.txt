@@ -1,0 +1,21 @@
+319850826150 start
+382862714957 at-onset not-clear
+382889272522 camera-stall-begin 1
+386946411322 camera-stall-end 1
+458123307808 at-onset not-clear
+458152023530 frozen-begin 1
+464187985345 frozen-end 1
+535431445711 at-onset not-clear
+535458232815 reader-slow-begin 1
+539491676837 reader-slow-end 1
+610553950169 at-onset not-clear
+610582661011 reader-crash 1 pid=5840939
+685635916887 at-onset not-clear
+685662733452 reader-hang 1 pid=51290155
+693703996948 reader-hang-check 1 newpid=51290155
+764411564207 at-onset not-clear
+764437776645 gate-hang 1 pid=5840936
+772469057969 gate-hang-check 1 newpid=73797672
+845303233024 at-onset not-clear
+845330427418 gate-kill 1 pid=73797672
+857360554788 end

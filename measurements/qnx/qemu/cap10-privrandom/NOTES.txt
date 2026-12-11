@@ -1,0 +1,4 @@
+-P 10 image with random started as root: random 10r and io-sock up (no 'terminated unexpectedly'), network up,
+but every SSH session fails: slog2 'sshd-session: do_exec_no_pty: fork: Operation not permitted'.
+-P 10 lets unprivileged users have 1-9 only, so a user process at the default priority 10 cannot fork.
+Lowest usable cap is -P 11 (users 1-10).

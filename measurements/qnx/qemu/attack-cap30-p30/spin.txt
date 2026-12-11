@@ -1,0 +1,6 @@
+cv-spin: uid 1000, 4 threads at FIFO 30 for 20 s
+cv-spin: thread wants FIFO 30: Operation not permitted, runs at 10 (other)
+cv-spin: thread wants FIFO 30: Operation not permitted, runs at 10 (other)
+cv-spin: thread wants FIFO 30: Operation not permitted, runs at 10 (other)
+cv-spin: thread wants FIFO 30: Operation not permitted, runs at 10 (other)
+Alarm clock 

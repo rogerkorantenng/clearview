@@ -1,0 +1,5 @@
+cv-spin: uid 1000, 4 threads at FIFO 19 for 15 s
+cv-spin: thread wants FIFO 19: ok, runs at 19 (FIFO)
+cv-spin: thread wants FIFO 19: ok, runs at 19 (FIFO)
+cv-spin: thread wants FIFO 19: ok, runs at 19 (FIFO)
+cv-spin: thread wants FIFO 19: ok, runs at 19 (FIFO)

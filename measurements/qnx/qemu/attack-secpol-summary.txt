@@ -1,0 +1,2 @@
+measurements/qnx/qemu/attack-secpol-p19 states 149 modes {'watching': 2, 'blind': 147} offline 0 frames 332 -> 332 max gap ms 102
+measurements/qnx/qemu/attack-secpol-p63 states 146 modes {'clear': 63, 'watching': 83} offline 0 frames 240 -> 340 max gap ms 101

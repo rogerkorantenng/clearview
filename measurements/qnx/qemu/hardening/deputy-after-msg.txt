@@ -1,0 +1,14 @@
+Thu Dec 10 08:52:43 UTC 2026
+victim (root sleep) pid 2445350; reader pid 2224168
+uid 1102, my pid 2469932, claiming pid 2445350
+endpoint file: pulse 0: sent
+endpoint file: beat message 0: Operation not permitted
+victim: ALIVE
+reader: hung pid 2224168 replaced by 2490408
+Dec 10 08:52:05.050                 cv_ham.2076707            clearview*     0  cv-ham: beat broker up, chid 1
+Dec 10 08:52:05.050                    slm.2064412                  low      0  slm: [WAITFOR] Component 'cv-hambroker'
+Dec 10 08:52:05.057                 cv_ham.2076707            clearview      0  cv-ham: watching reader pid 2076712
+Dec 10 08:52:20.595                 cv_ham.2076707            clearview      0  cv-ham: watching reader pid 2224168
+Dec 10 08:52:43.398                 cv_ham.2076707            clearview      0  cv-ham: refused a beat from pid 2469932: reader 2224168 is still alive
+Dec 10 08:52:47.396                 cv_ham.2076707            clearview      0  cv-ham: watching reader pid 2490408
+RESULT: PASS

@@ -1,0 +1,34 @@
++ date
+Sun Nov 15 20:43:59 UTC 2026
++ . bin/env.sh
++ export LD_LIBRARY_PATH=/data/clearview/lib
++ export PATH=/data/clearview/bin:/proc/boot:/system/bin
++ mkdir -p /data/share/sensor
++ CONF=/data/clearview/share/sensor-clearview.conf
++ pidin -p sensor arg
++ 2> /dev/null 
++ grep -q sensor_qemu.conf
++ slay -f sensor
++ i=0
++ [ -e /dev/sensor ]
++ pidin -p sensor arg
++ 2> /dev/null 
++ grep -q /data/clearview/share/sensor-clearview.conf
++ sensor -U 521:521 -r /data/share/sensor -c /data/clearview/share/sensor-clearview.conf
++ waitfor /dev/sensor/camera2 10
++ > /dev/null 
++ 2>&1 
++ pidin -p sensor arg
++ grep -q /data/clearview/share/sensor-clearview.conf
++ bin/secpol-start.sh
+policy pushed
++ bin/cv-start.sh 2
++ CV_TYPED=1 CV_PRIO_ABLE=1
+   16386   1 slm                 30r          0
+   16386   2 slm                 10r          0
+   16386   3 slm                 30r          0
+  565277   1 ham                 10r          0
+Nov 15 20:44:47.886          sensor_service.385046                debug      0  unit 0x2:int32_t updateStatistics(thread_info_t*, uint64_t*, int32_t*, bool, Isp::PreviewFrameFlag, int64_t, double&)(623): measured incoming frame rate of 10.0 fps
+Nov 15 20:44:57.986          sensor_service.385046                debug      0  unit 0x2:int32_t updateStatistics(thread_info_t*, uint64_t*, int32_t*, bool, Isp::PreviewFrameFlag, int64_t, double&)(623): measured incoming frame rate of 10.0 fps
+Nov 15 20:45:08.086          sensor_service.385046                debug      0  unit 0x2:int32_t updateStatistics(thread_info_t*, uint64_t*, int32_t*, bool, Isp::PreviewFrameFlag, int64_t, double&)(623): measured incoming frame rate of 10.0 fps
+Nov 15 20:45:18.186          sensor_service.385046                debug      0  unit 0x2:int32_t updateStatistics(thread_info_t*, uint64_t*, int32_t*, bool, Isp::PreviewFrameFlag, int64_t, double&)(623): measured incoming frame rate of 10.0 fps

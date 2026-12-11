@@ -1,0 +1,14 @@
+The screenshots in this folder show real laparoscopic frames from public datasets,
+rendered behind the clearview monitor. They are NOT covered by the repository's MIT licence.
+
+  clear.png, watch.png, blind.png, offline.png
+      frames from the SAGES CVS Challenge 2024 test clips (clips e60de21a..., 0041dfb1...,
+      144fef8d...). Alapatt D, Eckhoff J, et al. arXiv:2509.17100.
+      Licence: CC BY-NC 4.0, https://creativecommons.org/licenses/by-nc/4.0/
+  warn.png
+      a frame from Cholec80 video 39 (Twinanda AP et al., EndoNet, IEEE TMI 2017,
+      CAMMA, University of Strasbourg). Licence: CC BY-NC-SA 4.0,
+      https://creativecommons.org/licenses/by-nc-sa/4.0/ ; this derivative image is shared
+      under the same licence.
+
+Non-commercial use only, with the attribution above.

@@ -1,0 +1,4 @@
+-P 20, fixed cv-spin (ends itself). uid 1000, 4 x FIFO 19 (cap-1), 15 s. 374 gate states, largest gap 101 ms,
+never offline; during the attack 150 states, all blind, readings frozen at 53 (reader at 10 starved) -> gate fails safe.
+After the attack the VM came back by itself (SSH answered at 19:09:29), readings resumed 53 -> 98, frames 173 -> 339.
+The picture was already blind before the attack (clip view), so this does not show an established latch being dropped.

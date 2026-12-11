@@ -1,0 +1,7 @@
+ 2121766 ham_t            data/clearview/bin/ham                                                           
+ 2138149 ham_t            data/clearview/bin/ham                                                           
+81096743 ham_t            data/clearview/bin/ham                                                           
+81121320 ham_t            data/clearview/bin/ham                                                           
+81145898 cv_gate_t        data/clearview/bin/cv-gate                                                       
+81145899 cv_scope_t       data/clearview/bin/cv-scope                                                      
+82714668 cv_reader_t      data/clearview/bin/cv-reader                                                     

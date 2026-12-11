@@ -1,0 +1,35 @@
+[  7%] Building CXX object CMakeFiles/cv_core.dir/src/core/quality.cpp.o
+[  7%] Building CXX object CMakeFiles/cv_core.dir/src/core/gate.cpp.o
+[ 11%] Building CXX object CMakeFiles/cv_core.dir/src/core/frame_ring.cpp.o
+[ 15%] Building CXX object CMakeFiles/cv_core.dir/src/core/cvs_model.cpp.o
+[ 19%] Linking CXX static library libcv_core.a
+[ 19%] Built target cv_core
+[ 23%] Building CXX object CMakeFiles/cv_platform.dir/src/os/qnx/qnx_platform.cpp.o
+[ 26%] Building CXX object CMakeFiles/cv_platform.dir/src/os/qnx/state_resmgr.cpp.o
+[ 30%] Linking CXX static library libcv_platform.a
+[ 30%] Built target cv_platform
+[ 34%] Building CXX object CMakeFiles/cv-gate.dir/src/apps/cv_gate.cpp.o
+[ 38%] Building CXX object CMakeFiles/cv-state.dir/src/apps/cv_state.cpp.o
+[ 42%] Linking CXX executable cv-gate
+[ 42%] Built target cv-gate
+[ 46%] Building CXX object CMakeFiles/cv-reader.dir/src/apps/cv_reader.cpp.o
+[ 50%] Linking CXX executable cv-state
+[ 50%] Built target cv-state
+[ 53%] Building CXX object CMakeFiles/cv-scope.dir/src/apps/cv_scope.cpp.o
+[ 57%] Linking CXX executable cv-reader
+[ 61%] Building CXX object CMakeFiles/cv-scope.dir/src/os/qnx/camapi_source.cpp.o
+[ 61%] Built target cv-reader
+[ 65%] Building CXX object CMakeFiles/cv-ham.dir/src/os/qnx/cv_ham.cpp.o
+[ 69%] Linking CXX executable cv-ham
+[ 69%] Built target cv-ham
+[ 73%] Building CXX object CMakeFiles/cv-monitor.dir/src/ui/cv_monitor.cpp.o
+[ 76%] Building CXX object CMakeFiles/cv-scope.dir/src/apps/raw_source.cpp.o
+[ 80%] Linking CXX executable cv-scope
+[ 80%] Built target cv-scope
+[ 84%] Building CXX object CMakeFiles/cv-voice.dir/src/apps/cv_voice.cpp.o
+[ 88%] Building CXX object CMakeFiles/cv-monitor.dir/src/ui/font.cpp.o
+[ 92%] Linking CXX executable cv-voice
+[ 92%] Built target cv-voice
+[ 96%] Building CXX object CMakeFiles/cv-monitor.dir/src/ui/draw.cpp.o
+[100%] Linking CXX executable cv-monitor
+[100%] Built target cv-monitor

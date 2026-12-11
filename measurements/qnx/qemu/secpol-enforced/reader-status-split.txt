@@ -1,0 +1,25 @@
+== new cv-gate (refuses /dev/clearview opens from the reader type)
+$ on -T cv_reader_t -u 1000:1000 cat /dev/clearview/status
+cat: /dev/clearview/status: Operation not permitted
+  -> exit 1
+$ on -T cv_monitor_t -u 1000:1000 cat /dev/clearview/status
+mode=clear blind="" missing="" intent=0 degraded=0 frame=163 late=0 timeouts=154
+  -> exit 0
+$ on -T cv_voice_t -u 1000:1000 cat /dev/clearview/status
+mode=clear blind="" missing="" intent=0 degraded=0 frame=163 late=0 timeouts=154
+  -> exit 0
+$ on -T cv_scope_t -u 1000:1000 cat /dev/clearview/status
+cat: /dev/clearview/status: Operation not permitted
+  -> exit 1
+== on -T cv_reader_t -u 1102:1102 cv-probe
+socket(AF_INET, SOCK_STREAM)       refused: Operation not permitted
+socket(AF_INET, SOCK_DGRAM)        refused: Operation not permitted
+dispatch_create()                  ALLOWED
+resmgr_attach(/dev/clearview/probe) refused: Operation not permitted
+resmgr_attach(/tmp/cv-probe)       refused: Operation not permitted
+ChannelCreate(private)             ALLOWED
+open(/dev/clearview/status)        refused: Operation not permitted
+== gate still fed by the reader
+mode=clear blind="" missing="" intent=0 degraded=0 frame=163 late=0 timeouts=154
+mode=clear blind="" missing="" intent=0 degraded=0 frame=173 late=0 timeouts=164
+mode=clear blind="" missing="" intent=0 degraded=0 frame=182 late=0 timeouts=173

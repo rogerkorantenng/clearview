@@ -1,0 +1,36 @@
+# first QNX build, x86_64, 2026-11-13T23:58:18Z, commit 95d6073 + toolchain change
+[  7%] Building CXX object CMakeFiles/cv_core.dir/src/core/quality.cpp.o
+[  7%] Building CXX object CMakeFiles/cv_core.dir/src/core/gate.cpp.o
+<repo>/src/core/gate.cpp:354:13: warning: enumeration value 'kGateOffline' not handled in switch [-Wswitch]
+  354 |     switch (b) {
+      |             ^
+1 warning generated.
+[ 11%] Building CXX object CMakeFiles/cv_core.dir/src/core/frame_ring.cpp.o
+[ 15%] Building CXX object CMakeFiles/cv_core.dir/src/core/cvs_model.cpp.o
+[ 19%] Linking CXX static library libcv_core.a
+[ 19%] Built target cv_core
+[ 26%] Building CXX object CMakeFiles/cv_platform.dir/src/os/qnx/qnx_platform.cpp.o
+[ 26%] Building CXX object CMakeFiles/cv_platform.dir/src/os/qnx/state_resmgr.cpp.o
+<repo>/src/os/qnx/qnx_platform.cpp:195:21: error: call to implicitly-deleted default constructor of 'GateBuf'
+  195 |             GateBuf buf;
+      |                     ^
+<repo>/src/os/qnx/qnx_platform.cpp:138:17: note: default constructor of 'GateBuf' is implicitly deleted because variant field 'msg' has a non-trivial default constructor
+  138 |     WireReading msg;
+      |                 ^
+<repo>/src/os/qnx/qnx_platform.cpp:214:29: warning: comparison of integers of different signs: '_Ssize64t' (aka 'long') and 'unsigned long' [-Wsign-compare]
+  214 |             if (info.msglen < sizeof(WireReading) || buf.msg.type != kMsgReading) {
+      |                 ~~~~~~~~~~~ ^ ~~~~~~~~~~~~~~~~~~~
+1 warning and 1 error generated.
+gmake[2]: *** [CMakeFiles/cv_platform.dir/build.make:79: CMakeFiles/cv_platform.dir/src/os/qnx/qnx_platform.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+<repo>/src/os/qnx/state_resmgr.cpp:101:30: error: non-constant-expression cannot be narrowed from type 'rcvid_t' (aka 'long') to 'int' in initializer list [-Wc++11-narrowing]
+  101 |     g_srv.waiters.push_back({ctp->rcvid, ocb});  // replied from publish()
+      |                              ^~~~~~~~~~
+<repo>/src/os/qnx/state_resmgr.cpp:101:30: note: insert an explicit cast to silence this issue
+  101 |     g_srv.waiters.push_back({ctp->rcvid, ocb});  // replied from publish()
+      |                              ^~~~~~~~~~
+      |                              static_cast<int>( )
+1 error generated.
+gmake[2]: *** [CMakeFiles/cv_platform.dir/build.make:93: CMakeFiles/cv_platform.dir/src/os/qnx/state_resmgr.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:143: CMakeFiles/cv_platform.dir/all] Error 2
+gmake: *** [Makefile:91: all] Error 2

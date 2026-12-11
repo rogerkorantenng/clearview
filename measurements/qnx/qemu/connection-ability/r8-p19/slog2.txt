@@ -1,0 +1,60 @@
+Nov 15 19:21:14.047                      slm.16386                  low      0  slm: Component 'pam' (pid 589860) exited as expected with status 0
+Nov 15 19:21:14.122                      slm.16386                  low      0  slm: [WAITFOR] Component 'pam'
+Nov 15 19:21:14.122                      slm.16386                  low      0  slm: Component 'pam': waitfor exits done
+Nov 15 19:21:14.122                      slm.16386                  low      0  slm: Set state of component 'pam' to 'initialized'
+Nov 15 19:21:14.122                      slm.16386                  low      0  slm: Set state of component 'ssh' to 'starting'
+Nov 15 19:21:14.122                      slm.16386                  low      0  slm: [START] Component 'ssh'
+Nov 15 19:21:14.123                      slm.16386                  low      0  slm: Component 'ssh': Spawned process with pid 663568
+Nov 15 19:21:14.123                      slm.16386                  low      0  slm: Set state of component 'ssh' to 'initialized'
+Nov 15 19:21:08.268                      slm.16386                  low      0  qh: slog2 initialized
+Nov 15 19:21:08.268                      slm.16386                  low      0  slm: Set state of component 'slog2' to 'waiting'
+Nov 15 19:21:08.268                      slm.16386                  low      0  slm: [WAITFOR] Component 'slog2'
+Nov 15 19:21:08.268                      slm.16386                  low      0  slm: Component 'slog2': waitfor path '/dev/slog' done
+Nov 15 19:21:08.268                      slm.16386                  low      0  slm: Set state of component 'slog2' to 'initialized'
+Nov 15 19:21:08.268                      slm.16386                  low      0  slm: Set state of component 'pci-server' to 'starting'
+Nov 15 19:21:08.268                      slm.16386                  low      0  slm: [START] Component 'pci-server'
+Nov 15 19:21:08.268                      slm.16386                  low      0  slm: Component 'pci-server': Spawned process with pid 20484
+Nov 15 19:21:08.268                      slm.16386                  low      0  slm: Set state of component 'pci-server' to 'waiting'
+Nov 15 19:21:08.268                      slm.16386                  low      0  slm: [WAITFOR] Component 'pci-server'
+Nov 15 19:21:08.268                      slm.16386                  low      0  slm: Component 'pci-server': Retry waitfor action
+Nov 15 19:21:15.972                 cv_gate.557088            clearview      0  cv-gate: say 3 missing 0x0 (318.1 ms after capture)
+Nov 15 19:22:12.363                     slm.544796                  low      0  slm: [DEATH] Component 'cv-reader'
+Nov 15 19:22:12.363                     slm.544796                 high*     0  slm: Component 'cv-reader' (pid 557091) terminated by uncaught signal 9
+Nov 15 19:22:12.364                     slm.544796                  low      0  slm: [STOP] Component 'cv-reader'
+Nov 15 19:22:12.364                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:12.465                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:12.566                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:12.667                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:12.768                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:12.869                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:12.970                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:13.071                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:13.172                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:13.273                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:13.365                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:13.588              cv_reader.2175011            clearview*     0  cv-reader: up: /data/clearview/share/clearview_reader.onnx, 2 threads
+Nov 15 19:22:34.556                     slm.544796                  low      0  slm: [DEATH] Component 'cv-reader'
+Nov 15 19:22:34.556                     slm.544796                 high      0  slm: Component 'cv-reader' (pid 2175011) terminated by uncaught signal 9
+Nov 15 19:22:34.556                     slm.544796                  low      0  slm: [STOP] Component 'cv-reader'
+Nov 15 19:22:34.556                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:34.657                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:34.758                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:34.859                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:34.960                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:35.061                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:35.162                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:35.263                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:35.364                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:35.465                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:35.566                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:35.667                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:35.768                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:35.869                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:35.970                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:36.071                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:36.172                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:36.273                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:36.374                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:36.475                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:36.557                     slm.544796                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 19:22:36.729              cv_reader.2383907            clearview*     0  cv-reader: up: /data/clearview/share/clearview_reader.onnx, 2 threads

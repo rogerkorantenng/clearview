@@ -1,0 +1,13 @@
+Thu Dec 10 08:50:21 UTC 2026
+victim (root sleep) pid 1384486; reader pid 655395
+uid 1102, my pid 1409064, claiming pid 1384486
+old protocol: pulse 0: sent
+victim: KILLED
+reader: still pid 655395 (not killed)
+Dec 10 08:48:44.524                     slm.643100                  low      0  slm: [WAITFOR] Component 'cv-hambroker'
+Dec 10 08:48:44.545                     slm.643100                  low      0  slm: [WAITFOR] Component 'cv-hambroker'
+Dec 10 08:48:44.566                     slm.643100                  low      0  slm: [WAITFOR] Component 'cv-hambroker'
+Dec 10 08:48:44.587                     slm.643100                  low      0  slm: [WAITFOR] Component 'cv-hambroker'
+Dec 10 08:48:44.608                     slm.643100                  low      0  slm: [WAITFOR] Component 'cv-hambroker'
+Dec 10 08:48:44.629                     slm.643100                  low      0  slm: [WAITFOR] Component 'cv-hambroker'
+RESULT: FAIL

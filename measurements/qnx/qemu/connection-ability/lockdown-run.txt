@@ -1,0 +1,12 @@
+== lockdown: sudo/abuild groups + grants ==
+sudo::27:
+abuild::2001:
+sensor::521:user1,user2,user3,user4,user5,user6
+/etc/sudoers.d/00-sudo:7:#clearview-lockdown-disabled %sudo ALL=(ALL:ALL) ALL
+/etc/sudoers.d/01-abuild:2:#clearview-lockdown-disabled %abuild ALL=(ALL:ALL) NOPASSWD: ALL
+== remaining NOPASSWD (should be none) ==
+none
+
+# clearview: push the policy and start the typed stack
+/data/clearview/bin/boot-clearview.sh &
+1:root:*LOCKED*:1788

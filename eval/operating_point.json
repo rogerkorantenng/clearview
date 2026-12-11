@@ -1,0 +1,20 @@
+{
+ "two_structures": {
+  "threshold": 0.77,
+  "val_sensitivity": 0.5,
+  "val_specificity": 0.9006211180124224,
+  "val_frames": 2853
+ },
+ "triangle": {
+  "threshold": 0.785,
+  "val_sensitivity": 0.595,
+  "val_specificity": 0.9001222992254383,
+  "val_frames": 2853
+ },
+ "plate": {
+  "threshold": 0.8200000000000001,
+  "val_sensitivity": 0.4223744292237443,
+  "val_specificity": 0.9026915113871635,
+  "val_frames": 2853
+ }
+}

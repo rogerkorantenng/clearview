@@ -1,0 +1,17 @@
+# cv-scope killed (SIGKILL); slm restarts it with a new anonymous ring; reader and monitor must re-join. 2026-12-10T11:07:32Z
+  704545 cv-scope          
+mode=clear blind="" missing="" intent=0 degraded=0 frame=2132 late=0 timeouts=212
+kill -9 704545
+mode=blind blind="No picture" missing="Two structures,Hepatocystic triangle,Cystic plate" intent=0 degraded=0 frame=2134 late=0 timeouts=223
+ 2768929 cv-scope          
+mode=clear blind="" missing="" intent=2 degraded=0 frame=55 late=0 timeouts=278
+mode=clear blind="" missing="" intent=2 degraded=0 frame=66 late=0 timeouts=287
+mode=clear blind="" missing="" intent=2 degraded=0 frame=75 late=0 timeouts=296
+Dec 10 11:04:07.729                cv_scope.704545            clearview*     0  cv-scope: up: 854x480
+Dec 10 11:07:34.509               cv_scope.2768929            clearview*     0  cv-scope: up: 854x480
+Dec 10 11:07:34.532              cv_reader.2375715            clearview      0  cv-reader: frame ring replaced; reattached
+Dec 10 11:07:34.532              cv_reader.2375715            clearview      0  cv-reader: frame ring replaced; reattached
+Dec 10 11:08:10.289               cv_scope.3084321            clearview*     0  cv-scope: up: 854x480
+Dec 10 11:08:10.498              cv_reader.2375715            clearview      0  cv-reader: frame ring replaced; reattached
+Dec 10 11:08:12.192          cv_monitor.3031082..0            clearview*     0  cv-monitor: frame ring replaced; reattached
+cv-monitor               1105

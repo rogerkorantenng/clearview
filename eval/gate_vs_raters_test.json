@@ -1,0 +1,261 @@
+{
+ "split": "test",
+ "config": {
+  "confirm-s": 1.5,
+  "refresh-s": 10.0,
+  "revoke-s": 3.0,
+  "hi": "0.770,0.785,0.820",
+  "lo": "0.520,0.535,0.570"
+ },
+ "total": {
+  "false_est_s": 101.60000000000001,
+  "true_est_s": 21.000000000000007,
+  "all3_s": 104.80000000000001,
+  "not_all3_s": 1515.1999999999998,
+  "false_seen_s": [
+   87.40000000000003,
+   128.90000000000003,
+   239.40000000000003
+  ],
+  "false_est_rate": 0.06705385427666316,
+  "true_est_recall": 0.20038167938931303,
+  "clips": 18,
+  "clips_with_false_est": 8
+ },
+ "clips": {
+  "0036d47b": {
+   "false_est_s": 0.0,
+   "true_est_s": 0.0,
+   "all3_s": 0.0,
+   "not_all3_s": 90.0,
+   "clear_s": 0.0,
+   "false_seen_s": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "first_false_est": null
+  },
+  "0041dfb1": {
+   "false_est_s": 0.0,
+   "true_est_s": 0.0,
+   "all3_s": 0.0,
+   "not_all3_s": 90.0,
+   "clear_s": 0.0,
+   "false_seen_s": [
+    19.2,
+    20.5,
+    0.0
+   ],
+   "first_false_est": null
+  },
+  "10784ea7": {
+   "false_est_s": 3.9,
+   "true_est_s": 0.0,
+   "all3_s": 0.0,
+   "not_all3_s": 90.0,
+   "clear_s": 3.9,
+   "false_seen_s": [
+    3.9,
+    0.0,
+    2.0
+   ],
+   "first_false_est": 85.8
+  },
+  "144fef8d": {
+   "false_est_s": 4.9,
+   "true_est_s": 0.0,
+   "all3_s": 0.0,
+   "not_all3_s": 90.0,
+   "clear_s": 4.9,
+   "false_seen_s": [
+    0.0,
+    0.0,
+    4.9
+   ],
+   "first_false_est": 85.1
+  },
+  "21d31e09": {
+   "false_est_s": 0.0,
+   "true_est_s": 0.0,
+   "all3_s": 0.0,
+   "not_all3_s": 90.0,
+   "clear_s": 0.0,
+   "false_seen_s": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "first_false_est": null
+  },
+  "280aaeb3": {
+   "false_est_s": 0.0,
+   "true_est_s": 0.0,
+   "all3_s": 5.0,
+   "not_all3_s": 85.0,
+   "clear_s": 0.0,
+   "false_seen_s": [
+    0.0,
+    0.0,
+    63.8
+   ],
+   "first_false_est": null
+  },
+  "3bc4fd26": {
+   "false_est_s": 9.9,
+   "true_est_s": 0.0,
+   "all3_s": 0.0,
+   "not_all3_s": 90.0,
+   "clear_s": 9.9,
+   "false_seen_s": [
+    9.9,
+    0.0,
+    0.0
+   ],
+   "first_false_est": 80.1
+  },
+  "5afd3ce3": {
+   "false_est_s": 9.4,
+   "true_est_s": 0.0,
+   "all3_s": 0.0,
+   "not_all3_s": 90.0,
+   "clear_s": 9.4,
+   "false_seen_s": [
+    9.4,
+    1.1,
+    10.3
+   ],
+   "first_false_est": 80.6
+  },
+  "7567a428": {
+   "false_est_s": 6.3,
+   "true_est_s": 0.0,
+   "all3_s": 0.0,
+   "not_all3_s": 90.0,
+   "clear_s": 6.3,
+   "false_seen_s": [
+    0.0,
+    0.0,
+    18.9
+   ],
+   "first_false_est": 83.4
+  },
+  "8f2a273a": {
+   "false_est_s": 0.0,
+   "true_est_s": 0.0,
+   "all3_s": 42.4,
+   "not_all3_s": 47.6,
+   "clear_s": 0.0,
+   "false_seen_s": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "first_false_est": null
+  },
+  "9c53f59b": {
+   "false_est_s": 0.0,
+   "true_est_s": 0.0,
+   "all3_s": 0.0,
+   "not_all3_s": 90.0,
+   "clear_s": 0.0,
+   "false_seen_s": [
+    0.0,
+    12.4,
+    14.4
+   ],
+   "first_false_est": null
+  },
+  "add75e5a": {
+   "false_est_s": 0.0,
+   "true_est_s": 0.0,
+   "all3_s": 0.0,
+   "not_all3_s": 90.0,
+   "clear_s": 0.0,
+   "false_seen_s": [
+    0.0,
+    16.1,
+    5.9
+   ],
+   "first_false_est": null
+  },
+  "be61a76a": {
+   "false_est_s": 0.0,
+   "true_est_s": 0.0,
+   "all3_s": 0.0,
+   "not_all3_s": 90.0,
+   "clear_s": 0.0,
+   "false_seen_s": [
+    0.0,
+    15.2,
+    12.6
+   ],
+   "first_false_est": null
+  },
+  "ca2f7ca8": {
+   "false_est_s": 0.0,
+   "true_est_s": 0.0,
+   "all3_s": 0.0,
+   "not_all3_s": 90.0,
+   "clear_s": 0.0,
+   "false_seen_s": [
+    0.0,
+    6.4,
+    0.0
+   ],
+   "first_false_est": null
+  },
+  "db0927f2": {
+   "false_est_s": 14.1,
+   "true_est_s": 0.0,
+   "all3_s": 20.0,
+   "not_all3_s": 70.0,
+   "clear_s": 14.1,
+   "false_seen_s": [
+    3.1,
+    11.5,
+    27.5
+   ],
+   "first_false_est": 10.6
+  },
+  "e60de21a": {
+   "false_est_s": 43.0,
+   "true_est_s": 21.0,
+   "all3_s": 22.4,
+   "not_all3_s": 67.6,
+   "clear_s": 64.0,
+   "false_seen_s": [
+    29.6,
+    10.0,
+    63.4
+   ],
+   "first_false_est": 4.2
+  },
+  "ed130f1f": {
+   "false_est_s": 0.0,
+   "true_est_s": 0.0,
+   "all3_s": 0.0,
+   "not_all3_s": 90.0,
+   "clear_s": 0.0,
+   "false_seen_s": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "first_false_est": null
+  },
+  "f6034371": {
+   "false_est_s": 10.1,
+   "true_est_s": 0.0,
+   "all3_s": 15.0,
+   "not_all3_s": 75.0,
+   "clear_s": 10.1,
+   "false_seen_s": [
+    12.3,
+    35.7,
+    15.7
+   ],
+   "first_false_est": 76.7
+  }
+ }
+}

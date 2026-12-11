@@ -1,0 +1,436 @@
+Nov 15 14:58:08.121                      slm.16386                  low*     0  slm: [WAITFOR] Component 'pci-server'
+Nov 15 14:58:08.121                      slm.16386                  low      0  slm: Component 'pci-server': waitfor path '/dev/pci' done
+Nov 15 14:58:08.121                      slm.16386                  low      0  slm: Set state of component 'pci-server' to 'initialized'
+Nov 15 14:58:08.121                      slm.16386                  low      0  slm: Set state of component 'pci-server-patchup' to 'starting'
+Nov 15 14:58:08.121                      slm.16386                  low      0  slm: [START] Component 'pci-server-patchup'
+Nov 15 14:58:08.122                      slm.16386                  low      0  slm: Component 'pci-server-patchup': Spawned process with pid 20485
+Nov 15 14:58:08.122                      slm.16386                  low      0  slm: Set state of component 'pci-server-patchup' to 'waiting'
+Nov 15 14:58:08.122                      slm.16386                  low      0  slm: [WAITFOR] Component 'pci-server-patchup'
+Nov 15 14:58:08.122                      slm.16386                  low      0  slm: Component 'pci-server-patchup': Retry waitfor action
+Nov 15 14:58:08.125                      slm.16386                  low      0  slm: Component 'pci-server-patchup' (pid 20485) died
+Nov 15 14:58:08.125                      slm.16386                  low      0  slm: [WAITFOR] Component 'pci-server-patchup'
+Nov 15 14:58:08.125                      slm.16386                  low      0  slm: Component 'pci-server-patchup': Retry waitfor action
+Nov 15 14:58:08.125                      slm.16386                  low      0  slm: [DEATH] Component 'pci-server-patchup'
+Nov 15 14:58:08.125                      slm.16386                  low      0  slm: Component 'pci-server-patchup' (pid 20485) exited as expected with status 0
+Nov 15 14:58:08.222                      slm.16386                  low      0  slm: [WAITFOR] Component 'pci-server-patchup'
+Nov 15 14:58:08.222                      slm.16386                  low      0  slm: Component 'pci-server-patchup': waitfor exits done
+Nov 15 14:58:08.222                      slm.16386                  low      0  slm: Set state of component 'pci-server-patchup' to 'initialized'
+Nov 15 14:58:08.222                      slm.16386                  low      0  slm: Set state of component 'devb' to 'starting'
+Nov 15 14:58:08.222                      slm.16386                  low      0  slm: [START] Component 'devb'
+Nov 15 14:58:08.223                      slm.16386                  low      0  slm: Component 'devb': Spawned process with pid 32773
+Nov 15 14:58:08.223                      slm.16386                  low      0  slm: Set state of component 'devb' to 'waiting'
+Nov 15 14:58:08.223                      slm.16386                  low      0  slm: [WAITFOR] Component 'devb'
+Nov 15 14:58:08.223                      slm.16386                  low      0  slm: Component 'devb': Retry waitfor action
+Nov 15 14:58:08.323                      slm.16386                  low      0  slm: [WAITFOR] Component 'devb'
+Nov 15 14:58:08.323                      slm.16386                  low      0  slm: Component 'devb': Retry waitfor action
+Nov 15 14:58:08.424                      slm.16386                  low      0  slm: [WAITFOR] Component 'devb'
+Nov 15 14:58:08.424                      slm.16386                  low      0  slm: Component 'devb': Retry waitfor action
+Nov 15 14:58:08.525                      slm.16386                  low      0  slm: [WAITFOR] Component 'devb'
+Nov 15 14:58:08.525                      slm.16386                  low      0  slm: Component 'devb': Retry waitfor action
+Nov 15 14:58:08.626                      slm.16386                  low      0  slm: [WAITFOR] Component 'devb'
+Nov 15 14:58:08.626                      slm.16386                  low      0  slm: Component 'devb': waitfor path '/dev/hd0' done
+Nov 15 14:58:08.626                      slm.16386                  low      0  slm: Set state of component 'devb' to 'initialized'
+Nov 15 14:58:08.626                      slm.16386                  low      0  slm: Set state of component 'root-fs' to 'starting'
+Nov 15 14:58:08.626                      slm.16386                  low      0  slm: [START] Component 'root-fs'
+Nov 15 14:58:08.627                      slm.16386                  low      0  slm: Component 'root-fs': Spawned process with pid 32774
+Nov 15 14:58:08.627                      slm.16386                  low      0  slm: Set state of component 'root-fs' to 'waiting'
+Nov 15 14:58:08.627                      slm.16386                  low      0  slm: [WAITFOR] Component 'root-fs'
+Nov 15 14:58:08.627                      slm.16386                  low      0  slm: Component 'root-fs': Retry waitfor action
+Nov 15 14:58:08.649                      slm.16386                  low      0  slm: Component 'root-fs' (pid 32774) died
+Nov 15 14:58:08.649                      slm.16386                  low      0  slm: [WAITFOR] Component 'root-fs'
+Nov 15 14:58:08.649                      slm.16386                  low      0  slm: Component 'root-fs': Retry waitfor action
+Nov 15 14:58:08.649                      slm.16386                  low      0  slm: [DEATH] Component 'root-fs'
+Nov 15 14:58:08.649                      slm.16386                  low      0  slm: Component 'root-fs' (pid 32774) exited as expected with status 0
+Nov 15 14:58:08.727                      slm.16386                  low      0  slm: [WAITFOR] Component 'root-fs'
+Nov 15 14:58:08.727                      slm.16386                  low      0  slm: Component 'root-fs': waitfor exits done
+Nov 15 14:58:08.727                      slm.16386                  low      0  slm: Set state of component 'root-fs' to 'initialized'
+Nov 15 14:58:08.727                      slm.16386                  low      0  slm: Set state of component 'random' to 'starting'
+Nov 15 14:58:08.727                      slm.16386                  low      0  slm: Set state of component 'devc' to 'starting'
+Nov 15 14:58:08.727                      slm.16386                  low      0  slm: Set state of component 'pipe' to 'starting'
+Nov 15 14:58:08.727                      slm.16386                  low      0  slm: Set state of component 'dumper' to 'starting'
+Nov 15 14:58:08.727                      slm.16386                  low      0  slm: Set state of component 'devc-pty' to 'starting'
+Nov 15 14:58:08.727                      slm.16386                  low      0  slm: Set state of component 'io-sock' to 'starting'
+Nov 15 14:58:08.727                      slm.16386                  low      0  slm: Set state of component 'mqueue' to 'starting'
+Nov 15 14:58:08.727                      slm.16386                  low      0  slm: Set state of component 'iousb' to 'starting'
+Nov 15 14:58:08.727                      slm.16386                  low      0  slm: [START] Component 'random'
+Nov 15 14:58:08.731                      slm.16386                  low      0  slm: Component 'random': Spawned process with pid 81926
+Nov 15 14:58:08.731                      slm.16386                  low      0  slm: Set state of component 'random' to 'waiting'
+Nov 15 14:58:08.731                      slm.16386                  low      0  slm: [START] Component 'devc'
+Nov 15 14:58:08.731                      slm.16386                  low      0  slm: Component 'devc': Spawned process with pid 81927
+Nov 15 14:58:08.731                      slm.16386                  low      0  slm: Set state of component 'devc' to 'waiting'
+Nov 15 14:58:08.731                      slm.16386                  low      0  slm: [START] Component 'pipe'
+Nov 15 14:58:08.733                      slm.16386                  low      0  slm: Component 'pipe': Spawned process with pid 81928
+Nov 15 14:58:08.733                      slm.16386                  low      0  slm: Set state of component 'pipe' to 'waiting'
+Nov 15 14:58:08.733                      slm.16386                  low      0  slm: [START] Component 'dumper'
+Nov 15 14:58:08.735                      slm.16386                  low      0  slm: Component 'dumper': Spawned process with pid 81929
+Nov 15 14:58:08.735                      slm.16386                  low      0  slm: Set state of component 'dumper' to 'initialized'
+Nov 15 14:58:08.735                      slm.16386                  low      0  slm: [START] Component 'devc-pty'
+Nov 15 14:58:08.737                      slm.16386                  low      0  slm: Component 'devc-pty': Spawned process with pid 81930
+Nov 15 14:58:08.737                      slm.16386                  low      0  slm: Set state of component 'devc-pty' to 'initialized'
+Nov 15 14:58:08.737                      slm.16386                  low      0  slm: [START] Component 'io-sock'
+Nov 15 14:58:08.751                      slm.16386                  low      0  slm: Component 'io-sock': Spawned process with pid 81931
+Nov 15 14:58:08.751                      slm.16386                  low      0  slm: Set state of component 'io-sock' to 'waiting'
+Nov 15 14:58:08.751                      slm.16386                  low      0  slm: [START] Component 'mqueue'
+Nov 15 14:58:08.752                      slm.16386                  low      0  slm: Component 'mqueue': Spawned process with pid 81932
+Nov 15 14:58:08.752                      slm.16386                  low      0  slm: Set state of component 'mqueue' to 'waiting'
+Nov 15 14:58:08.752                      slm.16386                  low      0  slm: [START] Component 'iousb'
+Nov 15 14:58:08.754                      slm.16386                  low      0  slm: Component 'iousb': Spawned process with pid 81933
+Nov 15 14:58:08.754                      slm.16386                  low      0  slm: Set state of component 'iousb' to 'initialized'
+Nov 15 14:58:08.754                      slm.16386                  low      0  slm: [WAITFOR] Component 'random'
+Nov 15 14:58:08.754                      slm.16386                  low      0  slm: Component 'random': waitfor path '/dev/random' done
+Nov 15 14:58:08.754                      slm.16386                  low      0  slm: Set state of component 'random' to 'initialized'
+Nov 15 14:58:08.754                      slm.16386                  low      0  slm: Set state of component 'fsevmgr' to 'starting'
+Nov 15 14:58:08.754                      slm.16386                  low      0  slm: [WAITFOR] Component 'devc'
+Nov 15 14:58:08.754                      slm.16386                  low      0  slm: Component 'devc': waitfor path '/dev/ser1' done
+Nov 15 14:58:08.754                      slm.16386                  low      0  slm: Set state of component 'devc' to 'initialized'
+Nov 15 14:58:08.754                      slm.16386                  low      0  slm: [WAITFOR] Component 'pipe'
+Nov 15 14:58:08.754                      slm.16386                  low      0  slm: Component 'pipe': waitfor path '/dev/pipe' done
+Nov 15 14:58:08.754                      slm.16386                  low      0  slm: Set state of component 'pipe' to 'initialized'
+Nov 15 14:58:08.754                      slm.16386                  low      0  slm: [WAITFOR] Component 'io-sock'
+Nov 15 14:58:08.754                      slm.16386                  low      0  slm: Component 'io-sock': waitfor path '/dev/socket' done
+Nov 15 14:58:08.754                      slm.16386                  low      0  slm: Set state of component 'io-sock' to 'initialized'
+Nov 15 14:58:08.754                      slm.16386                  low      0  slm: Set state of component 'network-init' to 'starting'
+Nov 15 14:58:08.754                      slm.16386                  low      0  slm: [WAITFOR] Component 'mqueue'
+Nov 15 14:58:08.754                      slm.16386                  low      0  slm: Component 'mqueue': waitfor path '/dev/mqueue' done
+Nov 15 14:58:08.754                      slm.16386                  low      0  slm: Set state of component 'mqueue' to 'initialized'
+Nov 15 14:58:08.754                      slm.16386                  low      0  slm: [START] Component 'fsevmgr'
+Nov 15 14:58:08.754                      slm.16386                  low      0  slm: Component 'fsevmgr': Spawned process with pid 81934
+Nov 15 14:58:08.754                      slm.16386                  low      0  slm: Set state of component 'fsevmgr' to 'initialized'
+Nov 15 14:58:08.754                      slm.16386                  low      0  slm: [START] Component 'network-init'
+Nov 15 14:58:08.755                      slm.16386                  low      0  slm: Component 'network-init': Spawned process with pid 81935
+Nov 15 14:58:08.755                      slm.16386                  low      0  slm: Set state of component 'network-init' to 'waiting'
+Nov 15 14:58:08.755                      slm.16386                  low      0  slm: [WAITFOR] Component 'network-init'
+Nov 15 14:58:08.755                      slm.16386                  low      0  slm: Component 'network-init': Retry waitfor action
+Nov 15 14:58:08.856                      slm.16386                  low      0  slm: [WAITFOR] Component 'network-init'
+Nov 15 14:58:08.856                      slm.16386                  low      0  slm: Component 'network-init': Retry waitfor action
+Nov 15 14:58:08.957                      slm.16386                  low      0  slm: [WAITFOR] Component 'network-init'
+Nov 15 14:58:08.957                      slm.16386                  low      0  slm: Component 'network-init': Retry waitfor action
+Nov 15 14:58:09.058                      slm.16386                  low      0  slm: [WAITFOR] Component 'network-init'
+Nov 15 14:58:09.058                      slm.16386                  low      0  slm: Component 'network-init': Retry waitfor action
+Nov 15 14:58:09.159                      slm.16386                  low      0  slm: [WAITFOR] Component 'network-init'
+Nov 15 14:58:09.159                      slm.16386                  low      0  slm: Component 'network-init': Retry waitfor action
+Nov 15 14:58:09.260                      slm.16386                  low      0  slm: [WAITFOR] Component 'network-init'
+Nov 15 14:58:09.260                      slm.16386                  low      0  slm: Component 'network-init': Retry waitfor action
+Nov 15 14:58:09.361                      slm.16386                  low      0  slm: [WAITFOR] Component 'network-init'
+Nov 15 14:58:09.361                      slm.16386                  low      0  slm: Component 'network-init': Retry waitfor action
+Nov 15 14:58:09.462                      slm.16386                  low      0  slm: [WAITFOR] Component 'network-init'
+Nov 15 14:58:09.462                      slm.16386                  low      0  slm: Component 'network-init': Retry waitfor action
+Nov 15 14:58:09.563                      slm.16386                  low      0  slm: [WAITFOR] Component 'network-init'
+Nov 15 14:58:09.563                      slm.16386                  low      0  slm: Component 'network-init': Retry waitfor action
+Nov 15 14:58:09.664                      slm.16386                  low      0  slm: [WAITFOR] Component 'network-init'
+Nov 15 14:58:09.664                      slm.16386                  low      0  slm: Component 'network-init': Retry waitfor action
+Nov 15 14:58:09.765                      slm.16386                  low      0  slm: [WAITFOR] Component 'network-init'
+Nov 15 14:58:09.765                      slm.16386                  low      0  slm: Component 'network-init': Retry waitfor action
+Nov 15 14:58:09.803                      slm.16386                  low      0  slm: Component 'network-init' (pid 81935) died
+Nov 15 14:58:09.803                      slm.16386                  low      0  slm: [WAITFOR] Component 'network-init'
+Nov 15 14:58:09.803                      slm.16386                  low      0  slm: Component 'network-init': Retry waitfor action
+Nov 15 14:58:09.803                      slm.16386                  low      0  slm: [DEATH] Component 'network-init'
+Nov 15 14:58:09.803                      slm.16386                  low      0  slm: Component 'network-init' (pid 81935) exited as expected with status 0
+Nov 15 14:58:09.866                      slm.16386                  low      0  slm: [WAITFOR] Component 'network-init'
+Nov 15 14:58:09.866                      slm.16386                  low      0  slm: Component 'network-init': waitfor exits done
+Nov 15 14:58:09.866                      slm.16386                  low      0  slm: Set state of component 'network-init' to 'initialized'
+Nov 15 14:58:09.866                      slm.16386                  low      0  slm: Set state of component 'qconn' to 'starting'
+Nov 15 14:58:09.866                      slm.16386                  low      0  slm: Set state of component 'post_start' to 'starting'
+Nov 15 14:58:09.866                      slm.16386                  low      0  slm: Set state of component 'set-host' to 'starting'
+Nov 15 14:58:09.866                      slm.16386                  low      0  slm: [START] Component 'qconn'
+Nov 15 14:58:09.868                      slm.16386                  low      0  slm: Component 'qconn': Spawned process with pid 155663
+Nov 15 14:58:09.868                      slm.16386                  low      0  slm: Set state of component 'qconn' to 'initialized'
+Nov 15 14:58:09.868                      slm.16386                  low      0  slm: [START] Component 'post_start'
+Nov 15 14:58:09.868                      slm.16386                  low      0  slm: Component 'post_start': Spawned process with pid 155664
+Nov 15 14:58:09.868                      slm.16386                  low      0  slm: Set state of component 'post_start' to 'waiting'
+Nov 15 14:58:09.868                      slm.16386                  low      0  slm: [START] Component 'set-host'
+Nov 15 14:58:09.868                      slm.16386                  low      0  slm: Component 'set-host': system(setconf _CS_HOSTNAME qnxqemu)
+Nov 15 14:58:09.871                      slm.16386                  low      0  slm: Set state of component 'set-host' to 'initialized'
+Nov 15 14:58:09.871                      slm.16386                  low      0  slm: Set state of component 'ca-trust-init' to 'starting'
+Nov 15 14:58:09.871                      slm.16386                  low      0  slm: Set state of component 'apk_start' to 'starting'
+Nov 15 14:58:09.871                      slm.16386                  low      0  slm: [WAITFOR] Component 'post_start'
+Nov 15 14:58:09.871                      slm.16386                  low      0  slm: Component 'post_start': Retry waitfor action
+Nov 15 14:58:09.871                      slm.16386                  low      0  slm: [START] Component 'ca-trust-init'
+Nov 15 14:58:09.872                      slm.16386                  low      0  slm: Component 'ca-trust-init': Spawned process with pid 172049
+Nov 15 14:58:09.872                      slm.16386                  low      0  slm: Set state of component 'ca-trust-init' to 'waiting'
+Nov 15 14:58:09.872                      slm.16386                  low      0  slm: [START] Component 'apk_start'
+Nov 15 14:58:09.873                      slm.16386                  low      0  slm: Component 'apk_start': Spawned process with pid 176148
+Nov 15 14:58:09.873                      slm.16386                  low      0  slm: Set state of component 'apk_start' to 'waiting'
+Nov 15 14:58:09.873                      slm.16386                  low      0  slm: [WAITFOR] Component 'ca-trust-init'
+Nov 15 14:58:09.873                      slm.16386                  low      0  slm: Component 'ca-trust-init': Retry waitfor action
+Nov 15 14:58:09.873                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:09.873                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:09.884                      slm.16386                  low      0  slm: Component 'ca-trust-init' (pid 172049) died
+Nov 15 14:58:09.884                      slm.16386                  low      0  slm: [WAITFOR] Component 'post_start'
+Nov 15 14:58:09.884                      slm.16386                  low      0  slm: Component 'post_start': Retry waitfor action
+Nov 15 14:58:09.884                      slm.16386                  low      0  slm: [WAITFOR] Component 'ca-trust-init'
+Nov 15 14:58:09.884                      slm.16386                  low      0  slm: Component 'ca-trust-init': Retry waitfor action
+Nov 15 14:58:09.884                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:09.884                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:09.884                      slm.16386                  low      0  slm: [DEATH] Component 'ca-trust-init'
+Nov 15 14:58:09.884                      slm.16386                  low      0  slm: Component 'ca-trust-init' (pid 172049) exited as expected with status 0
+Nov 15 14:58:09.971                      slm.16386                  low      0  slm: [WAITFOR] Component 'post_start'
+Nov 15 14:58:09.971                      slm.16386                  low      0  slm: Component 'post_start': Retry waitfor action
+Nov 15 14:58:09.971                      slm.16386                  low      0  slm: [WAITFOR] Component 'ca-trust-init'
+Nov 15 14:58:09.971                      slm.16386                  low      0  slm: Component 'ca-trust-init': waitfor exits done
+Nov 15 14:58:09.971                      slm.16386                  low      0  slm: Set state of component 'ca-trust-init' to 'initialized'
+Nov 15 14:58:09.971                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:09.971                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:10.072                      slm.16386                  low      0  slm: [WAITFOR] Component 'post_start'
+Nov 15 14:58:10.072                      slm.16386                  low      0  slm: Component 'post_start': Retry waitfor action
+Nov 15 14:58:10.072                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:10.072                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:10.173                      slm.16386                  low      0  slm: [WAITFOR] Component 'post_start'
+Nov 15 14:58:10.173                      slm.16386                  low      0  slm: Component 'post_start': Retry waitfor action
+Nov 15 14:58:10.173                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:10.173                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:10.276                      slm.16386                  low      0  slm: [WAITFOR] Component 'post_start'
+Nov 15 14:58:10.276                      slm.16386                  low      0  slm: Component 'post_start': Retry waitfor action
+Nov 15 14:58:10.276                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:10.276                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:10.376                      slm.16386                  low      0  slm: [WAITFOR] Component 'post_start'
+Nov 15 14:58:10.376                      slm.16386                  low      0  slm: Component 'post_start': Retry waitfor action
+Nov 15 14:58:10.376                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:10.376                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:10.452                      slm.16386                  low      0  slm: Component 'post_start' (pid 155664) died
+Nov 15 14:58:10.452                      slm.16386                  low      0  slm: [WAITFOR] Component 'post_start'
+Nov 15 14:58:10.452                      slm.16386                  low      0  slm: Component 'post_start': Retry waitfor action
+Nov 15 14:58:10.452                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:10.452                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:10.452                      slm.16386                  low      0  slm: [DEATH] Component 'post_start'
+Nov 15 14:58:10.452                      slm.16386                  low      0  slm: Component 'post_start' (pid 155664) exited as expected with status 0
+Nov 15 14:58:10.477                      slm.16386                  low      0  slm: [WAITFOR] Component 'post_start'
+Nov 15 14:58:10.477                      slm.16386                  low      0  slm: Component 'post_start': waitfor exits done
+Nov 15 14:58:10.477                      slm.16386                  low      0  slm: Set state of component 'post_start' to 'initialized'
+Nov 15 14:58:10.477                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:10.477                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:10.578                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:10.578                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:10.679                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:10.679                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:10.780                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:10.780                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:10.881                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:10.881                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:10.982                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:10.982                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:11.083                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:11.083                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:11.184                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:11.184                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:11.285                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:11.285                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:11.386                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:11.386                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:11.487                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:11.487                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:11.588                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:11.588                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:11.689                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:11.689                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:11.790                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:11.790                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:11.891                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:11.891                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:11.992                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:11.992                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:12.093                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:12.093                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:12.194                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:12.194                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:12.295                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:12.295                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:12.396                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:12.396                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:12.497                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:12.497                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:12.598                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:12.598                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:12.699                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:12.699                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:12.800                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:12.800                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:12.901                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:12.901                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:13.002                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:13.002                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:13.103                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:13.103                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:13.204                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:13.204                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:13.305                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:13.305                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:13.406                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:13.406                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:13.507                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:13.507                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:13.608                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:13.608                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:13.709                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:13.709                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:13.810                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:13.810                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:13.915                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:13.915                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:13.924                      slm.16386                  low      0  slm: Component 'apk_start' (pid 176148) died
+Nov 15 14:58:13.924                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:13.924                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 15 14:58:13.924                      slm.16386                  low      0  slm: [DEATH] Component 'apk_start'
+Nov 15 14:58:13.924                      slm.16386                  low      0  slm: Component 'apk_start' (pid 176148) exited as expected with status 0
+Nov 15 14:58:14.025                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 15 14:58:14.025                      slm.16386                  low      0  slm: Component 'apk_start': waitfor exits done
+Nov 15 14:58:14.025                      slm.16386                  low      0  slm: Set state of component 'apk_start' to 'initialized'
+Nov 15 14:58:14.025                      slm.16386                  low      0  slm: Set state of component 'console' to 'starting'
+Nov 15 14:58:14.025                      slm.16386                  low      0  slm: Set state of component 'pam' to 'starting'
+Nov 15 14:58:14.025                      slm.16386                  low      0  slm: [START] Component 'console'
+Nov 15 14:58:14.028                      slm.16386                  low      0  slm: Component 'console': Spawned process with pid 417812
+Nov 15 14:58:14.028                      slm.16386                  low      0  slm: Set state of component 'console' to 'initialized'
+Nov 15 14:58:14.028                      slm.16386                  low      0  slm: [START] Component 'pam'
+Nov 15 14:58:14.029                      slm.16386                  low      0  slm: Component 'pam': Spawned process with pid 417815
+Nov 15 14:58:14.029                      slm.16386                  low      0  slm: Set state of component 'pam' to 'waiting'
+Nov 15 14:58:14.029                      slm.16386                  low      0  slm: [WAITFOR] Component 'pam'
+Nov 15 14:58:14.029                      slm.16386                  low      0  slm: Component 'pam': Retry waitfor action
+Nov 15 14:58:14.055                      slm.16386                  low      0  slm: Component 'pam' (pid 417815) died
+Nov 15 14:58:14.055                      slm.16386                  low      0  slm: [WAITFOR] Component 'pam'
+Nov 15 14:58:14.055                      slm.16386                  low      0  slm: Component 'pam': Retry waitfor action
+Nov 15 14:58:14.055                      slm.16386                  low      0  slm: [DEATH] Component 'pam'
+Nov 15 14:58:14.055                      slm.16386                  low      0  slm: Component 'pam' (pid 417815) exited as expected with status 0
+Nov 15 14:58:14.129                      slm.16386                  low      0  slm: [WAITFOR] Component 'pam'
+Nov 15 14:58:14.129                      slm.16386                  low      0  slm: Component 'pam': waitfor exits done
+Nov 15 14:58:14.129                      slm.16386                  low      0  slm: Set state of component 'pam' to 'initialized'
+Nov 15 14:58:14.129                      slm.16386                  low      0  slm: Set state of component 'ssh' to 'starting'
+Nov 15 14:58:14.129                      slm.16386                  low      0  slm: [START] Component 'ssh'
+Nov 15 14:58:14.130                      slm.16386                  low      0  slm: Component 'ssh': Spawned process with pid 450583
+Nov 15 14:58:14.130                      slm.16386                  low      0  slm: Set state of component 'ssh' to 'initialized'
+Nov 15 14:58:08.298                      slm.16386                  low      0  qh: slog2 initialized
+Nov 15 14:58:08.298                      slm.16386                  low      0  slm: [WAITFOR] Component 'slog2'
+Nov 15 14:58:08.298                      slm.16386                  low      0  slm: Component 'slog2': waitfor path '/dev/slog' done
+Nov 15 14:58:08.298                      slm.16386                  low      0  slm: Set state of component 'slog2' to 'initialized'
+Nov 15 14:58:08.298                      slm.16386                  low      0  slm: Set state of component 'pci-server' to 'starting'
+Nov 15 14:58:08.298                      slm.16386                  low      0  slm: [START] Component 'pci-server'
+Nov 15 14:58:08.298                      slm.16386                  low      0  slm: Component 'pci-server': Spawned process with pid 20484
+Nov 15 14:58:08.298                      slm.16386                  low      0  slm: Set state of component 'pci-server' to 'waiting'
+Nov 15 14:58:08.298                      slm.16386                  low      0  slm: [WAITFOR] Component 'pci-server'
+Nov 15 14:58:08.295                      slm.16386                  low      0  slm: Component 'pci-server': Retry waitfor action
+Nov 15 14:59:41.901                    slm.1069094                  low*     0  slm: [COMMAND] startup 'all'
+Nov 15 14:59:41.901                    slm.1069094                  low      0  slm: Component 'cv-gate': Mark active
+Nov 15 14:59:41.901                    slm.1069094                  low      0  slm: Component 'cv-scope': Mark active
+Nov 15 14:59:41.901                    slm.1069094                  low      0  slm: Component 'cv-reader': Mark active
+Nov 15 14:59:41.901                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 14:59:41.904                    slm.1069094                  low      0  slm: [START] Component 'cv-scope'
+Nov 15 14:59:41.908                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 14:59:41.917                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 15 14:59:41.917                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 14:59:41.937                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 15 14:59:41.937                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 14:59:41.958                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 15 14:59:41.958                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 14:59:41.979                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 15 14:59:41.979                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 14:59:42.000                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 15 14:59:42.000                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 14:59:42.021                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 15 14:59:42.021                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 14:59:42.042                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 15 14:59:42.042                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 14:59:42.051                cv_gate.1081384            clearview*     0  cv-gate: could not subscribe to cv-reader death: File exists
+Nov 15 14:59:42.052                cv_gate.1081384            clearview      0  cv-gate: up: stale 400 ms, max reading age 250 ms
+Nov 15 14:59:42.063                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 15 14:59:42.063                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 14:59:42.084                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 14:59:42.105                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 14:59:42.126                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 14:59:42.147                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 14:59:42.168                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 14:59:42.189                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 14:59:42.210                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 14:59:42.231                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 14:59:42.252                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 14:59:42.265               cv_scope.1081385            clearview*     0  cv-scope: up: 854x480 into /clearview.frames
+Nov 15 14:59:42.273                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 14:59:42.289              cv_reader.1081386            clearview*     0  cv-reader: up: /data/clearview/share/clearview_reader.onnx, 2 threads
+Nov 15 15:00:16.707                cv_gate.1081384            clearview      0  cv-gate: say 1 missing 0x1 (45.6 ms after capture)
+Nov 15 15:01:38.787                cv_gate.1081384            clearview      0  cv-gate: say 3 missing 0x0 (2420.3 ms after capture)
+Nov 15 15:02:18.743                cv_gate.1081384            clearview      0  cv-gate: say 3 missing 0x0 (2475.7 ms after capture)
+Nov 15 15:02:28.504                    slm.1069094                  low      0  slm: [DEATH] Component 'cv-reader'
+Nov 15 15:02:28.504                    slm.1069094                 high*     0  slm: Component 'cv-reader' (pid 1081386) terminated by uncaught signal 11
+Nov 15 15:02:28.505                    slm.1069094                  low      0  slm: [STOP] Component 'cv-reader'
+Nov 15 15:02:28.505                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:28.605                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:28.706                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:28.807                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:28.908                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:29.009                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:29.110                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:29.212                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:29.312                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:29.413                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:29.505                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:29.652              cv_reader.3760162            clearview*     0  cv-reader: up: /data/clearview/share/clearview_reader.onnx, 2 threads
+Nov 15 15:02:42.656                    slm.1069094                  low      0  slm: [DEATH] Component 'cv-reader'
+Nov 15 15:02:42.656                    slm.1069094                 high      0  slm: Component 'cv-reader' (pid 3760162) terminated by uncaught signal 9
+Nov 15 15:02:42.656                    slm.1069094                  low      0  slm: [STOP] Component 'cv-reader'
+Nov 15 15:02:42.656                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:42.757                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:42.858                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:42.888                cv_gate.1081384            clearview      0  cv-gate: say 3 missing 0x0 (2420.7 ms after capture)
+Nov 15 15:02:42.959                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:43.060                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:43.161                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:43.263                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:43.363                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:43.464                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:43.565                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:43.666                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:43.767                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:43.868                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:43.969                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:44.070                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:44.171                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:44.272                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:44.373                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:44.474                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:44.575                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:44.657                    slm.1069094                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:02:44.807              cv_reader.3862562            clearview*     0  cv-reader: up: /data/clearview/share/clearview_reader.onnx, 2 threads
+Nov 15 15:02:58.855                    slm.1069094                  low      0  slm: [DEATH] Component 'cv-gate'
+Nov 15 15:02:58.855                    slm.1069094                 high      0  slm: Component 'cv-gate' (pid 1081384) terminated by uncaught signal 9
+Nov 15 15:02:58.855                    slm.1069094                  low      0  slm: [STOP] Component 'cv-gate'
+Nov 15 15:02:58.855                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:02:58.956                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:02:59.057                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:02:59.158                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:02:59.259                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:02:59.360                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:02:59.461                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:02:59.562                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:02:59.663                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:02:59.764                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:02:59.856                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:02:59.858                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 15 15:02:59.878                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 15 15:02:59.884                cv_gate.3960867            clearview*     0  cv-gate: up: stale 400 ms, max reading age 250 ms
+Nov 15 15:02:59.899                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 15 15:03:20.562                    slm.1069094                  low      0  slm: [DEATH] Component 'cv-gate'
+Nov 15 15:03:20.562                    slm.1069094                 high      0  slm: Component 'cv-gate' (pid 3960867) terminated by uncaught signal 9
+Nov 15 15:03:20.563                    slm.1069094                  low      0  slm: [STOP] Component 'cv-gate'
+Nov 15 15:03:20.563                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:03:20.663                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:03:20.764                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:03:20.865                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:03:20.966                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:03:21.067                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:03:21.168                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:03:21.269                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:03:21.370                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:03:21.471                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:03:21.572                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:03:21.673                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:03:21.774                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:03:21.875                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:03:21.976                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:03:22.077                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:03:22.178                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:03:22.279                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:03:22.380                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:03:22.481                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:03:22.563                    slm.1069094                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:03:22.565                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 15 15:03:22.585                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 15 15:03:22.586                cv_gate.4931619            clearview*     0  cv-gate: up: stale 400 ms, max reading age 250 ms
+Nov 15 15:03:22.606                    slm.1069094                  low      0  slm: [WAITFOR] Component 'cv-gate'

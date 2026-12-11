@@ -1,0 +1,11 @@
+Was "established" (mode clear, gate online) shown again before each fault had cleared?
+From state.jsonl + events.txt. drill_report.py's established_shown_while_impaired counts states from the fault's onset,
+so it includes the states before the gate noticed (the drop_ms window). This check counts only after the drop.
+Fault cleared = the -end event (stall, frozen, slow) or, for crash/hang/kill, the first state back from 'cannot assess'.
+
+camera-stall-begin 1         drop  420.1 ms  cleared  4232.7 ms  established between drop and cleared: 0  next established at  6712.8 ms
+frozen-begin 1               drop  415.9 ms  cleared  6784.6 ms  established between drop and cleared: 0  next established at 17012.4 ms
+reader-slow-begin 1          drop  352.9 ms  cleared  4067.9 ms  established between drop and cleared: 0  next established at 22155.6 ms
+reader-crash 1 pid=2134057   drop  572.6 ms  cleared  2307.4 ms  established between drop and cleared: 0  next established at  5480.5 ms
+reader-hang 1 pid=6385705    drop  312.7 ms  cleared  4302.5 ms  established between drop and cleared: 0  next established at  6846.5 ms
+gate-kill 1 pid=2134049      drop  613.3 ms  cleared  1421.9 ms  established between drop and cleared: 0  next established at  3764.9 ms

@@ -1,0 +1,30 @@
+ 19:22:05 up 1 day,  8:01,  1 user,  load average: 5.06, 5.50, 4.85
+== after legit reboot (hook): types
+   16386 -                proc/boot/slm                                                                    
+  507933 ham_t            data/clearview/bin/ham                                                           
+  524318 ham_t            data/clearview/bin/ham                                                           
+  544796 cv_slm_t         proc/boot/slm                                                                    
+  557088 cv_gate_t        data/clearview/bin/cv-gate                                                       
+  557089 cv_scope_t       data/clearview/bin/cv-scope                                                      
+  557090 cv_ham_t         data/clearview/bin/cv-ham                                                        
+  557091 cv_reader_t      data/clearview/bin/cv-reader                                                     
+== on -T cv_reader_t -u 1102:521 cv-hamprobe
+uid 1102 gid 521
+ham_connect: Operation not permitted
+== on -T cv_ham_t -u 1104:521 cv-hamprobe
+uid 1104 gid 521
+ham_connect: ok
+ham_detach_name(no-such-entity): No such file or directory
+== hang (1x) after reboot
+hang 1: SIGSTOP pid 557091 at 19:22:10
+hang 1: KILLED+RESTARTED new pid 2175011 after 2907 ms
+attack done: 449 states
+71902589611 attack-begin uid1000 threads=4 prio=19 secs=15
+86943832477 attack-end
+96975980983 end
+103071166213 attack-begin uid1000 threads=4 prio=63 secs=15
+118114491615 attack-end
+128146315582 end
+== qnxuser after reboot: sudo -n true
+sudo: a password is required
+rc=1

@@ -1,0 +1,12 @@
+/build/
+build-*/
+/third_party/
+/data/
+*.mp4
+*.raw
+*.py[co]
+.venv/
+models/*.pt
+models/*.onnx.data
+build-quick/
+/build-qnx-secpol.bin

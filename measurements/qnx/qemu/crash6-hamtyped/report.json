@@ -1,0 +1,51 @@
+{
+ "summary": {
+  "reader-crash": {
+   "n": 3,
+   "detected": 3,
+   "detect_ms": [
+    153.8,
+    298.2,
+    261.7
+   ],
+   "established_while_impaired": 8,
+   "recovered": 3
+  }
+ },
+ "faults": [
+  {
+   "fault": "reader-crash 1 pid=81145900",
+   "shown_before": "clear",
+   "drop_ms": 153.8,
+   "detect_ms": 153.8,
+   "shown": "blind:1",
+   "established_shown_while_impaired": 2,
+   "established_ms_from_onset": 113.0,
+   "back_ms_after_fault_start": 1250.4,
+   "fault_ms": null
+  },
+  {
+   "fault": "reader-crash 2 pid=82452524",
+   "shown_before": "clear",
+   "drop_ms": 298.2,
+   "detect_ms": 298.2,
+   "shown": "blind:1",
+   "established_shown_while_impaired": 3,
+   "established_ms_from_onset": 215.1,
+   "back_ms_after_fault_start": 2260.7,
+   "fault_ms": null
+  },
+  {
+   "fault": "reader-crash 3 pid=82583596",
+   "shown_before": "clear",
+   "drop_ms": 261.7,
+   "detect_ms": 261.7,
+   "shown": "blind:1",
+   "established_shown_while_impaired": 3,
+   "established_ms_from_onset": 225.0,
+   "back_ms_after_fault_start": 3257.9,
+   "fault_ms": null
+  }
+ ],
+ "states": 237
+}

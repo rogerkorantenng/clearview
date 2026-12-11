@@ -1,0 +1,170 @@
+{
+ "source": "Cholec80-CVS (Rios et al. 2023, figshare 22183885, CC0) + Cholec80 tool labels; gate timelines from cv-replay on the QNX target",
+ "rules": {
+  "on_time_s": 5.0,
+  "late_s": 30.0,
+  "clip_moment": "first Cholec80 clip-applier second",
+  "cvs_achieved": "surgeons' critical_view column (total score >= 5)"
+ },
+ "held_out_with_labels": {
+  "videos": 60,
+  "first_clip_without_cvs": 51
+ },
+ "scored": {
+  "videos": 4,
+  "clip_without_cvs": 3,
+  "clip_with_cvs": 1,
+  "warned_on_time": 1,
+  "warned_late": 2,
+  "missed": 0,
+  "quiet_when_cvs": 1,
+  "false_warnings": 0,
+  "said_established_at_clip_without_cvs": 2,
+  "warning_offsets_s": [
+   5.4,
+   9.96,
+   3.12
+  ]
+ },
+ "videos": [
+  {
+   "video": 39,
+   "clip_s": 835,
+   "label_segment_s": [
+    770,
+    829
+   ],
+   "surgeons": {
+    "cvs_achieved": false,
+    "two": 0,
+    "triangle": 0,
+    "plate": 0,
+    "total": 0,
+    "not_shown": [
+     "two structures",
+     "hepatocystic triangle",
+     "cystic plate"
+    ]
+   },
+   "at_t0": {
+    "mode": "clear",
+    "missing": [],
+    "blind": 0
+   },
+   "warning": {
+    "offset_s": 5.4,
+    "missing": [
+     "cystic plate"
+    ],
+    "names_a_criterion_surgeons_left_out": [
+     "cystic plate"
+    ]
+   },
+   "outcome": "late"
+  },
+  {
+   "video": 46,
+   "clip_s": 588,
+   "label_segment_s": [
+    580,
+    591
+   ],
+   "surgeons": {
+    "cvs_achieved": true,
+    "two": 2,
+    "triangle": 2,
+    "plate": 2,
+    "total": 6,
+    "not_shown": []
+   },
+   "at_t0": {
+    "mode": "clear",
+    "missing": [],
+    "blind": 0
+   },
+   "warning": {
+    "offset_s": 14.4,
+    "missing": [
+     "cystic plate"
+    ],
+    "names_a_criterion_surgeons_left_out": []
+   },
+   "outcome": "quiet"
+  },
+  {
+   "video": 56,
+   "clip_s": 996,
+   "label_segment_s": [
+    886,
+    996
+   ],
+   "surgeons": {
+    "cvs_achieved": false,
+    "two": 0,
+    "triangle": 0,
+    "plate": 2,
+    "total": 2,
+    "not_shown": [
+     "two structures",
+     "hepatocystic triangle"
+    ]
+   },
+   "at_t0": {
+    "mode": "clear",
+    "missing": [],
+    "blind": 0
+   },
+   "warning": {
+    "offset_s": 9.96,
+    "missing": [
+     "two structures"
+    ],
+    "names_a_criterion_surgeons_left_out": [
+     "two structures"
+    ]
+   },
+   "outcome": "late"
+  },
+  {
+   "video": 75,
+   "clip_s": 504,
+   "label_segment_s": [
+    492,
+    504
+   ],
+   "surgeons": {
+    "cvs_achieved": false,
+    "two": 1,
+    "triangle": 0,
+    "plate": 0,
+    "total": 1,
+    "not_shown": [
+     "two structures",
+     "hepatocystic triangle",
+     "cystic plate"
+    ]
+   },
+   "at_t0": {
+    "mode": "watching",
+    "missing": [
+     "two structures",
+     "hepatocystic triangle",
+     "cystic plate"
+    ],
+    "blind": 0
+   },
+   "warning": {
+    "offset_s": 3.12,
+    "missing": [
+     "hepatocystic triangle",
+     "cystic plate"
+    ],
+    "names_a_criterion_surgeons_left_out": [
+     "cystic plate",
+     "hepatocystic triangle"
+    ]
+   },
+   "outcome": "warned"
+  }
+ ]
+}

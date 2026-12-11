@@ -1,0 +1,97 @@
+# Security policy for the clip gate (QNX 8.0 secpol language).
+#
+# One type per process, each with only what it needs:
+#   cv_reader_t   runs the model on frames it can only read (a per-pid, read-only
+#                 shm handle from cv-scope). Its own public channel for frame
+#                 pulses, FIFO up to 25 (above the logins' cap of 19), and connect
+#                 rights to the gate's reading channel and the cv-ham broker only.
+#                 No pathspace, no network, no HAM. It can still spawn, but a child
+#                 is born in cv_reader_t with the same uid: tools/qemu/target/turncoat.sh runs the
+#                 hostile-reader suite from both.
+#   cv_gate_t     FIFO 40, its two channels, /dev/clearview/{state,status}.
+#   /dev/clearview and the reading channel are both cv_gate_t channels.
+#   secpolcompile refuses a relabelled cv_state_t ("cannot be allowed to connect
+#   to type 'cv_gate_t' as it is relabeled"), so the gate checks the sender
+#   itself: a Reading from any process not of type cv_reader_t gets EPERM.
+#
+# How each process gets its type on the QEMU target: our slm instance runs in
+# cv_slm_t (config/qnx/qemu/guest-additions.secpol) and starts every component in
+# its type and uid (config/qnx/qemu/clearview-qemu-secpol.slm.xml).
+#
+# 8.0: ChannelCreate() without _NTO_CHF_PRIVATE and dispatch_create() need the
+# public_channel ability (PROCMGR_AID_PUBLIC_CHANNEL).
+#
+# Build: tools/qemu/install-on-guest.sh runs
+#   secpolcompile -m -o secpol-qsti.bin clearview.secpol qemu/guest-additions.secpol
+# and tools/qemu/target/load-policy.sh pushes it. ham_t, sensor_t, snd_t and
+# screen_t are declared here because the quick-start image boots with no policy;
+# guest-additions.secpol starts HAM in ham_t.
+
+type cv_gate_t;
+type cv_reader_t;
+type cv_scope_t;
+type cv_voice_t;
+type cv_monitor_t;
+type cv_ham_t;
+
+# Placeholders for image services (see step 1 above).
+type ham_t;
+type sensor_t;
+type snd_t;
+type screen_t;
+
+# ---- cv-gate ------------------------------------------------------------------
+allow cv_gate_t self:ability {
+    nonroot
+    priority:1-40          # SCHED_FIFO 40, and no higher
+    pathspace              # resmgr_attach /dev/clearview/...
+    public_channel         # reading channel (ChannelCreate) and the resmgr (dispatch_create)
+};
+allow_attach cv_gate_t /dev/clearview/state;
+allow_attach cv_gate_t /dev/clearview/status;
+allow cv_gate_t ham_t:channel connect;          # gate heartbeat; gate's own notify condition
+
+# ---- cv-reader: the isolated one ------------------------------------------------
+allow cv_reader_t self:ability {
+    nonroot
+    priority:1-25          # SCHED_FIFO 25: above every login (procnto -P 20 caps them at 19),
+                           # below the camera (30), the voice (35) and the gate (40)
+    public_channel         # the frame-bell channel cv-scope pulses
+    connection             # MsgSendPulse to a channel of another uid (the broker, 1104) needs
+                           # PROCMGR_AID_CONNECTION; without it every beat failed with EPERM.
+                           # Which channels it may reach is still limited by the connect rules below.
+};
+allow cv_reader_t cv_gate_t:channel connect;     # MsgSend readings: the only peer
+allow cv_reader_t cv_ham_t:channel connect;      # heartbeat pulses to the cv-ham beat broker
+# No `cv_reader_t ham_t:channel connect`: HAM has no per-entity ACL, so a reader
+# that could reach HAM could ham_detach the gate's watch. The broker (cv-ham --broker, in
+# cv_ham_t) beats HAM for it. If the broker is missing the reader marks every Reading
+# kReaderNoWatchdog and the monitor shows "degraded" (never silent).
+
+# ---- cv-scope ---------------------------------------------------------------------
+allow cv_scope_t self:ability {
+    nonroot
+    priority:1-30
+    public_channel         # the ring-handle channel: readers and the monitor ask it for the ring
+};
+allow cv_scope_t cv_reader_t:channel connect;    # frame pulses
+# The frame ring is an anonymous shm object; cv-scope hands a read-only shm_create_handle()
+# for the asker's pid to these two types only (and checks the type itself too).
+allow cv_reader_t cv_scope_t:channel connect;
+allow cv_monitor_t cv_scope_t:channel connect;
+allow cv_scope_t sensor_t:channel connect;       # libcamapi -> Sensor Framework
+
+# ---- consumers of /dev/clearview ---------------------------------------------------
+allow cv_voice_t self:ability { nonroot priority:1-35 };
+allow cv_voice_t cv_gate_t:channel connect;     # /dev/clearview/state
+allow cv_voice_t snd_t:channel connect;
+allow cv_monitor_t self:ability { nonroot };
+allow cv_monitor_t cv_gate_t:channel connect;   # /dev/clearview/state
+allow cv_monitor_t screen_t:channel connect;
+
+# ---- HAM wiring ----------------------------------------------------------------------
+allow cv_ham_t self:ability { nonroot public_channel mem_lock priority:1-26 };  # above the reader (25) and the login cap (19)
+allow cv_ham_t ham_t:channel connect;            # ham_attach / conditions / actions
+# HAM spawns the reader in its own, smaller type and may pulse the gate.
+allow ham_t self:ability { settypeid:cv_reader_t };
+allow ham_t cv_gate_t:channel connect;

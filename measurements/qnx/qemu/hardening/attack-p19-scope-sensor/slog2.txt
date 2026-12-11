@@ -1,0 +1,60 @@
+Dec 10 11:19:37.343                    slm.2486306                  low      0  slm: Component 'cv-reader': Mark active
+Dec 10 11:19:37.343                    slm.2486306                  low      0  slm: [START] Component 'cv-gate'
+Dec 10 11:19:37.345                    slm.2486306                  low      0  slm: [START] Component 'cv-scope'
+Dec 10 11:19:37.345                    slm.2486306                  low      0  slm: [START] Component 'cv-hambroker'
+Dec 10 11:19:37.357                    slm.2486306                  low      0  slm: [START] Component 'cv-voice'
+Dec 10 11:19:37.359                    slm.2486306                  low      0  slm: [START] Component 'cv-reader'
+Dec 10 11:19:37.361                    slm.2486306                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Dec 10 11:19:37.361                    slm.2486306                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Dec 10 11:19:37.361                    slm.2486306                  low      0  slm: [WAITFOR] Component 'cv-hambroker'
+Dec 10 11:19:37.382                    slm.2486306                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Dec 10 11:19:37.382                    slm.2486306                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Dec 10 11:19:37.382                    slm.2486306                  low      0  slm: [WAITFOR] Component 'cv-hambroker'
+Dec 10 11:19:37.403                    slm.2486306                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Dec 10 11:19:37.403                    slm.2486306                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Dec 10 11:19:37.403                    slm.2486306                  low      0  slm: [WAITFOR] Component 'cv-hambroker'
+Dec 10 11:19:37.407                cv_gate.2498596            clearview*     0  cv-gate: up: stale 400 ms, max reading age 250 ms
+Dec 10 11:19:37.424                    slm.2486306                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Dec 10 11:19:37.424                    slm.2486306                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Dec 10 11:19:37.424                    slm.2486306                  low      0  slm: [WAITFOR] Component 'cv-hambroker'
+Dec 10 11:19:37.445                    slm.2486306                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Dec 10 11:19:37.445                    slm.2486306                  low      0  slm: [WAITFOR] Component 'cv-hambroker'
+Dec 10 11:19:37.447                 cv_ham.2498603            clearview*     0  cv-ham: beat broker up, chid 1
+Dec 10 11:19:37.449                 cv_ham.2498603            clearview      0  cv-ham: watching reader pid 2498605
+Dec 10 11:19:37.466                    slm.2486306                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Dec 10 11:19:37.466                    slm.2486306                  low      0  slm: [WAITFOR] Component 'cv-hambroker'
+Dec 10 11:19:37.488                    slm.2486306                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Dec 10 11:19:37.518                    slm.2486306                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Dec 10 11:19:37.534               cv_voice.2498604            clearview*     0  cv-voice: up
+Dec 10 11:19:37.540                    slm.2486306                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Dec 10 11:19:37.561                    slm.2486306                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Dec 10 11:19:37.582                    slm.2486306                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Dec 10 11:19:37.603                    slm.2486306                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Dec 10 11:19:37.624                    slm.2486306                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Dec 10 11:19:37.645                    slm.2486306                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Dec 10 11:19:37.666                    slm.2486306                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Dec 10 11:19:37.673               cv_scope.2498602            clearview*     0  cv-scope: up: 854x480
+Dec 10 11:19:37.687                    slm.2486306                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Dec 10 11:19:37.702              cv_reader.2498605            clearview*     0  cv-reader: up: /data/clearview/share/clearview_reader.onnx, 2 threads
+Dec 10 11:19:38.439           cv_monitor.811035..0            clearview      0  cv-monitor: frame ring replaced; reattached
+Dec 10 11:19:39.467                cv_gate.2498596            clearview      0  cv-gate: say 1 missing 0x7 (96.5 ms after capture)
+Dec 10 11:19:39.468               cv_voice.2498604            clearview      0  cv-voice: line 1 (say_seq 1, missing 0x7), 97.2 ms after the frame was captured
+Dec 10 11:19:58.994              cv_reader.2498605            clearview      0  cv-reader: beat to broker failed (1 so far): Connection timed out
+Dec 10 11:20:01.110                    slm.2486306                  low      0  slm: [DEATH] Component 'cv-reader'
+Dec 10 11:20:01.110                    slm.2486306                 high*     0  slm: Component 'cv-reader' (pid 2498605) terminated by uncaught signal 9
+Dec 10 11:20:01.110                    slm.2486306                  low      0  slm: [STOP] Component 'cv-reader'
+Dec 10 11:20:01.110                    slm.2486306                  low      0  slm: [START] Component 'cv-reader'
+Dec 10 11:20:01.211                    slm.2486306                  low      0  slm: [START] Component 'cv-reader'
+Dec 10 11:20:01.312                    slm.2486306                  low      0  slm: [START] Component 'cv-reader'
+Dec 10 11:20:01.413                    slm.2486306                  low      0  slm: [START] Component 'cv-reader'
+Dec 10 11:20:01.514                    slm.2486306                  low      0  slm: [START] Component 'cv-reader'
+Dec 10 11:20:01.615                    slm.2486306                  low      0  slm: [START] Component 'cv-reader'
+Dec 10 11:20:01.716                    slm.2486306                  low      0  slm: [START] Component 'cv-reader'
+Dec 10 11:20:01.817                    slm.2486306                  low      0  slm: [START] Component 'cv-reader'
+Dec 10 11:20:01.918                    slm.2486306                  low      0  slm: [START] Component 'cv-reader'
+Dec 10 11:20:02.019                    slm.2486306                  low      0  slm: [START] Component 'cv-reader'
+Dec 10 11:20:02.111                    slm.2486306                  low      0  slm: [START] Component 'cv-reader'
+Dec 10 11:20:03.291                cv_gate.2498596            clearview      0  cv-gate: say 3 missing 0x0 (2420.0 ms after capture)
+Dec 10 11:20:03.292               cv_voice.2498604            clearview      0  cv-voice: line 3 (say_seq 2, missing 0x0), 2420.7 ms after the frame was captured
+Dec 10 11:20:13.950                 cv_ham.2498603            clearview      0  cv-ham: watching reader pid 2711597
+Dec 10 11:20:14.202              cv_reader.2711597            clearview*     0  cv-reader: up: /data/clearview/share/clearview_reader.onnx, 2 threads

@@ -1,0 +1,60 @@
+Nov 15 15:06:40.958                      slm.16386                  low      0  slm: [WAITFOR] Component 'pam'
+Nov 15 15:06:40.958                      slm.16386                  low      0  slm: Component 'pam': Retry waitfor action
+Nov 15 15:06:40.980                      slm.16386                  low      0  slm: Component 'pam' (pid 417816) died
+Nov 15 15:06:40.980                      slm.16386                  low      0  slm: [WAITFOR] Component 'pam'
+Nov 15 15:06:40.980                      slm.16386                  low      0  slm: Component 'pam': Retry waitfor action
+Nov 15 15:06:40.980                      slm.16386                  low      0  slm: [DEATH] Component 'pam'
+Nov 15 15:06:40.980                      slm.16386                  low      0  slm: Component 'pam' (pid 417816) exited as expected with status 0
+Nov 15 15:06:41.059                      slm.16386                  low      0  slm: [WAITFOR] Component 'pam'
+Nov 15 15:06:41.059                      slm.16386                  low      0  slm: Component 'pam': waitfor exits done
+Nov 15 15:06:41.059                      slm.16386                  low      0  slm: Set state of component 'pam' to 'initialized'
+Nov 15 15:06:41.059                      slm.16386                  low      0  slm: Set state of component 'ssh' to 'starting'
+Nov 15 15:06:41.059                      slm.16386                  low      0  slm: [START] Component 'ssh'
+Nov 15 15:06:41.060                      slm.16386                  low      0  slm: Component 'ssh': Spawned process with pid 450584
+Nov 15 15:06:41.060                      slm.16386                  low      0  slm: Set state of component 'ssh' to 'initialized'
+Nov 15 15:06:35.293                      slm.16386                  low      0  qh: slog2 initialized
+Nov 15 15:06:35.293                      slm.16386                  low      0  slm: [WAITFOR] Component 'slog2'
+Nov 15 15:06:35.293                      slm.16386                  low      0  slm: Component 'slog2': waitfor path '/dev/slog' done
+Nov 15 15:06:35.293                      slm.16386                  low      0  slm: Set state of component 'slog2' to 'initialized'
+Nov 15 15:06:35.293                      slm.16386                  low      0  slm: Set state of component 'pci-server' to 'starting'
+Nov 15 15:06:35.293                      slm.16386                  low      0  slm: [START] Component 'pci-server'
+Nov 15 15:06:35.294                      slm.16386                  low      0  slm: Component 'pci-server': Spawned process with pid 20484
+Nov 15 15:06:35.294                      slm.16386                  low      0  slm: Set state of component 'pci-server' to 'waiting'
+Nov 15 15:06:35.294                      slm.16386                  low      0  slm: [WAITFOR] Component 'pci-server'
+Nov 15 15:06:35.294                      slm.16386                  low      0  slm: Component 'pci-server': Retry waitfor action
+Nov 15 15:07:00.464                    slm.1052710                  low*     0  slm: [COMMAND] startup 'all'
+Nov 15 15:07:00.464                    slm.1052710                  low      0  slm: Component 'cv-gate': Mark active
+Nov 15 15:07:00.464                    slm.1052710                  low      0  slm: Component 'cv-scope': Mark active
+Nov 15 15:07:00.464                    slm.1052710                  low      0  slm: Component 'cv-reader': Mark active
+Nov 15 15:07:00.464                    slm.1052710                  low      0  slm: [START] Component 'cv-gate'
+Nov 15 15:07:00.465                    slm.1052710                  low      0  slm: [START] Component 'cv-scope'
+Nov 15 15:07:00.468                    slm.1052710                  low      0  slm: [START] Component 'cv-reader'
+Nov 15 15:07:00.473                    slm.1052710                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 15 15:07:00.473                    slm.1052710                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 15:07:00.494                    slm.1052710                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 15 15:07:00.494                    slm.1052710                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 15:07:00.515                    slm.1052710                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 15 15:07:00.515                    slm.1052710                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 15:07:00.536                    slm.1052710                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 15 15:07:00.536                    slm.1052710                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 15:07:00.557                    slm.1052710                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 15 15:07:00.557                    slm.1052710                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 15:07:00.578                    slm.1052710                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 15 15:07:00.578                    slm.1052710                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 15:07:00.599                    slm.1052710                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 15 15:07:00.599                    slm.1052710                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 15:07:00.609                cv_gate.1065000            clearview*     0  cv-gate: up: stale 400 ms, max reading age 250 ms
+Nov 15 15:07:00.620                    slm.1052710                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 15 15:07:00.620                    slm.1052710                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 15:07:00.641                    slm.1052710                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 15:07:00.662                    slm.1052710                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 15:07:00.683                    slm.1052710                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 15:07:00.704                    slm.1052710                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 15:07:00.725                    slm.1052710                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 15:07:00.746                    slm.1052710                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 15:07:00.767                    slm.1052710                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 15:07:00.788                    slm.1052710                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 15:07:00.802               cv_scope.1065001            clearview*     0  cv-scope: up: 854x480 into /clearview.frames
+Nov 15 15:07:00.809                    slm.1052710                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 15 15:07:00.829              cv_reader.1065002            clearview*     0  cv-reader: up: /data/clearview/share/clearview_reader.onnx, 2 threads
+Nov 15 15:07:35.298                cv_gate.1065000            clearview      0  cv-gate: say 1 missing 0x1 (98.8 ms after capture)

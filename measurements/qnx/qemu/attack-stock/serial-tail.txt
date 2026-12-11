@@ -1,0 +1,15 @@
+
+# sudo apk add [PACKAGE]
+
+, as required, to add more software.
+
+Note: The VNC server is now run by default.  It is setup with a default password=qnxuser.
+It is recommended you change the default password.  To change the password run:
+
+# sudo vncserv -password=<new-password>
+
+Have questions? Find the community in Discord at https://discord.gg/Jj4EkkrFTT,
+on Reddit at https://reddit.com/r/QNX, or log an issue at https://gitlab.com/qnx.
+[?2004h[qnxuser@qnxqemu ~]$ mkdir -p /data/home/qnxuser/.ssh && echo 'ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAICRjBADZLYhK2XKjFD9rVoSsCVsZHpHlpsCG1TyVWLlH qnx-vm' >> /data/home/qnxuser/.ssh/authorized_keys && chmod 600 /data/home/qnxuser/.ssh/authorized_keys && echo KEYOK
+[?2004lKEYOK
+[?2004h[qnxuser@qnxqemu ~]$ 

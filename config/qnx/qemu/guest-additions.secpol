@@ -1,0 +1,26 @@
+# Additions for pushing clearview.secpol at run time on the QEMU quick-start image
+# (which boots with no policy). Processes started before the push stay type `default`.
+type default;
+allow_attach default */...;
+allow_link default /...;
+
+# Our SLM instance: starts each component as a new application in its type and uid.
+type cv_slm_t;
+allow_attach cv_slm_t /dev/slm-clearview;
+allow cv_slm_t self : ability {
+    spawn fork wait signal priority schedule setuid setgid spawn_setuid spawn_setgid
+    pathspace public_channel getid session pgrp rlimit umask prot_exec child_newapp
+    settypeid:cv_gate_t,cv_scope_t,cv_reader_t,cv_ham_t,cv_voice_t
+};
+allow cv_slm_t cv_gate_t : channel connect;
+
+# HAM in its own type. cv-start.sh starts it with `on -T ham_t` when CV_TYPED=1, after the push.
+# No `allow default ham_t:channel connect`: untyped processes (qnxuser's shell, any login) cannot
+# reach HAM at all, so they can no longer ham_detach_name() the gate's watch. Only the clearview
+# types granted `ham_t:channel connect` in clearview.secpol (gate, reader, cv-ham) can.
+allow_attach ham_t /proc/ham;
+allow_attach ham_t /proc/ham/...;
+allow ham_t self : ability {
+    spawn fork wait signal priority schedule setuid setgid spawn_setuid spawn_setgid
+    pathspace public_channel getid session pgrp rlimit umask prot_exec child_newapp
+};

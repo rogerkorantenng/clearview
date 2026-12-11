@@ -1,0 +1,39 @@
+{
+ "summary": {
+  "reader-crash": {
+   "n": 2,
+   "detected": 2,
+   "detect_ms": [
+    306.7,
+    173.8
+   ],
+   "established_while_impaired": 4,
+   "recovered": 2
+  }
+ },
+ "faults": [
+  {
+   "fault": "reader-crash 1 pid=84410414",
+   "shown_before": "clear",
+   "drop_ms": 306.7,
+   "detect_ms": 306.7,
+   "shown": "blind:1",
+   "established_shown_while_impaired": 3,
+   "established_ms_from_onset": 233.0,
+   "back_ms_after_fault_start": 1270.2,
+   "fault_ms": null
+  },
+  {
+   "fault": "reader-crash 2 pid=84774958",
+   "shown_before": "clear",
+   "drop_ms": 173.8,
+   "detect_ms": 173.8,
+   "shown": "blind:1",
+   "established_shown_while_impaired": 1,
+   "established_ms_from_onset": 72.9,
+   "back_ms_after_fault_start": 2299.5,
+   "fault_ms": null
+  }
+ ],
+ "states": 162
+}

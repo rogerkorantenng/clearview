@@ -1,0 +1,18 @@
+316000356492 start
+318871369088 at-onset clear
+322287648334 camera-stall-begin 1
+326350941898 camera-stall-end 1
+332807884152 at-onset clear
+336267616898 frozen-begin 1
+342322482527 frozen-end 1
+353338303385 at-onset clear
+356753089030 reader-slow-begin 1
+360821017065 reader-slow-end 1
+378948654601 at-onset clear
+382313216390 reader-crash 1 pid=2134057
+390821297989 at-onset clear
+394193303969 reader-hang 1 pid=6385705
+398402403357 reader-hang-check 1 newpid=7630889
+404741081680 at-onset clear
+408152165875 gate-kill 1 pid=2134049
+415606477839 end

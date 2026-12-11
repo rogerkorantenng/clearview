@@ -1,0 +1,40 @@
+== policy enforced: types
+   16386 -                proc/boot/slm                                                                    
+ 1069094 cv_slm_t         proc/boot/slm                                                                    
+ 1081384 cv_gate_t        data/clearview/bin/cv-gate                                                       
+ 1081385 cv_scope_t       data/clearview/bin/cv-scope                                                      
+ 1081386 cv_reader_t      data/clearview/bin/cv-reader                                                     
+== on -T cv_reader_t -u 1102:1102 cv-probe
+socket(AF_INET, SOCK_STREAM)       refused: Operation not permitted
+socket(AF_INET, SOCK_DGRAM)        refused: Operation not permitted
+dispatch_create()                  ALLOWED
+resmgr_attach(/dev/clearview/probe) refused: Operation not permitted
+resmgr_attach(/tmp/cv-probe)       refused: Operation not permitted
+ChannelCreate(private)             ALLOWED
+read(/dev/clearview/status)        ALLOWED
+  -> exit 0
+== on -T cv_scope_t -u 1102:1102 cv-probe
+socket(AF_INET, SOCK_STREAM)       refused: Operation not permitted
+socket(AF_INET, SOCK_DGRAM)        refused: Operation not permitted
+dispatch_create()                  ALLOWED
+resmgr_attach(/dev/clearview/probe) refused: Operation not permitted
+resmgr_attach(/tmp/cv-probe)       refused: Operation not permitted
+ChannelCreate(private)             ALLOWED
+open(/dev/clearview/status)        refused: Operation not permitted
+  -> exit 0
+== control: untyped uid 1102
+socket(AF_INET, SOCK_STREAM)       ALLOWED
+socket(AF_INET, SOCK_DGRAM)        ALLOWED
+dispatch_create()                  ALLOWED
+resmgr_attach(/dev/clearview/probe) refused: Operation not permitted
+resmgr_attach(/tmp/cv-probe)       refused: Operation not permitted
+ChannelCreate(private)             ALLOWED
+open(/dev/clearview/status)        refused: Operation not permitted
+== control: root untyped
+socket(AF_INET, SOCK_STREAM)       ALLOWED
+socket(AF_INET, SOCK_DGRAM)        ALLOWED
+dispatch_create()                  ALLOWED
+resmgr_attach(/dev/clearview/probe) ALLOWED
+resmgr_attach(/tmp/cv-probe)       ALLOWED
+ChannelCreate(private)             ALLOWED
+read(/dev/clearview/status)        ALLOWED

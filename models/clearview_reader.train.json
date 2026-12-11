@@ -1,0 +1,439 @@
+{
+ "names": [
+  "two_structures",
+  "triangle",
+  "plate",
+  "clipper",
+  "scissors"
+ ],
+ "val_thresholds_raw": [
+  0.09,
+  0.06,
+  0.07,
+  0.09999999999999999,
+  0.05
+ ],
+ "best_val_mean_ap": 0.6103881844445744,
+ "epochs": [
+  {
+   "epoch": 0,
+   "loss": 2.133265256881714,
+   "val": {
+    "two_structures": {
+     "n": 2853,
+     "positives": 438,
+     "ap": 0.44038941987239666,
+     "balanced_accuracy": 0.5167092089962846
+    },
+    "triangle": {
+     "n": 2853,
+     "positives": 400,
+     "ap": 0.38785125502329776,
+     "balanced_accuracy": 0.5056655116184264
+    },
+    "plate": {
+     "n": 2853,
+     "positives": 438,
+     "ap": 0.37865849989289596,
+     "balanced_accuracy": 0.5211804078391332
+    },
+    "clipper": {
+     "n": 2930,
+     "positives": 45,
+     "ap": 0.2957349640215603,
+     "balanced_accuracy": 0.4982668977469671
+    },
+    "scissors": {
+     "n": 2930,
+     "positives": 28,
+     "ap": 0.9310094551853997,
+     "balanced_accuracy": 0.5178571428571429
+    }
+   },
+   "val_mean_ap": 0.4867287187991101,
+   "secs": 86.83488249778748
+  },
+  {
+   "epoch": 1,
+   "loss": 1.239094389900225,
+   "val": {
+    "two_structures": {
+     "n": 2853,
+     "positives": 438,
+     "ap": 0.48122590476281873,
+     "balanced_accuracy": 0.5617672083723305
+    },
+    "triangle": {
+     "n": 2853,
+     "positives": 400,
+     "ap": 0.4978487168147061,
+     "balanced_accuracy": 0.5935043823889116
+    },
+    "plate": {
+     "n": 2853,
+     "positives": 438,
+     "ap": 0.3675386616049779,
+     "balanced_accuracy": 0.5129768286111348
+    },
+    "clipper": {
+     "n": 2930,
+     "positives": 45,
+     "ap": 0.6706244174991876,
+     "balanced_accuracy": 0.9361255536298864
+    },
+    "scissors": {
+     "n": 2930,
+     "positives": 28,
+     "ap": 0.35192485523706357,
+     "balanced_accuracy": 0.5
+    }
+   },
+   "val_mean_ap": 0.4738325111837508,
+   "secs": 63.07584238052368
+  },
+  {
+   "epoch": 2,
+   "loss": 0.9945897960771709,
+   "val": {
+    "two_structures": {
+     "n": 2853,
+     "positives": 438,
+     "ap": 0.4745591885384826,
+     "balanced_accuracy": 0.614816075328285
+    },
+    "triangle": {
+     "n": 2853,
+     "positives": 400,
+     "ap": 0.5269016506639624,
+     "balanced_accuracy": 0.6232047492865879
+    },
+    "plate": {
+     "n": 2853,
+     "positives": 438,
+     "ap": 0.41820066310146475,
+     "balanced_accuracy": 0.5924047760855384
+    },
+    "clipper": {
+     "n": 2930,
+     "positives": 45,
+     "ap": 0.7808341049781979,
+     "balanced_accuracy": 0.9302137492778741
+    },
+    "scissors": {
+     "n": 2930,
+     "positives": 28,
+     "ap": 0.6731318585084114,
+     "balanced_accuracy": 0.4998277050310131
+    }
+   },
+   "val_mean_ap": 0.5747254931581038,
+   "secs": 58.12348556518555
+  },
+  {
+   "epoch": 3,
+   "loss": 0.8589398836436337,
+   "val": {
+    "two_structures": {
+     "n": 2853,
+     "positives": 438,
+     "ap": 0.4995531963778075,
+     "balanced_accuracy": 0.5702728381406166
+    },
+    "triangle": {
+     "n": 2853,
+     "positives": 400,
+     "ap": 0.5553641020058011,
+     "balanced_accuracy": 0.5957465348552793
+    },
+    "plate": {
+     "n": 2853,
+     "positives": 438,
+     "ap": 0.4225110355044741,
+     "balanced_accuracy": 0.561252446183953
+    },
+    "clipper": {
+     "n": 2930,
+     "positives": 45,
+     "ap": 0.5712796382730113,
+     "balanced_accuracy": 0.5222222222222223
+    },
+    "scissors": {
+     "n": 2930,
+     "positives": 28,
+     "ap": 0.6143243099266363,
+     "balanced_accuracy": 0.5
+    }
+   },
+   "val_mean_ap": 0.5326064564175461,
+   "secs": 57.36336159706116
+  },
+  {
+   "epoch": 4,
+   "loss": 0.7887779818550092,
+   "val": {
+    "two_structures": {
+     "n": 2853,
+     "positives": 438,
+     "ap": 0.44590265946296986,
+     "balanced_accuracy": 0.6027794322017074
+    },
+    "triangle": {
+     "n": 2853,
+     "positives": 400,
+     "ap": 0.5331322893987565,
+     "balanced_accuracy": 0.671736139421117
+    },
+    "plate": {
+     "n": 2853,
+     "positives": 438,
+     "ap": 0.4085574342745804,
+     "balanced_accuracy": 0.6155662384072151
+    },
+    "clipper": {
+     "n": 2930,
+     "positives": 45,
+     "ap": 0.8511022677761608,
+     "balanced_accuracy": 0.9088580781821682
+    },
+    "scissors": {
+     "n": 2930,
+     "positives": 28,
+     "ap": 0.7680140128689671,
+     "balanced_accuracy": 0.6605419907452988
+    }
+   },
+   "val_mean_ap": 0.601341732756287,
+   "secs": 58.75115084648132
+  },
+  {
+   "epoch": 5,
+   "loss": 0.7616196802762001,
+   "val": {
+    "two_structures": {
+     "n": 2853,
+     "positives": 438,
+     "ap": 0.4649115788407619,
+     "balanced_accuracy": 0.6066124961002864
+    },
+    "triangle": {
+     "n": 2853,
+     "positives": 400,
+     "ap": 0.5204455051469935,
+     "balanced_accuracy": 0.6309625968202202
+    },
+    "plate": {
+     "n": 2853,
+     "positives": 438,
+     "ap": 0.3736074374750182,
+     "balanced_accuracy": 0.5646884483394311
+    },
+    "clipper": {
+     "n": 2930,
+     "positives": 45,
+     "ap": 0.8386715023364882,
+     "balanced_accuracy": 0.8095513190833814
+    },
+    "scissors": {
+     "n": 2930,
+     "positives": 28,
+     "ap": 0.7721189666873667,
+     "balanced_accuracy": 0.6783991336024416
+    }
+   },
+   "val_mean_ap": 0.5939509980973258,
+   "secs": 71.40417838096619
+  },
+  {
+   "epoch": 6,
+   "loss": 0.702328603697694,
+   "val": {
+    "two_structures": {
+     "n": 2853,
+     "positives": 438,
+     "ap": 0.4279294224633498,
+     "balanced_accuracy": 0.5933336169488641
+    },
+    "triangle": {
+     "n": 2853,
+     "positives": 400,
+     "ap": 0.5241796262328301,
+     "balanced_accuracy": 0.6536934366082349
+    },
+    "plate": {
+     "n": 2853,
+     "positives": 438,
+     "ap": 0.38479352258200783,
+     "balanced_accuracy": 0.5871167645140248
+    },
+    "clipper": {
+     "n": 2930,
+     "positives": 45,
+     "ap": 0.8433964895720514,
+     "balanced_accuracy": 0.809897939533988
+    },
+    "scissors": {
+     "n": 2930,
+     "positives": 28,
+     "ap": 0.8319782087229812,
+     "balanced_accuracy": 0.5714285714285714
+    }
+   },
+   "val_mean_ap": 0.6024554539146442,
+   "secs": 98.64260911941528
+  },
+  {
+   "epoch": 7,
+   "loss": 0.6753427036548858,
+   "val": {
+    "two_structures": {
+     "n": 2853,
+     "positives": 438,
+     "ap": 0.44133525780943555,
+     "balanced_accuracy": 0.594782892311183
+    },
+    "triangle": {
+     "n": 2853,
+     "positives": 400,
+     "ap": 0.519636229587255,
+     "balanced_accuracy": 0.646804932735426
+    },
+    "plate": {
+     "n": 2853,
+     "positives": 438,
+     "ap": 0.3866128163754622,
+     "balanced_accuracy": 0.5621983039791258
+    },
+    "clipper": {
+     "n": 2930,
+     "positives": 45,
+     "ap": 0.8649942852736056,
+     "balanced_accuracy": 0.8982668977469671
+    },
+    "scissors": {
+     "n": 2930,
+     "positives": 28,
+     "ap": 0.7855529947305866,
+     "balanced_accuracy": 0.5714285714285714
+    }
+   },
+   "val_mean_ap": 0.5996263167552689,
+   "secs": 78.36328434944153
+  },
+  {
+   "epoch": 8,
+   "loss": 0.6598125701625598,
+   "val": {
+    "two_structures": {
+     "n": 2853,
+     "positives": 438,
+     "ap": 0.45305690764597545,
+     "balanced_accuracy": 0.6069258912618055
+    },
+    "triangle": {
+     "n": 2853,
+     "positives": 400,
+     "ap": 0.5354842660654249,
+     "balanced_accuracy": 0.6547396045658378
+    },
+    "plate": {
+     "n": 2853,
+     "positives": 438,
+     "ap": 0.3981233973965835,
+     "balanced_accuracy": 0.5761096457642021
+    },
+    "clipper": {
+     "n": 2930,
+     "positives": 45,
+     "ap": 0.8533566584125954,
+     "balanced_accuracy": 0.8321201617562103
+    },
+    "scissors": {
+     "n": 2930,
+     "positives": 28,
+     "ap": 0.8057980996553387,
+     "balanced_accuracy": 0.5357142857142857
+    }
+   },
+   "val_mean_ap": 0.6091638658351834,
+   "secs": 54.952937602996826
+  },
+  {
+   "epoch": 9,
+   "loss": 0.65124222976432,
+   "val": {
+    "two_structures": {
+     "n": 2853,
+     "positives": 438,
+     "ap": 0.4529097019714256,
+     "balanced_accuracy": 0.6029807992285657
+    },
+    "triangle": {
+     "n": 2853,
+     "positives": 400,
+     "ap": 0.53640188936497,
+     "balanced_accuracy": 0.6501472686506319
+    },
+    "plate": {
+     "n": 2853,
+     "positives": 438,
+     "ap": 0.39875317679546607,
+     "balanced_accuracy": 0.5723715930684364
+    },
+    "clipper": {
+     "n": 2930,
+     "positives": 45,
+     "ap": 0.8550016132238544,
+     "balanced_accuracy": 0.8321201617562103
+    },
+    "scissors": {
+     "n": 2930,
+     "positives": 28,
+     "ap": 0.808874540867156,
+     "balanced_accuracy": 0.5357142857142857
+    }
+   },
+   "val_mean_ap": 0.6103881844445744,
+   "secs": 64.91081237792969
+  }
+ ],
+ "val_after_calibration": {
+  "two_structures": {
+   "n": 2853,
+   "positives": 438,
+   "ap": 0.4529097019714256,
+   "balanced_accuracy": 0.7484656399784453
+  },
+  "triangle": {
+   "n": 2853,
+   "positives": 400,
+   "ap": 0.53640188936497,
+   "balanced_accuracy": 0.7774847125968203
+  },
+  "plate": {
+   "n": 2853,
+   "positives": 438,
+   "ap": 0.39875317679546607,
+   "balanced_accuracy": 0.7292563600782779
+  },
+  "clipper": {
+   "n": 2930,
+   "positives": 45,
+   "ap": 0.8550016132238544,
+   "balanced_accuracy": 0.9632004621606007
+  },
+  "scissors": {
+   "n": 2930,
+   "positives": 28,
+   "ap": 0.808874540867156,
+   "balanced_accuracy": 0.8385965344097667
+  }
+ },
+ "train_rows": 14078,
+ "val_rows": 3739,
+ "input": [
+  1,
+  3,
+  192,
+  320
+ ]
+}

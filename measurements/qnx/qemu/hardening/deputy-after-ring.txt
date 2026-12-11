@@ -1,0 +1,13 @@
+Thu Dec 10 11:08:16 UTC 2026
+victim (root sleep) pid 3219494; reader pid 2375715
+uid 1102, my pid 3244075, claiming pid 3219494
+beat 0 claiming pid 3219494: Operation not permitted
+victim: ALIVE
+reader: hung pid 2375715 replaced by 3264547
+Dec 10 11:04:07.065                     slm.692252                  low      0  slm: [WAITFOR] Component 'cv-hambroker'
+Dec 10 11:04:07.072                  cv_ham.704546            clearview      0  cv-ham: watching reader pid 704547
+Dec 10 11:06:23.170                  cv_ham.704546            clearview      0  cv-ham: watching reader pid 2334755
+Dec 10 11:06:37.402                  cv_ham.704546            clearview      0  cv-ham: watching reader pid 2375715
+Dec 10 11:08:16.761                  cv_ham.704546            clearview      0  cv-ham: refused a beat from pid 3244075: reader 2375715 is still alive
+Dec 10 11:08:20.715                  cv_ham.704546            clearview      0  cv-ham: watching reader pid 3264547
+RESULT: PASS

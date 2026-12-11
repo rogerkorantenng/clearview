@@ -1,0 +1,14 @@
+Nov 15 15:38:06.895                  sudo.82997289                 slog*     0  <37>Nov 15 15:38:06 sudo:  qnxuser : PWD=/data/home/qnxuser ; USER=root ; COMMAND=/usr/bin/sh -c 'slog2info | grep -E "cv_gate|cv_reader" | grep -i -E "ham|subscri|watchdog" | tail -5; ls /proc/ham /
+/proc/ham:
+cv-gate-hb
+cv-reader
+
+/proc/ham/cv-reader:
+hung
+ 2121766 ham                /data/clearview/bin/ham -G 521 -t absolute -f /data/clearview/runs/ham.log 
+ 2138149 ham                /data/clearview/bin/ham -g -f /data/clearview/runs/ham.log 
+81096743 ham                /data/clearview/bin/ham -G 521 -t absolute -f /data/clearview/runs/ham.log 
+81121320 ham                /data/clearview/bin/ham -g -f /data/clearview/runs/ham.log 
+82993185 bash               bash -c echo qnxuser | sudo -S -p '' sh -c 'slog2info | grep -E "cv_gate|cv_reader" | grep -i -E "ham|subscri|watchdog" | tail -5; ls /proc/ham /proc/ham/cv-reader; pidin -F "%a %N %A" | grep "bin/ham"' 
+83005474 sh                 sh -c slog2info | grep -E "cv_gate|cv_reader" | grep -i -E "ham|subscri|watchdog" | tail -5; ls /proc/ham /proc/ham/cv-reader; pidin -F "%a %N %A" | grep "bin/ham" 
+83050542 grep               grep bin/ham 

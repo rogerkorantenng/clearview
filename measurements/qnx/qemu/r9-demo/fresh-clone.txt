@@ -1,0 +1,14 @@
+# Fresh clone of 28e3e9b, 2026-12-10 ~06:45 GMT
+QNX x86_64 configure+build -j2: rc 0, warnings: 0
+aarch64le (clone of 31e3895): rc 0, 0 warnings
+tools/qemu/deploy.sh onto the locked-down VM (root by key): rc 0
+boot-clearview.sh, 12 s later:
+  565277 ham_t            data/clearview/bin/ham                                                           
+  581662 ham_t            data/clearview/bin/ham                                                           
+ 2043932 cv_slm_t         proc/boot/slm                                                                    
+ 2056225 cv_gate_t        data/clearview/bin/cv-gate                                                       
+ 2056226 cv_scope_t       data/clearview/bin/cv-scope                                                      
+ 2056227 cv_ham_t         data/clearview/bin/cv-ham                                                        
+ 2056236 cv_reader_t      data/clearview/bin/cv-reader                                                     
+ 2125867 cv_monitor_t     data/clearview/bin/cv-monitor                                                    
+mode=clear blind="" missing="" intent=0 degraded=0 frame=205 late=0 timeouts=193

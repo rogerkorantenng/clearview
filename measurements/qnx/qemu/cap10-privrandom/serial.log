@@ -1,0 +1,141 @@
+c[?7l[2J[0mSeaBIOS (version 1.17.0-debian-1.17.0-1ubuntu1)
+
+
+iPXE (https://ipxe.org) 00:02.0 CA00 PCI2.10 PnP PMM+7EFC7B50+7EF07B50 CA00
+Press Ctrl-B to configure iPXE (PCI 00:02.0)...                                                                               
+
+
+Booting from ROM..
+non UEFI or UEFI+CSM boot
+ACPI table not found (0x4746434d)
+overriding mask for controller 2, vector_base 0
+Startup complete
+Unable to start "uname" (2)
+slog2_api: cannot connect to slogger2 server...errno=No such file or directory
+qh: context: default:all=prefix/loc/~tid,~slog=notice,slog2=info,stderr=warning,~stdout=notice-notice
+qh: context: qh:slog2=info,stderr=warning
+qh: context: slm:slog2=info,stderr=warning
+qh: slogger2 does not appear to be running.  Registration will be attempted when it is running.
+qh: Waiting for /dev/slog2
+qh: slog2 config: 'high:pages=4,min_sev=warning,low:pages=8,default:pages=1' (defaults)
+slm: [COMMAND] startup 'all'
+slm: Component 'slog2': Mark active
+slm: Set state of component 'slog2' to 'starting'
+slm: Component 'pci-server': Mark active
+slm: Component 'pci-server-patchup': Mark active
+slm: Component 'devb': Mark active
+slm: Component 'root-fs': Mark active
+slm: Component 'random': Mark active
+slm: Component 'fsevmgr': Mark active
+slm: Component 'devc': Mark active
+slm: Component 'pipe': Mark active
+slm: Component 'dumper': Mark active
+slm: Component 'devc-pty': Mark active
+slm: Component 'io-sock': Mark active
+slm: Component 'network-init': Mark active
+slm: Component 'ssh': Mark active
+slm: Component 'qconn': Mark active
+slm: Component 'console': Mark active
+slm: Component 'mqueue': Mark active
+slm: Component 'post_start': Mark active
+slm: Component 'iousb': Mark active
+slm: Component 'set-host': Mark active
+slm: Component 'ca-trust-init': Mark active
+slm: Component 'pam': Mark active
+slm: Component 'apk_start': Mark active
+slm: [START] Component 'slog2'
+slm: Component 'slog2': Spawned process with pid 20483
+Path=0 - Intel 82371SB
+ target=0 lun=0     Direct-Access(0) -          QEMU HARDDISK    Rev: 2.5+
+Path=1 - Intel 82371SB
+ target=0 lun=0            CD-ROM(5) - QEMU     QEMU DVD-ROM     Rev: 2.5+
+---> Mounting file systems
+---> Starting io-hid
+Not updating in init mode when /etc/ca-certificates/extracted already exists.
+---> Starting Screen...
+    0.48s real     0.00s user     0.00s system
+    0.50s real     0.00s user     0.00s system
+---> Starting Window Manager...
+    0.04s real     0.00s user     0.00s system
+---> Starting sensor framework...
+
+To exit QEMU, type <ctrl>a x
+
+[?7hProcess count:28
+Using Full Screen Window Manager...
+---> Starting Demolauncher...
+Expected resolution to be either 1080p or 720p, demolauncher will proceed with 1080p assumption
+---> Configuring PAM
+login: 
+login: root
+Password:
+
+
+ ██████╗           ██╗  ██╗
+██╔═══██╗          ╚██╗██╔╝  
+██║   ██║███╗   ██╗ ╚███╔╝                      Welcome to QNX 8.0 Non-Commercial!
+██║▄▄ ██║████╗  ██║ ██╔██╗   
+╚██████╔╝██╔██╗ ██║██╔╝ ██╗  
+ ╚══▀▀═╝ ██║╚██╗██║╚═╝  ╚═╝
+         ██║ ╚████║ ▄▖           ▌       
+         ╚═╝  ╚═══╝ ▙▖▌▌█▌▛▘▌▌▌▌▌▛▌█▌▛▘█▌
+                    ▙▖▚▘▙▖▌ ▙▌▚▚▘▌▌▙▖▌ ▙▖
+                            ▄▌           
+
+This QNX 8 target is now ready for your QNX applications. There are
+some sample applications included here to help you get started with
+development. Find the source code for most of them at gitlab.com/qnx.
+
+Here's how to run some of the bundled samples:
+
+|-------------------------------|----------------------------------------------------------|
+| $ gles2-gears                 | Displays hardware-rendered content using OpenGL ES 2.x.  |
+| $ gles2-maze                  | Shows how to use texture, vertex, and fragment shaders.  |
+| $ camera_example3_viewfinder  | Displays a simulated camera signal or live camera feed.  |
+| $ st                          | The default terminal. Run it to open a new instance.     |
+|-------------------------------|----------------------------------------------------------|
+
+(You can use ALT-TAB to switch between windows.)
+
+The apk package manager is now available to further customize your target software.
+
+To use, run:
+
+# sudo apk update
+
+to sync with the configured repositories, and then run:
+
+# apk list --available
+
+to see the list of available packages on the repositories, and then run:
+
+# sudo apk add [PACKAGE]
+
+, as required, to add more software.
+
+Note: The VNC server is now run by default.  It is setup with a default password=qnxuser.
+It is recommended you change the default password.  To change the password run:
+
+# sudo vncserv -password=<new-password>
+
+Have questions? Find the community in Discord at https://discord.gg/Jj4EkkrFTT,
+on Reddit at https://reddit.com/r/QNX, or log an issue at https://gitlab.com/qnx.
+[?2004h[root@qnxqemu ~]# pidin arg | grep -E "procnto|random|io-sock|sshd"
+[?2004l       1 [01;31m[Kprocnto[m[K-smp-instr -P 10 -mr -d 022 -u 066 -F 2000 
+   81926 [01;31m[Krandom[m[K -s /data/var/[01;31m[Krandom[m[K/rnd-seed 
+   81931 [01;31m[Kio-sock[m[K -m phy -m pci -m usb -d vtnet_pci 
+  450588 /usr/bin/[01;31m[Ksshd[m[K -f /etc/ssh/[01;31m[Ksshd[m[K_config -D 
+  749600 grep --color=auto -E [01;31m[Kprocnto[m[K|[01;31m[Krandom[m[K|[01;31m[Kio-sock[m[K|[01;31m[Ksshd[m[K 
+[?2004h[root@qnxqemu ~]# pidin -P sshd | head -4
+[?2004l     pid tid name                         prio STATE          Blocked                     
+  450588   1 usr/bin/sshd                  10r SIGWAITINFO                                
+[?2004h[root@qnxqemu ~]# slog2info | grep -i -E "sshd|denied|perm" | tail -8
+[?2004lNov 14 19:03:18.361            sshd_session.675869                 slog*     0  <35>Nov 14 19:03:18 sshd-session[675869-1]: error: do_exec_no_pty: fork: Operation not permitted
+Nov 14 19:03:18.363         sshd_session.675869..0                 slog*     0  <38>Nov 14 19:03:18 sshd-session[675869-1]: Connection closed by 10.0.2.2 port 33894
+Nov 14 19:03:26.908         sshd_session.688155..1                 slog*     0  <38>Nov 14 19:03:26 sshd-session[688155-1]: Accepted publickey for qnxuser from 10.0.2.2 port 43708 ssh2: ED25519 SHA256:2ycOjaQq5zGbWmCstLXKz8r8cWAhzsseNXQKR+O0w7w
+Nov 14 19:03:26.911            sshd_session.700445                 slog*     0  <35>Nov 14 19:03:26 sshd-session[700445-1]: error: do_exec_no_pty: fork: Operation not permitted
+Nov 14 19:03:26.914         sshd_session.700445..0                 slog*     0  <38>Nov 14 19:03:26 sshd-session[700445-1]: Connection closed by 10.0.2.2 port 43708
+Nov 14 19:03:31.300         sshd_session.712731..1                 slog*     0  <38>Nov 14 19:03:31 sshd-session[712731-1]: Accepted publickey for qnxuser from 10.0.2.2 port 43712 ssh2: ED25519 SHA256:2ycOjaQq5zGbWmCstLXKz8r8cWAhzsseNXQKR+O0w7w
+Nov 14 19:03:31.304            sshd_session.725021                 slog*     0  <35>Nov 14 19:03:31 sshd-session[725021-1]: error: do_exec_no_pty: fork: Operation not permitted
+Nov 14 19:03:31.305         sshd_session.725021..0                 slog*     0  <38>Nov 14 19:03:31 sshd-session[725021-1]: Connection closed by 10.0.2.2 port 43712
+[?2004h[root@qnxqemu ~]# 

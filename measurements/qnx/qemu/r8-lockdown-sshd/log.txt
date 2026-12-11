@@ -1,0 +1,140 @@
+## setup (root session kept open): put sshd back to the pre-lockdown state (PermitRootLogin no, reloaded)
+PermitRootLogin no
+reloaded
+## new root-by-key login before lockdown (expect refused):
+ssh_askpass: exec(/usr/bin/ssh-askpass): No such file or directory
+Permission denied, please try again.
+ssh_askpass: exec(/usr/bin/ssh-askpass): No such file or directory
+Permission denied, please try again.
+ssh_askpass: exec(/usr/bin/ssh-askpass): No such file or directory
+root@127.0.0.1: Permission denied (publickey,password).
+rc=255
+## (no root session was kept open, so this is the review's state: no admin path. Recover: stop VM, revert overlay to the pre-lockdown snapshot, run the real lockdown from qnxuser sudo.)
+## after revert to pre-lockdown snapshot, booted Sun Nov 15 08:46:06 PM GMT 2026
+## root by key BEFORE lockdown (stock PermitRootLogin no):
+root@127.0.0.1: Permission denied (publickey,password).
+## run lockdown as root via qnxuser's stock sudo:
+== lockdown: sudo/abuild groups + grants ==
+sudo::27:
+abuild::2001:
+sensor::521:user1,user2,user3,user4,user5,user6
+/etc/sudoers.d/00-sudo:7:#clearview-lockdown-disabled %sudo ALL=(ALL:ALL) ALL
+/etc/sudoers.d/01-abuild:2:#clearview-lockdown-disabled %abuild ALL=(ALL:ALL) NOPASSWD: ALL
+== remaining NOPASSWD (should be none) ==
+none
+rc=0
+## immediately after: root by key:
+ssh_askpass: exec(/usr/bin/ssh-askpass): No such file or directory
+Permission denied, please try again.
+ssh_askpass: exec(/usr/bin/ssh-askpass): No such file or directory
+Permission denied, please try again.
+ssh_askpass: exec(/usr/bin/ssh-askpass): No such file or directory
+root@127.0.0.1: Permission denied (publickey,password).
+## qnxuser after lockdown:
+uid=1000(qnxuser) gid=1000(qnxuser) groups=1000(qnxuser),36(screen)
+sudo: a password is required
+sudo: a password is required
+Password:su: Authentication error
+
+## RUN 2 (the real test). The pre-lockdown snapshot had an EMPTY root authorized_keys, so run 1 above was also missing the key. Reverted again, key installed as root, lockdown sshd reload uses /system/bin/slay (sudo secure_path lacks /system/bin: run 1 printed no reload line). Sun Nov 15 08:46:56 PM GMT 2026
+## root by key BEFORE lockdown (stock PermitRootLogin no, key installed):
+root@127.0.0.1: Permission denied (publickey,password).
+## lockdown as root via qnxuser's stock sudo:
+WARNING: sshd NOT reloaded: root SSH stays refused until reboot; keep this root shell open
+== lockdown: sudo/abuild groups + grants ==
+sudo::27:
+abuild::2001:
+sensor::521:user1,user2,user3,user4,user5,user6
+/etc/sudoers.d/00-sudo:7:#clearview-lockdown-disabled %sudo ALL=(ALL:ALL) ALL
+/etc/sudoers.d/01-abuild:2:#clearview-lockdown-disabled %abuild ALL=(ALL:ALL) NOPASSWD: ALL
+== remaining NOPASSWD (should be none) ==
+none
+rc=0
+## immediately after, new root-by-key login:
+uid=0(root) gid=0(root) groups=0(root)
+PermitRootLogin prohibit-password
+## qnxuser after lockdown:
+uid=1000(qnxuser) gid=1000(qnxuser) groups=1000(qnxuser),36(screen)
+sudo: a password is required
+sudo: a password is required
+Password:su: Authentication error
+## NOTE on run 2: the WARNING line is wrong, not the reload: QNX slay exits with the number of processes signalled (1), which sh reads as failure; the root login right after proves sshd re-read its config. Script now uses slay -p + kill -HUP (run 3 below). Correction to run 1's note: the missing reload line there had the same cause; run 1 failed because the key was empty.
+
+## RUN 3 (final script), Sun Nov 15 08:47:19 PM GMT 2026. One root session: put sshd back to PermitRootLogin no + HUP (pre-lockdown state), then run the final qsti_lockdown.sh in the same session:
+sshd (450588) reloaded (PermitRootLogin prohibit-password now live)
+## new root-by-key login right after:
+uid=0(root) gid=0(root) groups=0(root)
+PermitRootLogin prohibit-password
+## qnxuser:
+sudo: a password is required
+sudo: a password is required
+## reboot by command as root by key at 20:47:22:
+Connection to 127.0.0.1 closed by remote host.
+## root by key back at 20:47:40 (1 GB / 2 vCPU VM)
+CPU:X86_64 Release:8.0.0  FreeMem:502MB/1023MB BootTime:Nov 15 20:47:25 UTC 2026
+Processes: 42, Threads: 208
+  385045 sensor -U 521:521 -r /data/share/sensor -c /data/clearview/share/sensor-clearview.conf 
+  602140 cv_slm_t         proc/boot/slm                                                                    
+  614432 cv_gate_t        data/clearview/bin/cv-gate                                                       
+  614433 cv_scope_t       data/clearview/bin/cv-scope                                                      
+  614434 cv_reader_t      data/clearview/bin/cv-reader                                                     
+root:*LOCKED*
+20:47:39
+mode=clear blind="" missing="" intent=0 degraded=0 frame=89 late=0 timeouts=88
+20:47:43
+mode=clear blind="" missing="" intent=0 degraded=0 frame=129 late=0 timeouts=127
+20:47:47
+mode=clear blind="" missing="" intent=0 degraded=0 frame=171 late=0 timeouts=165
+20:47:51
+mode=clear blind="" missing="" intent=0 degraded=0 frame=210 late=0 timeouts=203
+20:47:55
+mode=clear blind="" missing="" intent=0 degraded=0 frame=250 late=0 timeouts=242
+20:47:59
+mode=watching blind="" missing="Two structures" intent=0 degraded=0 frame=292 late=0 timeouts=281
+20:48:03
+mode=watching blind="" missing="Two structures" intent=0 degraded=0 frame=331 late=0 timeouts=319
+20:48:07
+mode=watching blind="" missing="Two structures" intent=0 degraded=0 frame=371 late=0 timeouts=358
+## qnxuser after reboot:
+sudo: a password is required
+
+## RUN 4: current build redeployed AS ROOT BY KEY after lockdown (tools/qemu/deploy.sh with a root-key ssh shim, rc 0; the snapshot held older binaries). Reboot by command at 20:48:51:
+Connection to 127.0.0.1 closed by remote host.
+## root by key back at 20:49:03
+CPU:X86_64 Release:8.0.0  FreeMem:497MB/1023MB BootTime:Nov 15 20:48:54 UTC 2026
+Processes: 43, Threads: 210
+  385044 sensor -U 521:521 -r /data/share/sensor -c /data/clearview/share/sensor-clearview.conf 
+  565277 ham_t            data/clearview/bin/ham                                                           
+  581662 ham_t            data/clearview/bin/ham                                                           
+  602140 cv_slm_t         proc/boot/slm                                                                    
+  614432 cv_gate_t        data/clearview/bin/cv-gate                                                       
+  614433 cv_scope_t       data/clearview/bin/cv-scope                                                      
+  614434 cv_ham_t         data/clearview/bin/cv-ham                                                        
+  614435 cv_reader_t      data/clearview/bin/cv-reader                                                     
+cv-gate-hb
+cv-reader
+cv-reader-hb
+root:*LOCKED*
+20:49:02
+mode=warn blind="" missing="Cystic plate" intent=2 degraded=0 frame=36 late=0 timeouts=36
+20:49:05
+mode=clear blind="" missing="" intent=2 degraded=0 frame=65 late=0 timeouts=65
+20:49:08
+mode=clear blind="" missing="" intent=1 degraded=0 frame=97 late=0 timeouts=94
+20:49:11
+mode=clear blind="" missing="" intent=0 degraded=0 frame=126 late=0 timeouts=123
+20:49:14
+mode=clear blind="" missing="" intent=0 degraded=0 frame=157 late=0 timeouts=152
+20:49:17
+mode=clear blind="" missing="" intent=0 degraded=0 frame=186 late=0 timeouts=181
+20:49:20
+mode=clear blind="" missing="" intent=0 degraded=0 frame=218 late=0 timeouts=210
+20:49:23
+mode=clear blind="" missing="" intent=0 degraded=0 frame=247 late=0 timeouts=239
+20:49:26
+mode=clear blind="" missing="" intent=0 degraded=0 frame=278 late=0 timeouts=268
+20:49:29
+mode=watching blind="" missing="Two structures" intent=0 degraded=0 frame=307 late=0 timeouts=297
+## qnxuser after reboot:
+uid=1000(qnxuser) gid=1000(qnxuser) groups=1000(qnxuser),36(screen)
+sudo: a password is required

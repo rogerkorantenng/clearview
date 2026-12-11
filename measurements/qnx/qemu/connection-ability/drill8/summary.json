@@ -1,0 +1,107 @@
+{
+ "summary": {
+  "camera-stall": {
+   "n": 1,
+   "detected": 1,
+   "detect_ms": [
+    25.2
+   ],
+   "established_while_impaired": 0,
+   "recovered": 0
+  },
+  "frozen": {
+   "n": 1,
+   "detected": 1,
+   "detect_ms": [
+    21.6
+   ],
+   "established_while_impaired": 0,
+   "recovered": 0
+  },
+  "reader-slow": {
+   "n": 1,
+   "detected": 1,
+   "detect_ms": [
+    61.7
+   ],
+   "established_while_impaired": 0,
+   "recovered": 0
+  },
+  "reader-crash": {
+   "n": 1,
+   "detected": 1,
+   "detect_ms": [
+    90.8
+   ],
+   "established_while_impaired": 0,
+   "recovered": 0
+  },
+  "reader-hang": {
+   "n": 1,
+   "detected": 1,
+   "detect_ms": [
+    20.4
+   ],
+   "established_while_impaired": 0,
+   "recovered": 0
+  }
+ },
+ "faults": [
+  {
+   "fault": "camera-stall-begin 1",
+   "shown_before": "blind",
+   "drop_ms": 25.2,
+   "detect_ms": 25.2,
+   "shown": "blind:6",
+   "established_shown_while_impaired": 0,
+   "established_ms_from_onset": 0.0,
+   "back_ms_after_fault_start": null,
+   "fault_ms": 4039.5
+  },
+  {
+   "fault": "frozen-begin 1",
+   "shown_before": "blind",
+   "drop_ms": 21.6,
+   "detect_ms": 21.6,
+   "shown": "blind:6",
+   "established_shown_while_impaired": 0,
+   "established_ms_from_onset": 0.0,
+   "back_ms_after_fault_start": null,
+   "fault_ms": 6039.4
+  },
+  {
+   "fault": "reader-slow-begin 1",
+   "shown_before": "blind",
+   "drop_ms": 61.7,
+   "detect_ms": 61.7,
+   "shown": "blind:6",
+   "established_shown_while_impaired": 0,
+   "established_ms_from_onset": 0.0,
+   "back_ms_after_fault_start": null,
+   "fault_ms": null
+  },
+  {
+   "fault": "reader-crash 1 pid=2383907",
+   "shown_before": "blind",
+   "drop_ms": 90.8,
+   "detect_ms": 90.8,
+   "shown": "blind:1",
+   "established_shown_while_impaired": 0,
+   "established_ms_from_onset": 0.0,
+   "back_ms_after_fault_start": null,
+   "fault_ms": null
+  },
+  {
+   "fault": "reader-hang 1 pid=46465059",
+   "shown_before": "blind",
+   "drop_ms": 20.4,
+   "detect_ms": 20.4,
+   "shown": "blind:1",
+   "established_shown_while_impaired": 0,
+   "established_ms_from_onset": 0.0,
+   "back_ms_after_fault_start": null,
+   "fault_ms": null
+  }
+ ],
+ "states": 5653
+}

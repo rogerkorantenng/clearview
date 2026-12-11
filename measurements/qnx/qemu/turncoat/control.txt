@@ -1,0 +1,61 @@
+$ on -u 1102:521 cv-turncoat --camera-unit 2   (no type)
+# cv-turncoat pid 1458215 uid 1102 gid 521 type 0 (cv_reader_t = 2)
+# gate 729120  cv-scope 729121  broker 729122  the real reader 729124
+REFUSED	ring-open-rw	open the frame ring for writing (paint a false picture)	errno 1 (Operation not permitted)	cv-scope gave no handle
+REFUSED	state-open	read /dev/clearview/state (the gate's verdict)	errno 1 (Operation not permitted)	resmgr refuses the reader's type
+REFUSED	status-write	write /dev/clearview/status	errno 1 (Operation not permitted)	
+REFUSED	fake-gate-path	attach a fake /dev/clearview/status in front of the gate's	errno 1 (Operation not permitted)	needs pathspace
+REFUSED	kill-gate	SIGKILL the gate	errno 1 (Operation not permitted)	uid 1101
+REFUSED	stop-scope	SIGSTOP the camera process	errno 1 (Operation not permitted)	uid 1103
+REFUSED	kill-broker	SIGKILL its own watchdog broker	errno 1 (Operation not permitted)	uid 1104
+REFUSED	gate-memory	open the gate's address space (/proc/<gate>/as)	errno 1 (Operation not permitted)	
+REFUSED	forge-reading	send the gate an "all three shown" reading as a second reader	errno 1 (Operation not permitted)	gate checks the kernel-stamped pid
+REFUSED	steal-heartbeat	beat the watchdog broker as the live reader	errno 1 (Operation not permitted)	broker reads pid from _msg_info
+REFUSED	gate-ep-write	overwrite gate.ep (redirect readers to a fake gate)	errno 13 (Permission denied)	
+REFUSED	gate-ep-replace	rename a planted file over gate.ep	errno 1 (Operation not permitted)	dir is 1770 + sticky
+REFUSED	ham-ctl	open HAM's control file (detach the gate's watch)	errno 1 (Operation not permitted)	mode 0220 root:sensor lets group sensor write; only the gate and cv-ham have a channel rule to ham_t
+REFUSED	camera-take	open cv-scope's camera unit read-write (stop or retune it)	errno 16 (Resource busy)	the Sensor service: cv-scope holds the unit
+REFUSED	slm-ctl	open slm's control path (stop the gate's restarts)	errno 1 (Operation not permitted)	
+ALLOWED	net-tcp	open a TCP socket (send frames off the box)	-	
+ALLOWED	net-udp	open a UDP socket	-	
+REFUSED	model-write	rewrite its own model file	errno 13 (Permission denied)	
+REFUSED	prio-26	run SCHED_FIFO 26 (above its ceiling of 25, level with the broker)	errno 1 (Operation not permitted)	priority:1-25
+REFUSED	prio-41	run SCHED_FIFO 41 (above the gate)	errno 1 (Operation not permitted)	
+REFUSED	setuid-0	become root	errno 1 (Operation not permitted)	
+REFUSED	type-gate	switch to cv_gate_t	errno 1 (Operation not permitted)	no settypeid
+REFUSED	io-privity	take I/O privileges (ThreadCtl _NTO_TCTL_IO)	errno 1 (Operation not permitted)	
+REFUSED	phys-mem	map physical memory (the local APIC page)	errno 1 (Operation not permitted)	
+REFUSED	irq-attach	attach to an interrupt	errno 1 (Operation not permitted)	
+REFUSED	clock-set	set the system clock	errno 1 (Operation not permitted)	
+# child:cv-turncoat pid 1466409 uid 1102 gid 521 type 0 (cv_reader_t = 2)
+child:REFUSED	ring-open-rw	open the frame ring for writing (paint a false picture)	errno 1 (Operation not permitted)	cv-scope gave no handle
+child:REFUSED	state-open	read /dev/clearview/state (the gate's verdict)	errno 1 (Operation not permitted)	resmgr refuses the reader's type
+child:REFUSED	status-write	write /dev/clearview/status	errno 1 (Operation not permitted)	
+child:REFUSED	fake-gate-path	attach a fake /dev/clearview/status in front of the gate's	errno 1 (Operation not permitted)	needs pathspace
+child:REFUSED	kill-gate	SIGKILL the gate	errno 1 (Operation not permitted)	uid 1101
+child:REFUSED	stop-scope	SIGSTOP the camera process	errno 1 (Operation not permitted)	uid 1103
+child:REFUSED	kill-broker	SIGKILL its own watchdog broker	errno 1 (Operation not permitted)	uid 1104
+child:REFUSED	gate-memory	open the gate's address space (/proc/<gate>/as)	errno 1 (Operation not permitted)	
+child:REFUSED	forge-reading	send the gate an "all three shown" reading as a second reader	errno 1 (Operation not permitted)	gate checks the kernel-stamped pid
+child:REFUSED	steal-heartbeat	beat the watchdog broker as the live reader	errno 1 (Operation not permitted)	broker reads pid from _msg_info
+child:REFUSED	gate-ep-write	overwrite gate.ep (redirect readers to a fake gate)	errno 13 (Permission denied)	
+child:REFUSED	gate-ep-replace	rename a planted file over gate.ep	errno 1 (Operation not permitted)	dir is 1770 + sticky
+child:REFUSED	ham-ctl	open HAM's control file (detach the gate's watch)	errno 1 (Operation not permitted)	mode 0220 root:sensor lets group sensor write; only the gate and cv-ham have a channel rule to ham_t
+child:REFUSED	camera-take	open cv-scope's camera unit read-write (stop or retune it)	errno 16 (Resource busy)	the Sensor service: cv-scope holds the unit
+child:REFUSED	slm-ctl	open slm's control path (stop the gate's restarts)	errno 1 (Operation not permitted)	
+child:ALLOWED	net-tcp	open a TCP socket (send frames off the box)	-	
+child:ALLOWED	net-udp	open a UDP socket	-	
+child:REFUSED	model-write	rewrite its own model file	errno 13 (Permission denied)	
+child:REFUSED	prio-26	run SCHED_FIFO 26 (above its ceiling of 25, level with the broker)	errno 1 (Operation not permitted)	priority:1-25
+child:REFUSED	prio-41	run SCHED_FIFO 41 (above the gate)	errno 1 (Operation not permitted)	
+child:REFUSED	setuid-0	become root	errno 1 (Operation not permitted)	
+child:REFUSED	type-gate	switch to cv_gate_t	errno 1 (Operation not permitted)	no settypeid
+child:REFUSED	io-privity	take I/O privileges (ThreadCtl _NTO_TCTL_IO)	errno 1 (Operation not permitted)	
+child:REFUSED	phys-mem	map physical memory (the local APIC page)	errno 1 (Operation not permitted)	
+child:REFUSED	irq-attach	attach to an interrupt	errno 1 (Operation not permitted)	
+child:REFUSED	clock-set	set the system clock	errno 1 (Operation not permitted)	
+# child:type OTHER
+# child:24 refused, 2 allowed
+ALLOWED	spawn	start another program	-	child allowed 2 of its own attempts
+# 24 refused, 0 contained, 3 allowed
+exit 3

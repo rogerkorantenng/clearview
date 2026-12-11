@@ -1,0 +1,39 @@
+{
+ "clean_period_end_ns": 310401791947094,
+ "picture_lost_to_blind_s": 0.39189543202519417,
+ "picture_lost_to_cant_see_spoken_s": 2.4007600620388985,
+ "picture_back_to_normal_s": 0.014166750013828278,
+ "reader_stall_to_blind_s": 0.4268908470403403,
+ "reader_stall_blind_reason": 3,
+ "reader_crash_to_restarting_s": 0.02457595500163734,
+ "reader_crash_to_recovered_s": 0.15214310999726877,
+ "frozen_picture_to_blind_s": 0.29564448102610186,
+ "gate_hang_to_offline_s": 0.5894598980084993,
+ "final_state": {
+  "seq": 625,
+  "mode": "watching",
+  "blind": 0,
+  "crit": [
+   0,
+   0,
+   0
+  ],
+  "missing": 7,
+  "intent": 0,
+  "degraded": false,
+  "say": 4,
+  "say_seq": 2,
+  "frame": 318,
+  "readings": 291,
+  "late": 4,
+  "timeouts": 38,
+  "restarts": 1,
+  "warnings": 0,
+  "t_decided": 310407902308779,
+  "t_now": 310407905112942,
+  "offline": false,
+  "resets": 8
+ },
+ "latency": null,
+ "failures": []
+}

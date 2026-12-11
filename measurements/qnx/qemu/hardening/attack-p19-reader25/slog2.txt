@@ -1,0 +1,60 @@
+Dec 10 11:15:14.568                      slm.16386                  low      0  slm: Component 'apk_start' (pid 172051) exited as expected with status 0
+Dec 10 11:15:14.573                cv_scope.688161            clearview*     0  cv-scope: up: 854x480
+Dec 10 11:15:14.586                     slm.675868                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Dec 10 11:15:14.668               cv_reader.688164            clearview*     0  cv-reader: up: /data/clearview/share/clearview_reader.onnx, 2 threads
+Dec 10 11:15:14.669                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Dec 10 11:15:14.669                      slm.16386                  low      0  slm: Component 'apk_start': waitfor exits done
+Dec 10 11:15:14.669                      slm.16386                  low      0  slm: Set state of component 'apk_start' to 'initialized'
+Dec 10 11:15:14.669                      slm.16386                  low      0  slm: Set state of component 'console' to 'starting'
+Dec 10 11:15:14.669                      slm.16386                  low      0  slm: Set state of component 'pam' to 'starting'
+Dec 10 11:15:14.669                      slm.16386                  low      0  slm: [START] Component 'console'
+Dec 10 11:15:14.686                      slm.16386                  low      0  slm: Component 'console': Spawned process with pid 720927
+Dec 10 11:15:14.686                      slm.16386                  low      0  slm: Set state of component 'console' to 'initialized'
+Dec 10 11:15:14.686                      slm.16386                  low      0  slm: [START] Component 'pam'
+Dec 10 11:15:14.687                      slm.16386                  low      0  slm: Component 'pam': Spawned process with pid 720934
+Dec 10 11:15:14.687                      slm.16386                  low      0  slm: Set state of component 'pam' to 'waiting'
+Dec 10 11:15:14.687                      slm.16386                  low      0  slm: [WAITFOR] Component 'pam'
+Dec 10 11:15:14.687                      slm.16386                  low      0  slm: Component 'pam': Retry waitfor action
+Dec 10 11:15:14.744                      slm.16386                  low      0  slm: Component 'pam' (pid 720934) died
+Dec 10 11:15:14.744                      slm.16386                  low      0  slm: [WAITFOR] Component 'pam'
+Dec 10 11:15:14.744                      slm.16386                  low      0  slm: Component 'pam': Retry waitfor action
+Dec 10 11:15:14.744                      slm.16386                  low      0  slm: [DEATH] Component 'pam'
+Dec 10 11:15:14.744                      slm.16386                  low      0  slm: Component 'pam' (pid 720934) exited as expected with status 0
+Dec 10 11:15:14.788                      slm.16386                  low      0  slm: [WAITFOR] Component 'pam'
+Dec 10 11:15:14.788                      slm.16386                  low      0  slm: Component 'pam': waitfor exits done
+Dec 10 11:15:14.788                      slm.16386                  low      0  slm: Set state of component 'pam' to 'initialized'
+Dec 10 11:15:14.788                      slm.16386                  low      0  slm: Set state of component 'ssh' to 'starting'
+Dec 10 11:15:14.788                      slm.16386                  low      0  slm: [START] Component 'ssh'
+Dec 10 11:15:14.792                      slm.16386                  low      0  slm: Component 'ssh': Spawned process with pid 753702
+Dec 10 11:15:14.792                      slm.16386                  low      0  slm: Set state of component 'ssh' to 'initialized'
+Dec 10 11:15:08.478                      slm.16386                  low      0  qh: slog2 initialized
+Dec 10 11:15:08.478                      slm.16386                  low      0  slm: Set state of component 'slog2' to 'waiting'
+Dec 10 11:15:08.478                      slm.16386                  low      0  slm: [WAITFOR] Component 'slog2'
+Dec 10 11:15:08.478                      slm.16386                  low      0  slm: Component 'slog2': waitfor path '/dev/slog' done
+Dec 10 11:15:08.478                      slm.16386                  low      0  slm: Set state of component 'slog2' to 'initialized'
+Dec 10 11:15:08.478                      slm.16386                  low      0  slm: Set state of component 'pci-server' to 'starting'
+Dec 10 11:15:08.478                      slm.16386                  low      0  slm: [START] Component 'pci-server'
+Dec 10 11:15:08.478                      slm.16386                  low      0  slm: Component 'pci-server': Spawned process with pid 20484
+Dec 10 11:15:08.478                      slm.16386                  low      0  slm: Set state of component 'pci-server' to 'waiting'
+Dec 10 11:15:08.478                      slm.16386                  low      0  slm: [WAITFOR] Component 'pci-server'
+Dec 10 11:15:08.478                      slm.16386                  low      0  slm: Component 'pci-server': Retry waitfor action
+Dec 10 11:15:15.843              cv_monitor.811035                 slog*   100  gltrace_context_init: failed name attach: 13
+Dec 10 11:16:07.237               cv_reader.688164            clearview      0  cv-reader: beat to broker failed (1 so far): Connection timed out
+Dec 10 11:16:09.322                     slm.675868                  low      0  slm: [DEATH] Component 'cv-reader'
+Dec 10 11:16:09.322                     slm.675868                 high*     0  slm: Component 'cv-reader' (pid 688164) terminated by uncaught signal 9
+Dec 10 11:16:09.322                     slm.675868                  low      0  slm: [STOP] Component 'cv-reader'
+Dec 10 11:16:09.322                     slm.675868                  low      0  slm: [START] Component 'cv-reader'
+Dec 10 11:16:09.423                     slm.675868                  low      0  slm: [START] Component 'cv-reader'
+Dec 10 11:16:09.448                 cv_gate.688160            clearview      0  cv-gate: say 3 missing 0x0 (2420.2 ms after capture)
+Dec 10 11:16:09.451                cv_voice.688163            clearview      0  cv-voice: line 3 (say_seq 1, missing 0x0), 2420.9 ms after the frame was captured
+Dec 10 11:16:09.524                     slm.675868                  low      0  slm: [START] Component 'cv-reader'
+Dec 10 11:16:09.625                     slm.675868                  low      0  slm: [START] Component 'cv-reader'
+Dec 10 11:16:09.726                     slm.675868                  low      0  slm: [START] Component 'cv-reader'
+Dec 10 11:16:09.827                     slm.675868                  low      0  slm: [START] Component 'cv-reader'
+Dec 10 11:16:09.928                     slm.675868                  low      0  slm: [START] Component 'cv-reader'
+Dec 10 11:16:10.029                     slm.675868                  low      0  slm: [START] Component 'cv-reader'
+Dec 10 11:16:10.130                     slm.675868                  low      0  slm: [START] Component 'cv-reader'
+Dec 10 11:16:10.231                     slm.675868                  low      0  slm: [START] Component 'cv-reader'
+Dec 10 11:16:10.323                     slm.675868                  low      0  slm: [START] Component 'cv-reader'
+Dec 10 11:16:22.182                  cv_ham.688162            clearview      0  cv-ham: watching reader pid 1261604
+Dec 10 11:16:22.496              cv_reader.1261604            clearview*     0  cv-reader: up: /data/clearview/share/clearview_reader.onnx, 2 threads

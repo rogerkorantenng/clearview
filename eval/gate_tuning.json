@@ -1,0 +1,555 @@
+{
+ "rule": "highest true-established recall with false-established rate <= 0.05 on validation clips",
+ "chosen": {
+  "spec": "0.90",
+  "confirm-s": 1.5,
+  "refresh-s": 10.0,
+  "revoke-s": 3.0,
+  "hi": "0.770,0.785,0.820",
+  "lo": "0.520,0.535,0.570",
+  "false_est_rate": 0.013386648122392208,
+  "true_est_recall": 0.32299270072992714
+ },
+ "grid": [
+  {
+   "spec": "0.90",
+   "confirm-s": 1.5,
+   "refresh-s": 5.0,
+   "revoke-s": 2.0,
+   "hi": "0.770,0.785,0.820",
+   "lo": "0.520,0.535,0.570",
+   "false_est_rate": 0.011648122392211403,
+   "true_est_recall": 0.2764598540145986
+  },
+  {
+   "spec": "0.90",
+   "confirm-s": 1.5,
+   "refresh-s": 5.0,
+   "revoke-s": 3.0,
+   "hi": "0.770,0.785,0.820",
+   "lo": "0.520,0.535,0.570",
+   "false_est_rate": 0.013386648122392208,
+   "true_est_recall": 0.29288321167883213
+  },
+  {
+   "spec": "0.90",
+   "confirm-s": 1.5,
+   "refresh-s": 10.0,
+   "revoke-s": 2.0,
+   "hi": "0.770,0.785,0.820",
+   "lo": "0.520,0.535,0.570",
+   "false_est_rate": 0.011648122392211403,
+   "true_est_recall": 0.2764598540145986
+  },
+  {
+   "spec": "0.90",
+   "confirm-s": 1.5,
+   "refresh-s": 10.0,
+   "revoke-s": 3.0,
+   "hi": "0.770,0.785,0.820",
+   "lo": "0.520,0.535,0.570",
+   "false_est_rate": 0.013386648122392208,
+   "true_est_recall": 0.32299270072992714
+  },
+  {
+   "spec": "0.90",
+   "confirm-s": 1.5,
+   "refresh-s": 20.0,
+   "revoke-s": 2.0,
+   "hi": "0.770,0.785,0.820",
+   "lo": "0.520,0.535,0.570",
+   "false_est_rate": 0.011648122392211403,
+   "true_est_recall": 0.2764598540145986
+  },
+  {
+   "spec": "0.90",
+   "confirm-s": 1.5,
+   "refresh-s": 20.0,
+   "revoke-s": 3.0,
+   "hi": "0.770,0.785,0.820",
+   "lo": "0.520,0.535,0.570",
+   "false_est_rate": 0.013386648122392208,
+   "true_est_recall": 0.32299270072992714
+  },
+  {
+   "spec": "0.90",
+   "confirm-s": 3.0,
+   "refresh-s": 5.0,
+   "revoke-s": 2.0,
+   "hi": "0.770,0.785,0.820",
+   "lo": "0.520,0.535,0.570",
+   "false_est_rate": 0.001999304589707925,
+   "true_est_recall": 0.2034671532846716
+  },
+  {
+   "spec": "0.90",
+   "confirm-s": 3.0,
+   "refresh-s": 5.0,
+   "revoke-s": 3.0,
+   "hi": "0.770,0.785,0.820",
+   "lo": "0.520,0.535,0.570",
+   "false_est_rate": 0.001999304589707925,
+   "true_est_recall": 0.21076642335766427
+  },
+  {
+   "spec": "0.90",
+   "confirm-s": 3.0,
+   "refresh-s": 10.0,
+   "revoke-s": 2.0,
+   "hi": "0.770,0.785,0.820",
+   "lo": "0.520,0.535,0.570",
+   "false_est_rate": 0.001999304589707925,
+   "true_est_recall": 0.2034671532846716
+  },
+  {
+   "spec": "0.90",
+   "confirm-s": 3.0,
+   "refresh-s": 10.0,
+   "revoke-s": 3.0,
+   "hi": "0.770,0.785,0.820",
+   "lo": "0.520,0.535,0.570",
+   "false_est_rate": 0.001999304589707925,
+   "true_est_recall": 0.24087591240875925
+  },
+  {
+   "spec": "0.90",
+   "confirm-s": 3.0,
+   "refresh-s": 20.0,
+   "revoke-s": 2.0,
+   "hi": "0.770,0.785,0.820",
+   "lo": "0.520,0.535,0.570",
+   "false_est_rate": 0.001999304589707925,
+   "true_est_recall": 0.2034671532846716
+  },
+  {
+   "spec": "0.90",
+   "confirm-s": 3.0,
+   "refresh-s": 20.0,
+   "revoke-s": 3.0,
+   "hi": "0.770,0.785,0.820",
+   "lo": "0.520,0.535,0.570",
+   "false_est_rate": 0.001999304589707925,
+   "true_est_recall": 0.24087591240875925
+  },
+  {
+   "spec": "0.90",
+   "confirm-s": 5.0,
+   "refresh-s": 5.0,
+   "revoke-s": 2.0,
+   "hi": "0.770,0.785,0.820",
+   "lo": "0.520,0.535,0.570",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.13321167883211685
+  },
+  {
+   "spec": "0.90",
+   "confirm-s": 5.0,
+   "refresh-s": 5.0,
+   "revoke-s": 3.0,
+   "hi": "0.770,0.785,0.820",
+   "lo": "0.520,0.535,0.570",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.13321167883211685
+  },
+  {
+   "spec": "0.90",
+   "confirm-s": 5.0,
+   "refresh-s": 10.0,
+   "revoke-s": 2.0,
+   "hi": "0.770,0.785,0.820",
+   "lo": "0.520,0.535,0.570",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.13321167883211685
+  },
+  {
+   "spec": "0.90",
+   "confirm-s": 5.0,
+   "refresh-s": 10.0,
+   "revoke-s": 3.0,
+   "hi": "0.770,0.785,0.820",
+   "lo": "0.520,0.535,0.570",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.13321167883211685
+  },
+  {
+   "spec": "0.90",
+   "confirm-s": 5.0,
+   "refresh-s": 20.0,
+   "revoke-s": 2.0,
+   "hi": "0.770,0.785,0.820",
+   "lo": "0.520,0.535,0.570",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.13321167883211685
+  },
+  {
+   "spec": "0.90",
+   "confirm-s": 5.0,
+   "refresh-s": 20.0,
+   "revoke-s": 3.0,
+   "hi": "0.770,0.785,0.820",
+   "lo": "0.520,0.535,0.570",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.13321167883211685
+  },
+  {
+   "spec": "0.95",
+   "confirm-s": 1.5,
+   "refresh-s": 5.0,
+   "revoke-s": 2.0,
+   "hi": "0.875,0.895,0.900",
+   "lo": "0.625,0.645,0.650",
+   "false_est_rate": 0.0027816411682892927,
+   "true_est_recall": 0.07390510948905103
+  },
+  {
+   "spec": "0.95",
+   "confirm-s": 1.5,
+   "refresh-s": 5.0,
+   "revoke-s": 3.0,
+   "hi": "0.875,0.895,0.900",
+   "lo": "0.625,0.645,0.650",
+   "false_est_rate": 0.0027816411682892927,
+   "true_est_recall": 0.08211678832116787
+  },
+  {
+   "spec": "0.95",
+   "confirm-s": 1.5,
+   "refresh-s": 10.0,
+   "revoke-s": 2.0,
+   "hi": "0.875,0.895,0.900",
+   "lo": "0.625,0.645,0.650",
+   "false_est_rate": 0.0027816411682892927,
+   "true_est_recall": 0.07390510948905103
+  },
+  {
+   "spec": "0.95",
+   "confirm-s": 1.5,
+   "refresh-s": 10.0,
+   "revoke-s": 3.0,
+   "hi": "0.875,0.895,0.900",
+   "lo": "0.625,0.645,0.650",
+   "false_est_rate": 0.0027816411682892927,
+   "true_est_recall": 0.0830291970802919
+  },
+  {
+   "spec": "0.95",
+   "confirm-s": 1.5,
+   "refresh-s": 20.0,
+   "revoke-s": 2.0,
+   "hi": "0.875,0.895,0.900",
+   "lo": "0.625,0.645,0.650",
+   "false_est_rate": 0.0027816411682892927,
+   "true_est_recall": 0.07390510948905103
+  },
+  {
+   "spec": "0.95",
+   "confirm-s": 1.5,
+   "refresh-s": 20.0,
+   "revoke-s": 3.0,
+   "hi": "0.875,0.895,0.900",
+   "lo": "0.625,0.645,0.650",
+   "false_est_rate": 0.0027816411682892927,
+   "true_est_recall": 0.0830291970802919
+  },
+  {
+   "spec": "0.95",
+   "confirm-s": 3.0,
+   "refresh-s": 5.0,
+   "revoke-s": 2.0,
+   "hi": "0.875,0.895,0.900",
+   "lo": "0.625,0.645,0.650",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.03193430656934306
+  },
+  {
+   "spec": "0.95",
+   "confirm-s": 3.0,
+   "refresh-s": 5.0,
+   "revoke-s": 3.0,
+   "hi": "0.875,0.895,0.900",
+   "lo": "0.625,0.645,0.650",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.03193430656934306
+  },
+  {
+   "spec": "0.95",
+   "confirm-s": 3.0,
+   "refresh-s": 10.0,
+   "revoke-s": 2.0,
+   "hi": "0.875,0.895,0.900",
+   "lo": "0.625,0.645,0.650",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.03193430656934306
+  },
+  {
+   "spec": "0.95",
+   "confirm-s": 3.0,
+   "refresh-s": 10.0,
+   "revoke-s": 3.0,
+   "hi": "0.875,0.895,0.900",
+   "lo": "0.625,0.645,0.650",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.03193430656934306
+  },
+  {
+   "spec": "0.95",
+   "confirm-s": 3.0,
+   "refresh-s": 20.0,
+   "revoke-s": 2.0,
+   "hi": "0.875,0.895,0.900",
+   "lo": "0.625,0.645,0.650",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.03193430656934306
+  },
+  {
+   "spec": "0.95",
+   "confirm-s": 3.0,
+   "refresh-s": 20.0,
+   "revoke-s": 3.0,
+   "hi": "0.875,0.895,0.900",
+   "lo": "0.625,0.645,0.650",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.03193430656934306
+  },
+  {
+   "spec": "0.95",
+   "confirm-s": 5.0,
+   "refresh-s": 5.0,
+   "revoke-s": 2.0,
+   "hi": "0.875,0.895,0.900",
+   "lo": "0.625,0.645,0.650",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.0
+  },
+  {
+   "spec": "0.95",
+   "confirm-s": 5.0,
+   "refresh-s": 5.0,
+   "revoke-s": 3.0,
+   "hi": "0.875,0.895,0.900",
+   "lo": "0.625,0.645,0.650",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.0
+  },
+  {
+   "spec": "0.95",
+   "confirm-s": 5.0,
+   "refresh-s": 10.0,
+   "revoke-s": 2.0,
+   "hi": "0.875,0.895,0.900",
+   "lo": "0.625,0.645,0.650",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.0
+  },
+  {
+   "spec": "0.95",
+   "confirm-s": 5.0,
+   "refresh-s": 10.0,
+   "revoke-s": 3.0,
+   "hi": "0.875,0.895,0.900",
+   "lo": "0.625,0.645,0.650",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.0
+  },
+  {
+   "spec": "0.95",
+   "confirm-s": 5.0,
+   "refresh-s": 20.0,
+   "revoke-s": 2.0,
+   "hi": "0.875,0.895,0.900",
+   "lo": "0.625,0.645,0.650",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.0
+  },
+  {
+   "spec": "0.95",
+   "confirm-s": 5.0,
+   "refresh-s": 20.0,
+   "revoke-s": 3.0,
+   "hi": "0.875,0.895,0.900",
+   "lo": "0.625,0.645,0.650",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.0
+  },
+  {
+   "spec": "0.98",
+   "confirm-s": 1.5,
+   "refresh-s": 5.0,
+   "revoke-s": 2.0,
+   "hi": "0.930,0.965,0.945",
+   "lo": "0.680,0.715,0.695",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.0
+  },
+  {
+   "spec": "0.98",
+   "confirm-s": 1.5,
+   "refresh-s": 5.0,
+   "revoke-s": 3.0,
+   "hi": "0.930,0.965,0.945",
+   "lo": "0.680,0.715,0.695",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.0
+  },
+  {
+   "spec": "0.98",
+   "confirm-s": 1.5,
+   "refresh-s": 10.0,
+   "revoke-s": 2.0,
+   "hi": "0.930,0.965,0.945",
+   "lo": "0.680,0.715,0.695",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.0
+  },
+  {
+   "spec": "0.98",
+   "confirm-s": 1.5,
+   "refresh-s": 10.0,
+   "revoke-s": 3.0,
+   "hi": "0.930,0.965,0.945",
+   "lo": "0.680,0.715,0.695",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.0
+  },
+  {
+   "spec": "0.98",
+   "confirm-s": 1.5,
+   "refresh-s": 20.0,
+   "revoke-s": 2.0,
+   "hi": "0.930,0.965,0.945",
+   "lo": "0.680,0.715,0.695",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.0
+  },
+  {
+   "spec": "0.98",
+   "confirm-s": 1.5,
+   "refresh-s": 20.0,
+   "revoke-s": 3.0,
+   "hi": "0.930,0.965,0.945",
+   "lo": "0.680,0.715,0.695",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.0
+  },
+  {
+   "spec": "0.98",
+   "confirm-s": 3.0,
+   "refresh-s": 5.0,
+   "revoke-s": 2.0,
+   "hi": "0.930,0.965,0.945",
+   "lo": "0.680,0.715,0.695",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.0
+  },
+  {
+   "spec": "0.98",
+   "confirm-s": 3.0,
+   "refresh-s": 5.0,
+   "revoke-s": 3.0,
+   "hi": "0.930,0.965,0.945",
+   "lo": "0.680,0.715,0.695",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.0
+  },
+  {
+   "spec": "0.98",
+   "confirm-s": 3.0,
+   "refresh-s": 10.0,
+   "revoke-s": 2.0,
+   "hi": "0.930,0.965,0.945",
+   "lo": "0.680,0.715,0.695",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.0
+  },
+  {
+   "spec": "0.98",
+   "confirm-s": 3.0,
+   "refresh-s": 10.0,
+   "revoke-s": 3.0,
+   "hi": "0.930,0.965,0.945",
+   "lo": "0.680,0.715,0.695",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.0
+  },
+  {
+   "spec": "0.98",
+   "confirm-s": 3.0,
+   "refresh-s": 20.0,
+   "revoke-s": 2.0,
+   "hi": "0.930,0.965,0.945",
+   "lo": "0.680,0.715,0.695",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.0
+  },
+  {
+   "spec": "0.98",
+   "confirm-s": 3.0,
+   "refresh-s": 20.0,
+   "revoke-s": 3.0,
+   "hi": "0.930,0.965,0.945",
+   "lo": "0.680,0.715,0.695",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.0
+  },
+  {
+   "spec": "0.98",
+   "confirm-s": 5.0,
+   "refresh-s": 5.0,
+   "revoke-s": 2.0,
+   "hi": "0.930,0.965,0.945",
+   "lo": "0.680,0.715,0.695",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.0
+  },
+  {
+   "spec": "0.98",
+   "confirm-s": 5.0,
+   "refresh-s": 5.0,
+   "revoke-s": 3.0,
+   "hi": "0.930,0.965,0.945",
+   "lo": "0.680,0.715,0.695",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.0
+  },
+  {
+   "spec": "0.98",
+   "confirm-s": 5.0,
+   "refresh-s": 10.0,
+   "revoke-s": 2.0,
+   "hi": "0.930,0.965,0.945",
+   "lo": "0.680,0.715,0.695",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.0
+  },
+  {
+   "spec": "0.98",
+   "confirm-s": 5.0,
+   "refresh-s": 10.0,
+   "revoke-s": 3.0,
+   "hi": "0.930,0.965,0.945",
+   "lo": "0.680,0.715,0.695",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.0
+  },
+  {
+   "spec": "0.98",
+   "confirm-s": 5.0,
+   "refresh-s": 20.0,
+   "revoke-s": 2.0,
+   "hi": "0.930,0.965,0.945",
+   "lo": "0.680,0.715,0.695",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.0
+  },
+  {
+   "spec": "0.98",
+   "confirm-s": 5.0,
+   "refresh-s": 20.0,
+   "revoke-s": 3.0,
+   "hi": "0.930,0.965,0.945",
+   "lo": "0.680,0.715,0.695",
+   "false_est_rate": 0.0,
+   "true_est_recall": 0.0
+  }
+ ]
+}

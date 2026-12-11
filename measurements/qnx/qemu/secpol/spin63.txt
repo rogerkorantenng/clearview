@@ -1,0 +1,13 @@
+$ on  -u 1000:1000 cv-spin 1 63 2
+cv-spin: uid 1000, 1 threads at FIFO 63 for 2 s
+cv-spin: thread wants FIFO 63: Operation not permitted, runs at 10 (other)
+  -> exit 142
+$ on -T cv_scope_t -u 1000:1000 cv-spin 1 63 2
+cv-spin: uid 1000, 1 threads at FIFO 63 for 2 s
+cv-spin: thread wants FIFO 63: Operation not permitted, runs at 10 (other)
+  -> exit 0
+$ on -T cv_monitor_t -u 1000:1000 cv-spin 1 63 2
+cv-spin: uid 1000, 1 threads at FIFO 63 for 2 s
+cv-spin: thread wants FIFO 63: Operation not permitted, runs at 10 (other)
+  -> exit 0
+mode=clear blind="" missing="" intent=0 degraded=0 frame=402 late=0 timeouts=379

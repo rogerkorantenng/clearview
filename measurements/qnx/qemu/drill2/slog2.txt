@@ -1,0 +1,1079 @@
+Nov 14 00:01:13.908                      slm.16386                  low*     0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:14.009                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:14.009                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:14.110                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:14.110                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:14.211                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:14.211                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:14.312                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:14.312                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:14.413                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:14.413                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:14.514                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:14.514                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:14.615                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:14.615                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:14.716                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:14.716                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:14.817                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:14.817                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:14.918                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:14.918                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:15.019                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:15.019                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:15.120                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:15.120                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:15.221                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:15.221                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:15.322                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:15.322                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:15.423                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:15.423                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:15.524                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:15.524                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:15.625                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:15.625                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:15.726                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:15.726                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:15.827                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:15.827                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:15.928                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:15.928                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:16.029                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:16.029                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:16.130                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:16.130                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:16.231                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:16.231                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:16.332                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:16.332                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:16.433                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:16.433                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:16.534                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:16.534                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:16.635                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:16.635                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:16.736                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:16.736                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:16.837                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:16.837                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:16.889                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:16.889                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:16.990                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:16.990                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:17.091                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:17.091                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:17.192                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:17.192                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:17.293                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:17.293                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:17.394                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:17.394                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:17.495                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:17.495                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:17.597                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:17.597                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:17.697                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:17.697                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:17.798                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:17.798                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:17.899                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:17.899                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:18.000                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:18.000                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:18.101                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:18.101                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:18.202                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:18.202                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:18.303                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:18.303                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:18.404                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:18.404                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:18.505                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:18.505                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:18.606                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:18.606                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:18.707                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:18.707                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:18.808                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:18.808                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:18.909                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:18.909                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:19.010                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:19.010                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:19.111                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:19.111                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:19.212                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:19.212                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:19.313                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:19.313                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:19.414                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:19.414                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:19.515                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:19.515                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:19.616                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:19.616                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:19.717                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:19.717                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:19.818                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:19.818                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:19.919                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:19.919                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:20.020                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:20.020                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:20.121                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:20.121                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:20.222                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:20.222                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:20.323                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:20.323                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:20.424                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:20.424                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:20.525                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:20.525                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:20.626                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:20.626                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:20.727                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:20.727                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:20.828                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:20.828                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:20.929                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:20.929                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:21.030                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:21.030                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:21.131                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:21.131                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:21.232                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:21.232                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:21.333                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:21.333                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:21.434                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:21.434                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:21.535                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:21.535                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:21.636                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:21.636                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:21.737                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:21.737                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:21.838                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:21.838                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:21.890                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:21.890                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:21.991                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:21.991                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:22.092                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:22.092                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:22.193                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:22.193                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:22.294                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:22.294                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:22.395                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:22.395                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:22.496                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:22.496                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:22.597                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:22.597                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:22.698                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:22.698                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:22.799                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:22.799                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:22.900                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:22.900                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:23.001                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:23.001                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:23.102                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:23.102                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:23.203                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:23.203                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:23.304                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:23.304                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:23.405                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:23.405                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:23.506                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:23.506                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:23.607                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:23.607                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:23.708                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:23.708                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:23.809                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:23.809                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:23.910                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:23.910                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:24.011                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:24.011                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:24.112                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:24.112                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:24.213                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:24.213                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:24.314                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:24.314                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:24.415                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:24.415                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:24.516                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:24.516                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:24.617                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:24.617                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:24.718                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:24.718                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:24.819                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:24.819                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:24.920                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:24.920                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:25.021                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:25.021                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:25.122                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:25.122                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:25.223                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:25.223                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:25.324                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:25.324                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:25.425                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:25.425                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:25.526                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:25.526                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:25.627                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:25.627                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:25.728                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:25.728                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:25.829                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:25.829                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:25.930                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:25.930                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:26.031                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:26.031                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:26.132                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:26.132                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:26.233                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:26.233                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:26.334                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:26.334                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:26.435                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:26.435                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:26.536                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:26.536                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:26.637                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:26.637                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:26.738                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:26.738                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:26.839                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:26.839                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:26.891                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:26.891                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:26.992                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:26.992                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:27.093                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:27.093                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:27.194                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:27.194                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:27.295                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:27.295                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:27.396                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:27.396                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:27.497                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:27.497                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:27.598                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:27.598                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:27.699                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:27.699                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:27.800                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:27.800                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:27.901                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:27.901                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:28.002                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:28.002                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:28.103                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:28.103                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:28.204                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:28.204                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:28.305                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:28.305                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:28.406                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:28.406                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:28.507                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:28.507                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:28.608                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:28.608                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:28.709                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:28.709                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:28.810                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:28.810                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:28.911                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:28.911                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:29.012                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:29.012                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:29.113                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:29.113                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:29.214                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:29.214                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:29.315                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:29.315                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:29.416                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:29.416                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:29.517                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:29.517                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:29.618                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:29.618                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:29.719                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:29.719                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:29.820                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:29.820                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:29.921                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:29.921                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:30.022                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:30.022                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:30.123                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:30.123                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:30.224                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:30.224                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:30.325                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:30.325                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:30.426                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:30.426                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:30.527                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:30.527                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:30.628                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:30.628                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:30.729                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:30.729                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:30.830                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:30.830                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:30.931                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:30.931                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:31.032                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:31.032                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:31.133                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:31.133                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:31.234                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:31.234                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:31.335                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:31.335                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:31.436                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:31.436                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:31.537                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:31.537                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:31.638                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:31.638                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:31.739                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:31.739                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:31.840                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:31.840                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:31.892                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:31.892                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:31.993                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:31.993                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:32.094                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:32.094                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:32.195                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:32.195                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:32.296                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:32.296                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:32.397                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:32.397                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:32.498                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:32.498                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:32.599                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:32.599                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:32.700                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:32.700                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:32.801                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:32.801                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:32.902                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:32.902                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:33.003                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:33.003                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:33.104                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:33.104                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:33.205                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:33.205                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:33.306                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:33.306                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:33.407                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:33.407                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:33.508                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:33.508                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:33.609                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:33.609                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:33.710                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:33.710                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:33.811                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:33.811                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:33.912                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:33.912                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:34.013                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:34.013                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:34.114                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:34.114                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:34.215                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:34.215                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:34.316                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:34.316                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:34.417                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:34.417                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:34.518                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:34.518                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:34.619                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:34.619                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:34.720                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:34.720                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:34.821                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:34.821                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:34.922                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:34.922                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:35.023                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:35.023                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:35.122                      slm.16386                  low      0  slm: Component 'apk_start' (pid 176149) died
+Nov 14 00:01:35.122                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:35.122                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Nov 14 00:01:35.122                      slm.16386                  low      0  slm: [DEATH] Component 'apk_start'
+Nov 14 00:01:35.122                      slm.16386                  low      0  slm: Component 'apk_start' (pid 176149) exited as expected with status 0
+Nov 14 00:01:35.222                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Nov 14 00:01:35.222                      slm.16386                  low      0  slm: Component 'apk_start': waitfor exits done
+Nov 14 00:01:35.222                      slm.16386                  low      0  slm: Set state of component 'apk_start' to 'initialized'
+Nov 14 00:01:35.222                      slm.16386                  low      0  slm: Set state of component 'console' to 'starting'
+Nov 14 00:01:35.222                      slm.16386                  low      0  slm: Set state of component 'pam' to 'starting'
+Nov 14 00:01:35.222                      slm.16386                  low      0  slm: [START] Component 'console'
+Nov 14 00:01:35.223                      slm.16386                  low      0  slm: Component 'console': Spawned process with pid 10031123
+Nov 14 00:01:35.223                      slm.16386                  low      0  slm: Set state of component 'console' to 'initialized'
+Nov 14 00:01:35.223                      slm.16386                  low      0  slm: [START] Component 'pam'
+Nov 14 00:01:35.224                      slm.16386                  low      0  slm: Component 'pam': Spawned process with pid 10031125
+Nov 14 00:01:35.224                      slm.16386                  low      0  slm: Set state of component 'pam' to 'waiting'
+Nov 14 00:01:35.224                      slm.16386                  low      0  slm: [WAITFOR] Component 'pam'
+Nov 14 00:01:35.224                      slm.16386                  low      0  slm: Component 'pam': Retry waitfor action
+Nov 14 00:01:35.243                      slm.16386                  low      0  slm: Component 'pam' (pid 10031125) died
+Nov 14 00:01:35.243                      slm.16386                  low      0  slm: [WAITFOR] Component 'pam'
+Nov 14 00:01:35.243                      slm.16386                  low      0  slm: Component 'pam': Retry waitfor action
+Nov 14 00:01:35.243                      slm.16386                  low      0  slm: [DEATH] Component 'pam'
+Nov 14 00:01:35.243                      slm.16386                  low      0  slm: Component 'pam' (pid 10031125) exited as expected with status 0
+Nov 14 00:01:35.325                      slm.16386                  low      0  slm: [WAITFOR] Component 'pam'
+Nov 14 00:01:35.325                      slm.16386                  low      0  slm: Component 'pam': waitfor exits done
+Nov 14 00:01:35.325                      slm.16386                  low      0  slm: Set state of component 'pam' to 'initialized'
+Nov 14 00:01:35.325                      slm.16386                  low      0  slm: Set state of component 'ssh' to 'starting'
+Nov 14 00:01:35.325                      slm.16386                  low      0  slm: [START] Component 'ssh'
+Nov 14 00:01:35.326                      slm.16386                  low      0  slm: Component 'ssh': Spawned process with pid 10063893
+Nov 14 00:01:35.326                      slm.16386                  low      0  slm: Set state of component 'ssh' to 'initialized'
+Nov 14 00:09:14.813               cv_gate.12648490            clearview*     0  cv-gate: HAM not reachable: reader deaths will show at the 400 ms timeout instead
+Nov 14 00:09:14.813               cv_gate.12648490            clearview      0  cv-gate: up: stale 400 ms, max reading age 250 ms
+Nov 14 00:09:14.813               cv_gate.12648490            clearview      0  cv-gate: NO HANG WATCHDOG for the gate: ham_connect: No such file or directory
+Nov 14 00:10:19.663              cv_scope.13041705            clearview*     0  cv-scope: up: 854x480 into /clearview.frames
+Nov 14 00:10:19.797             cv_reader.13066286            clearview*     0  cv-reader: up: /data/clearview/share/clearview_reader.onnx, 2 threads
+Nov 14 00:13:00.398               cv_gate.12648490            clearview      0  cv-gate: stopping: 0 readings, 0 late, 2233 timeouts, 0 warnings
+Nov 14 00:13:00.473              cv_scope.13041705            clearview      0  cv-scope: stopping after 1609 frames
+Nov 14 00:13:02.757              cv_scope.13897771            clearview*     0  cv-scope: up: 854x480 into /clearview.frames
+Nov 14 00:13:02.883             cv_reader.13901869            clearview*     0  cv-reader: up: /data/clearview/share/clearview_reader.onnx, 2 threads
+Nov 14 00:13:18.554              cv_scope.13897771            clearview      0  cv-scope: stopping after 158 frames
+Nov 14 00:13:20.895              cv_scope.14229548            clearview*     0  cv-scope: up: 854x480 into /clearview.frames
+Nov 14 00:13:21.021             cv_reader.14233646            clearview*     0  cv-reader: up: /data/clearview/share/clearview_reader.onnx, 2 threads
+Nov 14 00:14:30.094              cv_scope.14229548            clearview      0  cv-scope: stopping after 692 frames
+Nov 14 00:14:32.137               cv_gate.14696490            clearview*     0  cv-gate: up: stale 400 ms, max reading age 250 ms
+Nov 14 00:14:32.398              cv_scope.14704683            clearview*     0  cv-scope: up: 854x480 into /clearview.frames
+Nov 14 00:14:32.567             cv_reader.14708781            clearview*     0  cv-reader: up: /data/clearview/share/clearview_reader.onnx, 2 threads
+Nov 14 00:14:46.114               cv_gate.14696490            clearview      0  cv-gate: say 3 missing 0x0 (2420.3 ms after capture)
+Nov 14 00:15:12.207               cv_gate.14696490            clearview      0  cv-gate: say 3 missing 0x0 (2412.2 ms after capture)
+Nov 14 00:15:36.315               cv_gate.14696490            clearview      0  cv-gate: say 3 missing 0x0 (2420.5 ms after capture)
+Nov 14 00:15:38.274             cv_reader.15110176            clearview*     0  cv-reader: up: /data/clearview/share/clearview_reader.onnx, 2 threads
+Nov 14 00:15:52.595              cv_scope.14704683            clearview      0  cv-scope: stopping after 884 frames
+Nov 14 00:15:53.831               cv_gate.15245346            clearview*     0  cv-gate: up: stale 400 ms, max reading age 250 ms
+Nov 14 00:15:54.127              cv_scope.15245352            clearview*     0  cv-scope: up: 854x480 into /clearview.frames
+Nov 14 00:15:54.481             cv_reader.15110176            clearview      0  cv-reader: frame ring replaced; reattached
+Nov 14 00:15:56.005             cv_reader.15249450            clearview*     0  cv-reader: up: /data/clearview/share/clearview_reader.onnx, 2 threads
+Nov 14 00:15:56.221               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:15:56.435               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:15:56.448               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:15:56.664               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:15:56.878               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:15:57.092               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:15:57.304               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:15:57.520               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:15:57.736               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:15:57.747               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:15:57.964               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:15:58.180               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:15:58.395               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:15:58.612               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:15:58.828               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:15:58.843               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:15:59.060               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:15:59.277               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:15:59.491               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:15:59.707               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:15:59.921               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:00.136               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:00.149               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:00.359               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:00.576               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:00.789               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:01.007               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:01.222               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:01.439               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:01.457               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:01.672               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:01.888               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:02.109               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:02.326               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:02.340               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:02.555               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:02.768               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:02.986               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:03.205               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:03.420               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:03.636               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:03.650               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:03.864               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:04.078               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:04.294               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:04.509               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:04.719               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:04.930               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:04.943               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:05.157               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:05.372               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:05.582               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:05.796               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:06.012               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:06.221               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:06.436               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:06.451               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:06.674               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:06.894               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:07.110               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:07.324               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:07.537               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:07.754               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:07.967               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:08.182               cv_gate.15245346            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:08.425              cv_scope.15245352            clearview      0  cv-scope: stopping after 143 frames
+Nov 14 00:16:10.898              cv_scope.15339560            clearview*     0  cv-scope: up: 854x480 into /clearview.frames
+Nov 14 00:16:11.218             cv_reader.15249450            clearview      0  cv-reader: frame ring replaced; reattached
+Nov 14 00:16:11.227             cv_reader.15110176            clearview      0  cv-reader: frame ring replaced; reattached
+Nov 14 00:16:12.761             cv_reader.15343659            clearview*     0  cv-reader: up: /data/clearview/share/clearview_reader.onnx, 2 threads
+Nov 14 00:16:53.104               cv_gate.15339554            clearview*     0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:53.109               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:53.118               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:53.119               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:53.332               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:53.336               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:53.546               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:53.547               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:53.757               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:53.763               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:53.975               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:53.981               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:54.193               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:54.198               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:54.214               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:54.411               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:54.423               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:54.429               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:54.634               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:54.636               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:54.846               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:54.848               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:55.063               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:55.064               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:55.279               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:55.279               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:55.496               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:55.496               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:55.512               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:55.512               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:55.725               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:55.728               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:55.942               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:55.944               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:56.150               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:56.159               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:56.363               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:56.373               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:56.581               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:56.591               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:56.798               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:56.812               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:56.818               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:56.832               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:57.026               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:57.046               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:57.239               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:57.253               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:57.473               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:57.480               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:57.693               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:57.700               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:57.716               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:57.907               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:57.921               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:57.930               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:58.130               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:58.141               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:58.347               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:58.355               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:58.565               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15110176 (not the reader)
+Nov 14 00:16:58.574               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:58.787               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:59.007               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:59.026               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:59.242               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:59.456               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:59.673               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:16:59.889               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:00.105               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:00.117               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:00.333               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:00.547               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:00.757               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:00.971               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:01.184               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:01.396               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:01.408               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:01.622               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:01.838               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:02.052               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:02.266               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:02.481               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:02.694               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:02.904               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:03.120               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:03.336               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:03.545               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:03.761               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:03.976               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:04.197               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:04.214               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:04.428               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:04.656               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:04.875               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:05.090               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:05.301               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:05.313               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:05.527               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:05.744               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:05.957               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:06.173               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:06.386               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:06.603               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:06.619               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:06.835               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:07.052               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:07.269               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:07.485               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:07.699               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:07.709               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:07.925               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:08.142               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:08.359               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:08.575               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:08.791               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:09.008               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:09.022               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:09.242               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:09.463               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:09.685               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:09.905               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:09.921               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:10.140               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:10.357               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:10.570               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:18.759               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:18.977               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:19.189               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:19.406               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:19.421               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:19.638               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:19.855               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:20.076               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:20.303               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:20.321               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:20.535               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:20.754               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:20.971               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:21.188               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:21.403               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:21.416               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:21.635               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:21.852               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:22.066               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:22.284               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:22.500               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:22.512               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:22.726               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:22.942               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:23.158               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:23.375               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:23.590               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:23.804               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:23.826               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:24.041               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:24.257               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:24.472               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:24.687               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:24.902               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:24.916               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:25.132               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:25.348               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:25.565               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:25.779               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:25.993               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:26.208               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:26.223               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:26.445               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:26.661               cv_gate.15339554            clearview      0  cv-gate: rejected a reading from pid 15249450 (not the reader)
+Nov 14 00:17:29.096              cv_scope.15339560            clearview      0  cv-scope: stopping after 862 frames
+Nov 14 00:17:31.639              cv_scope.16146466            clearview*     0  cv-scope: up: 854x480 into /clearview.frames
+Nov 14 00:17:31.783             cv_reader.15249450            clearview      0  cv-reader: frame ring replaced; reattached
+Nov 14 00:17:31.786             cv_reader.15343659            clearview      0  cv-reader: frame ring replaced; reattached
+Nov 14 00:17:33.524             cv_reader.16216105            clearview*     0  cv-reader: up: /data/clearview/share/clearview_reader.onnx, 2 threads
+Nov 14 00:17:45.036              cv_scope.16146466            clearview      0  cv-scope: stopping after 134 frames
+Nov 14 00:17:47.540              cv_scope.16371746            clearview*     0  cv-scope: up: 854x480 into /clearview.frames
+Nov 14 00:17:47.730             cv_reader.16216105            clearview      0  cv-reader: frame ring replaced; reattached
+Nov 14 00:17:47.743             cv_reader.15343659            clearview      0  cv-reader: frame ring replaced; reattached
+Nov 14 00:17:47.756             cv_reader.15249450            clearview      0  cv-reader: frame ring replaced; reattached
+Nov 14 00:17:49.408             cv_reader.16375852            clearview*     0  cv-reader: up: /data/clearview/share/clearview_reader.onnx, 2 threads
+Nov 14 00:19:05.738              cv_scope.16371746            clearview      0  cv-scope: stopping after 863 frames
+Nov 14 00:19:07.195              cv_scope.17219618            clearview*     0  cv-scope: up: 854x480 into /clearview.frames
+Nov 14 00:19:07.587             cv_reader.16216105            clearview      0  cv-reader: frame ring replaced; reattached
+Nov 14 00:19:07.587             cv_reader.16375852            clearview      0  cv-reader: frame ring replaced; reattached
+Nov 14 00:19:07.589             cv_reader.15343659            clearview      0  cv-reader: frame ring replaced; reattached
+Nov 14 00:19:09.048             cv_reader.17223722            clearview*     0  cv-reader: up: /data/clearview/share/clearview_reader.onnx, 2 threads
+Nov 14 00:19:21.693              cv_scope.17219618            clearview      0  cv-scope: stopping after 145 frames
+Nov 14 00:19:24.121              cv_scope.17379362            clearview*     0  cv-scope: up: 854x480 into /clearview.frames
+Nov 14 00:19:24.343             cv_reader.17223722            clearview      0  cv-reader: frame ring replaced; reattached
+Nov 14 00:19:24.378             cv_reader.15343659            clearview      0  cv-reader: frame ring replaced; reattached
+Nov 14 00:19:24.383             cv_reader.16375852            clearview      0  cv-reader: frame ring replaced; reattached
+Nov 14 00:19:24.434             cv_reader.16216105            clearview      0  cv-reader: frame ring replaced; reattached
+Nov 14 00:19:26.010             cv_reader.17449005            clearview*     0  cv-reader: up: /data/clearview/share/clearview_reader.onnx, 2 threads
+Nov 14 00:21:15.930              cv_scope.17379362            clearview      0  cv-scope: stopping after 1119 frames
+Nov 14 00:21:17.973                   slm.18038815                  low*     0  slm: [COMMAND] startup 'all'
+Nov 14 00:21:17.973                   slm.18038815                  low      0  slm: Component 'cv-gate': Mark active
+Nov 14 00:21:17.973                   slm.18038815                  low      0  slm: Component 'cv-scope': Mark active
+Nov 14 00:21:17.973                   slm.18038815                  low      0  slm: Component 'cv-reader': Mark active
+Nov 14 00:21:17.973                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:21:17.973                   slm.18038815                  low      0  slm: [START] Component 'cv-scope'
+Nov 14 00:21:17.974                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:21:17.974                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 14 00:21:17.974                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 14 00:21:17.995                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 14 00:21:17.995                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 14 00:21:18.016                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 14 00:21:18.016                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 14 00:21:18.037                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 14 00:21:18.037                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 14 00:21:18.058                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 14 00:21:18.058                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 14 00:21:18.079                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 14 00:21:18.079                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 14 00:21:18.100                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 14 00:21:18.100                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 14 00:21:18.121                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 14 00:21:18.121                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 14 00:21:18.137               cv_gate.18047017            clearview*     0  cv-gate: up: stale 400 ms, max reading age 250 ms
+Nov 14 00:21:18.142                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 14 00:21:18.142                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 14 00:21:18.163                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 14 00:21:18.184                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 14 00:21:18.205                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 14 00:21:18.226                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 14 00:21:18.247                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 14 00:21:18.268                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 14 00:21:18.289                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 14 00:21:18.310                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 14 00:21:18.331                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 14 00:21:18.352                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 14 00:21:18.373                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 14 00:21:18.383              cv_scope.18047013            clearview*     0  cv-scope: up: 854x480 into /clearview.frames
+Nov 14 00:21:18.394                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-scope'
+Nov 14 00:21:18.456             cv_reader.18047019            clearview*     0  cv-reader: up: /data/clearview/share/clearview_reader.onnx, 2 threads
+Nov 14 00:21:20.171               cv_gate.18047017            clearview      0  cv-gate: say 1 missing 0x7 (91.2 ms after capture)
+Nov 14 00:21:27.780               cv_gate.18047017            clearview      0  cv-gate: say 3 missing 0x0 (400.2 ms after capture)
+Nov 14 00:21:56.353               cv_gate.18047017            clearview      0  cv-gate: say 3 missing 0x0 (2471.2 ms after capture)
+Nov 14 00:22:06.073                   slm.18038815                  low      0  slm: [DEATH] Component 'cv-reader'
+Nov 14 00:22:06.073                   slm.18038815                 high*     0  slm: Component 'cv-reader' (pid 18047016) terminated by uncaught signal 11
+Nov 14 00:22:06.074                   slm.18038815                  low      0  slm: [STOP] Component 'cv-reader'
+Nov 14 00:22:06.074                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:06.175                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:06.276                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:06.377                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:06.478                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:06.579                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:06.680                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:06.781                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:06.882                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:06.983                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:07.076                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:07.356             cv_reader.18513960            clearview*     0  cv-reader: up: /data/clearview/share/clearview_reader.onnx, 2 threads
+Nov 14 00:22:20.047                   slm.18038815                  low      0  slm: [DEATH] Component 'cv-reader'
+Nov 14 00:22:20.047                   slm.18038815                 high      0  slm: Component 'cv-reader' (pid 18513956) terminated by uncaught signal 9
+Nov 14 00:22:20.048                   slm.18038815                  low      0  slm: [STOP] Component 'cv-reader'
+Nov 14 00:22:20.048                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:20.149                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:20.250                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:20.351                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:20.401               cv_gate.18047017            clearview      0  cv-gate: say 3 missing 0x0 (2420.9 ms after capture)
+Nov 14 00:22:20.452                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:20.553                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:20.654                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:20.755                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:20.856                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:20.957                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:21.059                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:21.159                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:21.260                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:21.361                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:21.462                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:21.563                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:21.665                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:21.765                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:21.866                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:21.967                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:22.049                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:22:22.234             cv_reader.18595880            clearview*     0  cv-reader: up: /data/clearview/share/clearview_reader.onnx, 2 threads
+Nov 14 00:22:36.342                   slm.18038815                  low      0  slm: [DEATH] Component 'cv-gate'
+Nov 14 00:22:36.342                   slm.18038815                 high      0  slm: Component 'cv-gate' (pid 18047010) terminated by uncaught signal 9
+Nov 14 00:22:36.342                   slm.18038815                  low      0  slm: [STOP] Component 'cv-gate'
+Nov 14 00:22:36.342                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:36.443                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:36.544                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:36.645                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:36.746                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:36.847                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:36.948                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:37.049                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:37.150                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:37.251                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:37.343                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:37.343                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 14 00:22:37.364                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 14 00:22:37.385                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 14 00:22:37.391               cv_gate.18747433            clearview*     0  cv-gate: up: stale 400 ms, max reading age 250 ms
+Nov 14 00:22:37.406                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 14 00:22:52.323                   slm.18038815                  low      0  slm: [DEATH] Component 'cv-gate'
+Nov 14 00:22:52.323                   slm.18038815                 high      0  slm: Component 'cv-gate' (pid 18747426) terminated by uncaught signal 9
+Nov 14 00:22:52.324                   slm.18038815                  low      0  slm: [STOP] Component 'cv-gate'
+Nov 14 00:22:52.324                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:52.424                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:52.525                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:52.626                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:52.727                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:52.828                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:52.929                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:53.030                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:53.131                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:53.232                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:53.333                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:53.434                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:53.535                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:53.636                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:53.737                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:53.838                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:53.939                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:54.040                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:54.141                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:54.242                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:54.324                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:22:54.325                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 14 00:22:54.345                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 14 00:22:54.366                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 14 00:22:54.366               cv_gate.18944041            clearview*     0  cv-gate: up: stale 400 ms, max reading age 250 ms
+Nov 14 00:23:06.721               cv_gate.18944041            clearview      0  cv-gate: say 3 missing 0x0 (2420.3 ms after capture)
+Nov 14 00:23:32.813               cv_gate.18944041            clearview      0  cv-gate: say 3 missing 0x0 (2413.3 ms after capture)
+Nov 14 00:23:42.624                   slm.18038815                  low      0  slm: [DEATH] Component 'cv-reader'
+Nov 14 00:23:42.624                   slm.18038815                 high      0  slm: Component 'cv-reader' (pid 18595876) terminated by uncaught signal 11
+Nov 14 00:23:42.624               cv_gate.18944041            clearview      0  cv-gate: reader down: failing safe until it is back
+Nov 14 00:23:42.624               cv_gate.18944041            clearview      0  cv-gate: say 4 missing 0x0 (223.2 ms after capture)
+Nov 14 00:23:42.624                   slm.18038815                  low      0  slm: [STOP] Component 'cv-reader'
+Nov 14 00:23:42.624                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:42.725                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:42.826                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:42.927                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:43.028                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:43.129                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:43.230                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:43.331                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:43.432                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:43.533                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:43.634                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:43.735                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:43.836                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:43.937                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:44.038                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:44.139                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:44.240                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:44.341                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:44.442                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:44.543                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:44.625                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:44.749             cv_reader.19353640            clearview*     0  cv-reader: up: /data/clearview/share/clearview_reader.onnx, 2 threads
+Nov 14 00:23:56.547                   slm.18038815                  low      0  slm: [DEATH] Component 'cv-reader'
+Nov 14 00:23:56.547                   slm.18038815                 high      0  slm: Component 'cv-reader' (pid 19353636) terminated by uncaught signal 9
+Nov 14 00:23:56.548                   slm.18038815                  low      0  slm: [STOP] Component 'cv-reader'
+Nov 14 00:23:56.548                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:56.649                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:56.750                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:56.851                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:56.921               cv_gate.18944041            clearview      0  cv-gate: say 3 missing 0x0 (2420.4 ms after capture)
+Nov 14 00:23:56.952                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:57.053                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:57.154                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:57.255                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:57.356                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:57.457                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:57.558                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:57.659                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:57.760                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:57.861                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:57.962                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:58.063                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:58.164                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:58.265                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:58.366                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:58.467                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:58.549                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:23:58.703             cv_reader.19533864            clearview*     0  cv-reader: up: /data/clearview/share/clearview_reader.onnx, 2 threads
+Nov 14 00:24:12.743                   slm.18038815                  low      0  slm: [DEATH] Component 'cv-gate'
+Nov 14 00:24:12.743                   slm.18038815                 high      0  slm: Component 'cv-gate' (pid 18944034) terminated by uncaught signal 9
+Nov 14 00:24:12.743                   slm.18038815                  low      0  slm: [STOP] Component 'cv-gate'
+Nov 14 00:24:12.743                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:12.844                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:12.945                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:13.046                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:13.147                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:13.248                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:13.349                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:13.450                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:13.551                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:13.652                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:13.753                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:13.854                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:13.955                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:14.056                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:14.157                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:14.258                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:14.359                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:14.460                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:14.561                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:14.662                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:14.744                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:14.744                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 14 00:24:14.765                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 14 00:24:14.786                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 14 00:24:14.788               cv_gate.19685417            clearview*     0  cv-gate: up: stale 400 ms, max reading age 250 ms
+Nov 14 00:24:14.807                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 14 00:24:28.871                   slm.18038815                  low      0  slm: [DEATH] Component 'cv-gate'
+Nov 14 00:24:28.871                   slm.18038815                 high      0  slm: Component 'cv-gate' (pid 19685410) terminated by uncaught signal 9
+Nov 14 00:24:28.871                   slm.18038815                  low      0  slm: [STOP] Component 'cv-gate'
+Nov 14 00:24:28.871                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:28.972                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:29.073                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:29.174                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:29.275                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:29.376                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:29.477                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:29.578                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:29.679                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:29.780                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:29.881                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:29.982                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:30.083                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:30.184                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:30.285                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:30.386                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:30.487                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:30.588                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:30.689                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:30.790                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:30.872                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:24:30.872                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 14 00:24:30.893                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 14 00:24:30.914                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 14 00:24:30.915               cv_gate.19865641            clearview*     0  cv-gate: up: stale 400 ms, max reading age 250 ms
+Nov 14 00:24:30.935                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 14 00:24:43.341               cv_gate.19865641            clearview      0  cv-gate: say 3 missing 0x0 (2420.3 ms after capture)
+Nov 14 00:25:09.501               cv_gate.19865641            clearview      0  cv-gate: say 3 missing 0x0 (2481.1 ms after capture)
+Nov 14 00:25:19.239                   slm.18038815                  low      0  slm: [DEATH] Component 'cv-reader'
+Nov 14 00:25:19.239                   slm.18038815                 high      0  slm: Component 'cv-reader' (pid 19533860) terminated by uncaught signal 11
+Nov 14 00:25:19.239               cv_gate.19865641            clearview      0  cv-gate: reader down: failing safe until it is back
+Nov 14 00:25:19.245               cv_gate.19865641            clearview      0  cv-gate: say 4 missing 0x0 (118.4 ms after capture)
+Nov 14 00:25:19.245                   slm.18038815                  low      0  slm: [STOP] Component 'cv-reader'
+Nov 14 00:25:19.245                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:19.346                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:19.447                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:19.548                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:19.649                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:19.750                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:19.851                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:19.952                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:20.053                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:20.154                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:20.246                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:20.367             cv_reader.20385832            clearview*     0  cv-reader: up: /data/clearview/share/clearview_reader.onnx, 2 threads
+Nov 14 00:25:33.543                   slm.18038815                  low      0  slm: [DEATH] Component 'cv-reader'
+Nov 14 00:25:33.543                   slm.18038815                 high      0  slm: Component 'cv-reader' (pid 20385828) terminated by uncaught signal 9
+Nov 14 00:25:33.544                   slm.18038815                  low      0  slm: [STOP] Component 'cv-reader'
+Nov 14 00:25:33.544                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:33.641               cv_gate.19865641            clearview      0  cv-gate: say 3 missing 0x0 (2420.8 ms after capture)
+Nov 14 00:25:33.645                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:33.746                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:33.847                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:33.948                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:34.049                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:34.150                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:34.251                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:34.352                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:34.453                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:34.554                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:34.655                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:34.756                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:34.857                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:34.958                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:35.059                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:35.160                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:35.261                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:35.362                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:35.463                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:35.545                   slm.18038815                  low      0  slm: [START] Component 'cv-reader'
+Nov 14 00:25:35.719             cv_reader.20533288            clearview*     0  cv-reader: up: /data/clearview/share/clearview_reader.onnx, 2 threads
+Nov 14 00:25:49.344                   slm.18038815                  low      0  slm: [DEATH] Component 'cv-gate'
+Nov 14 00:25:49.344                   slm.18038815                 high      0  slm: Component 'cv-gate' (pid 19865634) terminated by uncaught signal 9
+Nov 14 00:25:49.347                   slm.18038815                  low      0  slm: [STOP] Component 'cv-gate'
+Nov 14 00:25:49.347                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:25:49.448                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:25:49.549                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:25:49.650                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:25:49.751                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:25:49.852                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:25:49.953                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:25:50.054                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:25:50.155                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:25:50.256                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:25:50.348                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:25:50.348                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 14 00:25:50.369                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 14 00:25:50.387               cv_gate.20717609            clearview*     0  cv-gate: up: stale 400 ms, max reading age 250 ms
+Nov 14 00:25:50.390                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 14 00:25:50.435               cv_gate.20717609            clearview      0  cv-gate: say 1 missing 0x7 (109.1 ms after capture)
+Nov 14 00:26:05.491                   slm.18038815                  low      0  slm: [DEATH] Component 'cv-gate'
+Nov 14 00:26:05.491                   slm.18038815                 high      0  slm: Component 'cv-gate' (pid 20717602) terminated by uncaught signal 9
+Nov 14 00:26:05.492                   slm.18038815                  low      0  slm: [STOP] Component 'cv-gate'
+Nov 14 00:26:05.492                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:26:05.592                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:26:05.693                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:26:05.794                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:26:05.895                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:26:05.996                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:26:06.097                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:26:06.198                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:26:06.299                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:26:06.400                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:26:06.501                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:26:06.602                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:26:06.703                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:26:06.804                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:26:06.905                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:26:07.006                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:26:07.107                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:26:07.208                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:26:07.309                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:26:07.410                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:26:07.492                   slm.18038815                  low      0  slm: [START] Component 'cv-gate'
+Nov 14 00:26:07.492                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 14 00:26:07.513                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-gate'
+Nov 14 00:26:07.525               cv_gate.20930601            clearview*     0  cv-gate: up: stale 400 ms, max reading age 250 ms
+Nov 14 00:26:07.534                   slm.18038815                  low      0  slm: [WAITFOR] Component 'cv-gate'

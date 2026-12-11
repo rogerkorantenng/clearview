@@ -1,0 +1,16 @@
+sh: line 1: uptime: command not found
+hang 1: SIGSTOP pid 15802411 at 19:08:21
+hang 1: KILLED+RESTARTED new pid 16474151 after 2975 ms
+hang 2: SIGSTOP pid 16474151 at 19:08:30
+hang 2: KILLED+RESTARTED new pid 17162279 after 4237 ms
+hang 3: SIGSTOP pid 17162279 at 19:08:40
+hang 3: KILLED+RESTARTED new pid 17997863 after 5079 ms
+cv-ham: beat broker up, chid 1, hung -> /bin/slay -f -s SIGKILL cv-reader
+cv-ham: watching reader pid 15802411
+slm: Component 'cv-reader' (pid 15802411) terminated by uncaught signal 9
+cv-ham: watching reader pid 16474151
+slm: Component 'cv-reader' (pid 16474151) terminated by uncaught signal 9
+cv-ham: watching reader pid 17162279
+slm: Component 'cv-reader' (pid 17162279) terminated by uncaught signal 9
+cv-ham: watching reader pid 17997863
+ 19:08:46 up 1 day,  7:48,  1 user,  load average: 11.86, 7.00, 3.29

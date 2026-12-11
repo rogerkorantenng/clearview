@@ -1,0 +1,23 @@
+== on -T cv_reader_t -u 1102:521 cv-hamprobe no-such-entity
+uid 1102 gid 521
+ham_connect: Operation not permitted
+== on -T cv_reader_t -u 1102:1102 cv-hamprobe no-such-entity
+uid 1102 gid 1102
+ham_connect: Operation not permitted
+== on -T cv_ham_t -u 1104:521 cv-hamprobe no-such-entity
+uid 1104 gid 521
+ham_connect: ok
+ham_detach_name(no-such-entity): No such file or directory
+== on -T cv_gate_t -u 1101:521 cv-hamprobe no-such-entity
+uid 1101 gid 521
+ham_connect: ok
+ham_detach_name(no-such-entity): No such file or directory
+== on -u 1000:1000 cv-hamprobe no-such-entity
+uid 1000 gid 1000
+ham_connect: Operation not permitted
+ 3014692 ham_t            data/clearview/bin/ham                                                           
+ 3031075 ham_t            data/clearview/bin/ham                                                           
+ 5840936 cv_gate_t        data/clearview/bin/cv-gate                                                       
+ 5840937 cv_scope_t       data/clearview/bin/cv-scope                                                      
+ 5840938 cv_ham_t         data/clearview/bin/cv-ham                                                        
+ 5840939 cv_reader_t      data/clearview/bin/cv-reader                                                     

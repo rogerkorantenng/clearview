@@ -1,0 +1,147 @@
+tools/train/dataset.py:25: UserWarning: The given NumPy array is not writable, and PyTorch does not support non-writable tensors. This means writing to this tensor will result in undefined behavior. You may want to copy the array to protect its data or make it writable before converting it to a tensor. This type of warning will be suppressed for the rest of this program. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:213.)
+  x = torch.from_numpy(np.ascontiguousarray(rgb_u8)).permute(2, 0, 1).float().unsqueeze(0) / 255.0
+endoscapes {
+ "two_structures": {
+  "frames": 1799,
+  "videos": 40,
+  "positives": 423,
+  "balanced_accuracy": 0.7139058977953707,
+  "bacc_ci95": [
+   0.6620610773489037,
+   0.7652988031681045
+  ],
+  "sensitivity": 0.735224586288416,
+  "specificity": 0.6925872093023255,
+  "average_precision": 0.5408843560997584,
+  "always_no_bacc": 0.5
+ },
+ "triangle": {
+  "frames": 1799,
+  "videos": 40,
+  "positives": 302,
+  "balanced_accuracy": 0.7058001212137299,
+  "bacc_ci95": [
+   0.6544124112497807,
+   0.751733989468663
+  ],
+  "sensitivity": 0.6026490066225165,
+  "specificity": 0.8089512358049432,
+  "average_precision": 0.4534696277490162,
+  "always_no_bacc": 0.5
+ },
+ "plate": {
+  "frames": 1799,
+  "videos": 40,
+  "positives": 501,
+  "balanced_accuracy": 0.6873371900267262,
+  "bacc_ci95": [
+   0.6226893548321222,
+   0.7403084756089144
+  ],
+  "sensitivity": 0.7984031936127745,
+  "specificity": 0.576271186440678,
+  "average_precision": 0.47923547574786934,
+  "always_no_bacc": 0.5
+ },
+ "mean_balanced_accuracy": 0.7023477363452756,
+ "mean_average_precision": 0.49119648653221465,
+ "tool_head_fires_on_cvs_frames": {
+  "clipper": 0.005558643690939411,
+  "scissors": 0.0005558643690939411
+ }
+}
+sages {
+ "two_structures": {
+  "frames": 3870,
+  "videos": 215,
+  "positives": 443,
+  "balanced_accuracy": 0.6922569477150315,
+  "bacc_ci95": [
+   0.6585036443741428,
+   0.7244840622761698
+  ],
+  "sensitivity": 0.6433408577878104,
+  "specificity": 0.7411730376422527,
+  "average_precision": 0.31996579398943137,
+  "always_no_bacc": 0.5
+ },
+ "triangle": {
+  "frames": 3870,
+  "videos": 215,
+  "positives": 975,
+  "balanced_accuracy": 0.676203002524246,
+  "bacc_ci95": [
+   0.6504965879954526,
+   0.7007606549051004
+  ],
+  "sensitivity": 0.8594871794871795,
+  "specificity": 0.4929188255613126,
+  "average_precision": 0.6131821436515771,
+  "always_no_bacc": 0.5
+ },
+ "plate": {
+  "frames": 3870,
+  "videos": 215,
+  "positives": 445,
+  "balanced_accuracy": 0.685070122201263,
+  "bacc_ci95": [
+   0.6511777954192891,
+   0.7167046326860743
+  ],
+  "sensitivity": 0.7797752808988764,
+  "specificity": 0.5903649635036496,
+  "average_precision": 0.3310099550340318,
+  "always_no_bacc": 0.5
+ },
+ "mean_balanced_accuracy": 0.6845100241468468,
+ "mean_average_precision": 0.42138596422501345,
+ "tool_head_fires_on_cvs_frames": {
+  "clipper": 0.059689922480620154,
+  "scissors": 0.03772609819121447
+ }
+}
+cholec80 {
+ "clipper": {
+  "frames": 3300,
+  "videos": 2,
+  "positives": 179,
+  "balanced_accuracy": 0.7506242627434625,
+  "bacc_ci95": [
+   0.7179992265674096,
+   0.8720626053028288
+  ],
+  "sensitivity": 0.5307262569832403,
+  "specificity": 0.9705222685036847,
+  "average_precision": 0.5335478495180298,
+  "always_no_bacc": 0.5
+ },
+ "scissors": {
+  "frames": 3300,
+  "videos": 2,
+  "positives": 89,
+  "balanced_accuracy": 0.7943270849152667,
+  "bacc_ci95": [
+   0.6438508033897276,
+   0.9227219626168224
+  ],
+  "sensitivity": 0.5955056179775281,
+  "specificity": 0.9931485518530053,
+  "average_precision": 0.6040220680479625,
+  "always_no_bacc": 0.5
+ },
+ "clipper_onset": {
+  "episodes": 10,
+  "detected": 8,
+  "missed": 2,
+  "median_delay_s": 0.0,
+  "p90_delay_s": 2.5999999999999996
+ },
+ "scissors_onset": {
+  "episodes": 3,
+  "detected": 3,
+  "missed": 0,
+  "median_delay_s": 0.0,
+  "p90_delay_s": 13.600000000000001
+ }
+}
+wrote eval/results_v3.json

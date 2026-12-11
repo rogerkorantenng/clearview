@@ -1,0 +1,22 @@
+mode=clear blind="" missing="" intent=0 degraded=0 frame=91 late=0 timeouts=87
+  606237 ham_t            data/clearview/bin/ham                                                           
+  622622 ham_t            data/clearview/bin/ham                                                           
+  970783 cv_monitor_t     data/clearview/bin/cv-monitor                                                    
+ 2076705 cv_gate_t        data/clearview/bin/cv-gate                                                       
+ 2076706 cv_scope_t       data/clearview/bin/cv-scope                                                      
+ 2076707 cv_ham_t         data/clearview/bin/cv-ham                                                        
+ 2076712 cv_reader_t      data/clearview/bin/cv-reader                                                     
+Thu Dec 10 08:52:17 UTC 2026
+victim (root sleep) pid 2179110; reader pid 2076712
+uid 1102, my pid 2203692, claiming pid 2179110
+old protocol: pulse 0: sent
+victim: ALIVE
+reader: hung pid 2076712 replaced by 2224168
+Dec 10 08:52:05.008                    slm.2064412                  low      0  slm: [WAITFOR] Component 'cv-hambroker'
+Dec 10 08:52:05.029                    slm.2064412                  low      0  slm: [WAITFOR] Component 'cv-hambroker'
+Dec 10 08:52:05.050                 cv_ham.2076707            clearview*     0  cv-ham: beat broker up, chid 1
+Dec 10 08:52:05.050                    slm.2064412                  low      0  slm: [WAITFOR] Component 'cv-hambroker'
+Dec 10 08:52:05.057                 cv_ham.2076707            clearview      0  cv-ham: watching reader pid 2076712
+Dec 10 08:52:20.595                 cv_ham.2076707            clearview      0  cv-ham: watching reader pid 2224168
+RESULT: PASS
+mode=clear blind="" missing="" intent=0 degraded=0 frame=252 late=0 timeouts=237

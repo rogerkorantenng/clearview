@@ -1,0 +1,60 @@
+Dec 10 16:10:47.420                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Dec 10 16:10:47.521                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Dec 10 16:10:47.521                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Dec 10 16:10:47.622                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Dec 10 16:10:47.622                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Dec 10 16:10:47.723                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Dec 10 16:10:47.723                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Dec 10 16:10:47.824                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Dec 10 16:10:47.824                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Dec 10 16:10:47.925                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Dec 10 16:10:47.925                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Dec 10 16:10:48.026                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Dec 10 16:10:48.026                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Dec 10 16:10:48.097                      slm.16386                  low      0  slm: Component 'apk_start' (pid 172051) died
+Dec 10 16:10:48.097                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Dec 10 16:10:48.097                      slm.16386                  low      0  slm: Component 'apk_start': Retry waitfor action
+Dec 10 16:10:48.097                      slm.16386                  low      0  slm: [DEATH] Component 'apk_start'
+Dec 10 16:10:48.097                      slm.16386                  low      0  slm: Component 'apk_start' (pid 172051) exited as expected with status 0
+Dec 10 16:10:48.198                      slm.16386                  low      0  slm: [WAITFOR] Component 'apk_start'
+Dec 10 16:10:48.198                      slm.16386                  low      0  slm: Component 'apk_start': waitfor exits done
+Dec 10 16:10:48.198                      slm.16386                  low      0  slm: Set state of component 'apk_start' to 'initialized'
+Dec 10 16:10:48.198                      slm.16386                  low      0  slm: Set state of component 'console' to 'starting'
+Dec 10 16:10:48.198                      slm.16386                  low      0  slm: Set state of component 'pam' to 'starting'
+Dec 10 16:10:48.198                      slm.16386                  low      0  slm: [START] Component 'console'
+Dec 10 16:10:48.199                      slm.16386                  low      0  slm: Component 'console': Spawned process with pid 720915
+Dec 10 16:10:48.199                      slm.16386                  low      0  slm: Set state of component 'console' to 'initialized'
+Dec 10 16:10:48.199                      slm.16386                  low      0  slm: [START] Component 'pam'
+Dec 10 16:10:48.199                      slm.16386                  low      0  slm: Component 'pam': Spawned process with pid 720933
+Dec 10 16:10:48.199                      slm.16386                  low      0  slm: Set state of component 'pam' to 'waiting'
+Dec 10 16:10:48.199                      slm.16386                  low      0  slm: [WAITFOR] Component 'pam'
+Dec 10 16:10:48.199                      slm.16386                  low      0  slm: Component 'pam': Retry waitfor action
+Dec 10 16:10:48.245                      slm.16386                  low      0  slm: Component 'pam' (pid 720933) died
+Dec 10 16:10:48.245                      slm.16386                  low      0  slm: [WAITFOR] Component 'pam'
+Dec 10 16:10:48.245                      slm.16386                  low      0  slm: Component 'pam': Retry waitfor action
+Dec 10 16:10:48.245                      slm.16386                  low      0  slm: [DEATH] Component 'pam'
+Dec 10 16:10:48.245                      slm.16386                  low      0  slm: Component 'pam' (pid 720933) exited as expected with status 0
+Dec 10 16:10:48.300                      slm.16386                  low      0  slm: [WAITFOR] Component 'pam'
+Dec 10 16:10:48.300                      slm.16386                  low      0  slm: Component 'pam': waitfor exits done
+Dec 10 16:10:48.300                      slm.16386                  low      0  slm: Set state of component 'pam' to 'initialized'
+Dec 10 16:10:48.300                      slm.16386                  low      0  slm: Set state of component 'ssh' to 'starting'
+Dec 10 16:10:48.300                      slm.16386                  low      0  slm: [START] Component 'ssh'
+Dec 10 16:10:48.300                      slm.16386                  low      0  slm: Component 'ssh': Spawned process with pid 753701
+Dec 10 16:10:48.300                      slm.16386                  low      0  slm: Set state of component 'ssh' to 'initialized'
+Dec 10 16:10:42.319                      slm.16386                  low      0  qh: slog2 initialized
+Dec 10 16:10:42.316                      slm.16386                  low      0  slm: [WAITFOR] Component 'slog2'
+Dec 10 16:10:42.316                      slm.16386                  low      0  slm: Component 'slog2': waitfor path '/dev/slog' done
+Dec 10 16:10:42.316                      slm.16386                  low      0  slm: Set state of component 'slog2' to 'initialized'
+Dec 10 16:10:42.316                      slm.16386                  low      0  slm: Set state of component 'pci-server' to 'starting'
+Dec 10 16:10:42.316                      slm.16386                  low      0  slm: [START] Component 'pci-server'
+Dec 10 16:10:42.316                      slm.16386                  low      0  slm: Component 'pci-server': Spawned process with pid 20484
+Dec 10 16:10:42.316                      slm.16386                  low      0  slm: Set state of component 'pci-server' to 'waiting'
+Dec 10 16:10:42.316                      slm.16386                  low      0  slm: [WAITFOR] Component 'pci-server'
+Dec 10 16:10:42.316                      slm.16386                  low      0  slm: Component 'pci-server': Retry waitfor action
+Dec 10 16:10:48.564              cv_monitor.811039                 slog*   100  gltrace_context_init: failed name attach: 13
+Dec 10 16:10:49.074                 cv_gate.688160            clearview      0  cv-gate: say 1 missing 0x7 (59.4 ms after capture)
+Dec 10 16:10:49.074                cv_voice.688163            clearview      0  cv-voice: line 1 (say_seq 1, missing 0x7), 59.9 ms after the frame was captured
+Dec 10 16:11:21.763                 cv_gate.688160            clearview      0  cv-gate: say 1 missing 0x1 (49.3 ms after capture)
+Dec 10 16:11:21.766                cv_voice.688163            clearview      0  cv-voice: line 1 (say_seq 2, missing 0x1), 51.5 ms after the frame was captured
+Dec 10 16:12:48.903                 cv_gate.688160            clearview      0  cv-gate: say 3 missing 0x0 (2420.2 ms after capture)
+Dec 10 16:12:48.910                cv_voice.688163            clearview      0  cv-voice: line 3 (say_seq 3, missing 0x0), 2428.0 ms after the frame was captured

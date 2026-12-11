@@ -1,0 +1,10 @@
+models/clearview_reader*.onnx and *.train.json
+
+These weights were trained on Endoscapes2023 (CC BY-NC-SA 4.0; Murali, Alapatt, Mascagni et al.,
+arXiv:2312.12429), the SAGES CVS Challenge 2024 data (CC BY-NC 4.0; Alapatt, Eckhoff et al.,
+arXiv:2509.17100) and Cholec80 (CC BY-NC-SA 4.0; Twinanda et al., IEEE TMI 2017). We treat the
+weights as a derivative of that data and share them under CC BY-NC-SA 4.0
+(https://creativecommons.org/licenses/by-nc-sa/4.0/): non-commercial use only, with attribution,
+derivatives under the same licence. They are NOT covered by the repository's MIT licence.
+The backbone was initialised from torchvision's ImageNet MobileNetV3-Large weights (BSD-3-Clause code).
+Research prototype; not for clinical use.

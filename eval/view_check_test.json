@@ -1,0 +1,54 @@
+{
+ "split": "test",
+ "frames": 60,
+ "blur2": {
+  "flagged": 12,
+  "n": 60
+ },
+ "blur4": {
+  "flagged": 57,
+  "n": 60
+ },
+ "blur8": {
+  "flagged": 57,
+  "n": 60
+ },
+ "dark0.2": {
+  "flagged": 54,
+  "n": 60
+ },
+ "dark0.35": {
+  "flagged": 11,
+  "n": 60
+ },
+ "edgesmoke0.9": {
+  "flagged": 0,
+  "n": 60
+ },
+ "halfsmoke0.8": {
+  "flagged": 60,
+  "n": 60
+ },
+ "orig": {
+  "flagged": 3,
+  "n": 60
+ },
+ "smoke0.4": {
+  "flagged": 36,
+  "n": 60
+ },
+ "smoke0.6": {
+  "flagged": 60,
+  "n": 60
+ },
+ "smoke0.8": {
+  "flagged": 60,
+  "n": 60
+ },
+ "real_frames": {
+  "n": 1500,
+  "dark": 114,
+  "smoke": 4,
+  "blur": 1
+ }
+}

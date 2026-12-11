@@ -1,0 +1,35 @@
+{
+ "frames": 4500,
+ "flagged_counts": {
+  "dark": 66,
+  "smoke": 21,
+  "blur": 17
+ },
+ "flagged_rate": {
+  "dark": 0.014666666666666666,
+  "smoke": 0.004666666666666667,
+  "blur": 0.003777777777777778
+ },
+ "smoke_examples": [
+  "data/endoscapes/train/42_43650.jpg",
+  "data/endoscapes/train/32_62700.jpg",
+  "data/endoscapes/train/32_65950.jpg",
+  "data/endoscapes/train/91_38825.jpg",
+  "data/endoscapes/train/29_38550.jpg",
+  "data/endoscapes/train/6_6425.jpg",
+  "data/endoscapes/train/114_72125.jpg",
+  "data/endoscapes/train/8_15650.jpg",
+  "data/sages/test/01950655-a507-4514-abe5-d13ff593ec4d/150.jpg",
+  "data/sages/test/10784ea7-8272-4b76-86c5-0f90cf74c750/150.jpg",
+  "data/sages/test/10784ea7-8272-4b76-86c5-0f90cf74c750/300.jpg",
+  "data/sages/test/10784ea7-8272-4b76-86c5-0f90cf74c750/600.jpg",
+  "data/sages/test/1971efbe-2e68-4e13-ba04-2bc6ed76b4f1/2250.jpg",
+  "data/sages/test/1971efbe-2e68-4e13-ba04-2bc6ed76b4f1/900.jpg",
+  "data/sages/test/23643717-6c56-49ef-8761-29b64ca47a6d/2250.jpg",
+  "data/sages/test/2b793459-bcaa-43fb-b79d-9f6d1824f1a5/2250.jpg",
+  "data/sages/test/312bbf14-0acc-462f-a7ca-4e05346b805b/1050.jpg",
+  "data/sages/test/312bbf14-0acc-462f-a7ca-4e05346b805b/2250.jpg",
+  "data/sages/test/312bbf14-0acc-462f-a7ca-4e05346b805b/900.jpg",
+  "data/sages/test/490d20cc-7871-403d-ab94-bcdb819b5428/1650.jpg"
+ ]
+}

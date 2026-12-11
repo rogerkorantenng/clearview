@@ -1,0 +1,2 @@
+r8-p19: 369 states, 149 during attack, max gap 101 ms, offline 0, modes ['blind'], frames 1048->1048 during attack
+r8-p63: 449 states, 219 during attack, max gap 101 ms, offline 0, modes ['blind'], frames 1302->1536 during attack

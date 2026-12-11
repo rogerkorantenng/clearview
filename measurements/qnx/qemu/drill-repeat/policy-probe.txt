@@ -1,0 +1,62 @@
+== types (pidin -f a_n) and uids (pidin -F)
+   16386 -                proc/boot/slm                                                                    
+  675868 cv_slm_t         proc/boot/slm                                                                    
+  688160 cv_gate_t        data/clearview/bin/cv-gate                                                       
+  688161 cv_scope_t       data/clearview/bin/cv-scope                                                      
+  688162 cv_ham_t         data/clearview/bin/cv-ham                                                        
+  688163 cv_voice_t       data/clearview/bin/cv-voice                                                      
+ 1015839 cv_monitor_t     data/clearview/bin/cv-monitor                                                    
+ 1200164 cv_reader_t      data/clearview/bin/cv-reader                                                     
+   16386 slm                         0    16386-01
+   16386 slm                         0    16386-02
+   16386 slm                         0    16386-03
+  675868 slm                         0   675868-01
+  675868 slm                         0   675868-02
+  688160 cv-gate                  1101   688160-01
+  688160 cv-gate                  1101   688160-02
+  688161 cv-scope                 1103   688161-01
+  688161 cv-scope                 1103   688161-02
+  688161 cv-scope                 1103   688161-03
+  688161 cv-scope                 1103   688161-04
+  688162 cv-ham                   1104   688162-01
+  688163 cv-voice                 1106   688163-01
+  688163 cv-voice                 1106   688163-02
+ 1015839 cv-monitor               1105  1015839-01
+ 1015839 cv-monitor               1105  1015839-02
+ 1200164 cv-reader                1102  1200164-01
+ 1200164 cv-reader                1102  1200164-02
+== /dev/clearview/status from each type
+$ cat /dev/clearview/status
+mode=clear blind="" missing="" intent=0 degraded=0 frame=743 late=0 timeouts=677
+  -> exit 0
+$ on -T cv_monitor_t -u 1000:1000 cat /dev/clearview/status
+mode=clear blind="" missing="" intent=0 degraded=0 frame=743 late=0 timeouts=677
+  -> exit 0
+$ on -T cv_voice_t -u 1000:1000 cat /dev/clearview/status
+mode=clear blind="" missing="" intent=0 degraded=0 frame=743 late=0 timeouts=677
+  -> exit 0
+$ on -T cv_scope_t -u 1000:1000 cat /dev/clearview/status
+cat: /dev/clearview/status: Operation not permitted
+  -> exit 1
+$ on -T cv_ham_t -u 1000:1000 cat /dev/clearview/status
+cat: /dev/clearview/status: Operation not permitted
+  -> exit 1
+== priority: uid 1000 asking for FIFO 63, and for the level its type allows
+$ on -T cv_scope_t -u 1000:1000 -p 63f /bin/echo ran-at-63
+on: Operation not permitted (/bin/echo)
+  -> exit 1
+$ on -T cv_monitor_t -u 1000:1000 -p 63f /bin/echo ran-at-63
+on: Operation not permitted (/bin/echo)
+  -> exit 1
+$ on -T cv_scope_t -u 1000:1000 -p 30f /bin/echo ran-at-30
+ran-at-30
+  -> exit 0
+$ on -u 1000:1000 -p 63f /bin/echo untyped-ran-at-63
+untyped-ran-at-63
+  -> exit 0
+== gate still working (5 reads, 1 s apart)
+mode=clear blind="" missing="" intent=0 degraded=0 frame=743 late=0 timeouts=677
+mode=clear blind="" missing="" intent=0 degraded=0 frame=754 late=0 timeouts=686
+mode=clear blind="" missing="" intent=0 degraded=0 frame=764 late=0 timeouts=696
+mode=clear blind="" missing="" intent=0 degraded=0 frame=774 late=0 timeouts=705
+mode=clear blind="" missing="" intent=0 degraded=0 frame=783 late=0 timeouts=714

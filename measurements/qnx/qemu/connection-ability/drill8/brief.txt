@@ -1,0 +1,5 @@
+camera-stall-begin blind 25.2 est_while_impaired 0
+frozen-begin blind 21.6 est_while_impaired 0
+reader-slow-begin blind 61.7 est_while_impaired 0
+reader-crash blind 90.8 est_while_impaired 0
+reader-hang blind 20.4 est_while_impaired 0

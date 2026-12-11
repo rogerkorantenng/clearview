@@ -1,0 +1,11 @@
+cv-ham: beat broker up, chid 1, hung -> /bin/slay -f -s SIGKILL cv-reader
+hang 1 pid=86593579 16:19:42
+check 1 newpid=86593579
+hang 2 pid=86593579 16:19:54
+check 2 newpid=86593579
+crash pid=86593579
+hang3 pid=87281703
+check3 newpid=87281703
+cv-ham: beat broker up, chid 1, hung -> /bin/slay -f -s SIGKILL cv-reader
+slm: Component 'cv-reader' (pid 86593579) terminated by uncaught signal 11
+mode=blind blind="No picture" missing="Two structures,Hepatocystic triangle,Cystic plate" intent=0 degraded=0 frame=715 late=0 timeouts=497

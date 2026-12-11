@@ -1,0 +1,53 @@
+== types (pidin -f a_n) and uids (pidin -F)
+   16386 -                proc/boot/slm                                                                    
+ 5083176 cv_slm_t         proc/boot/slm                                                                    
+ 5095466 cv_gate_t        data/clearview/bin/cv-gate                                                       
+ 5095467 cv_scope_t       data/clearview/bin/cv-scope                                                      
+ 5095468 cv_reader_t      data/clearview/bin/cv-reader                                                     
+   16386 slm                         0    16386-01
+   16386 slm                         0    16386-02
+   16386 slm                         0    16386-03
+ 5083176 slm                         0  5083176-01
+ 5083176 slm                         0  5083176-02
+ 5095466 cv-gate                  1101  5095466-01
+ 5095466 cv-gate                  1101  5095466-02
+ 5095467 cv-scope                 1103  5095467-01
+ 5095467 cv-scope                 1103  5095467-02
+ 5095467 cv-scope                 1103  5095467-03
+ 5095468 cv-reader                1102  5095468-01
+ 5095468 cv-reader                1102  5095468-02
+== /dev/clearview/status from each type
+$ cat /dev/clearview/status
+mode=clear blind="" missing="" intent=0 degraded=0 frame=141 late=0 timeouts=134
+  -> exit 0
+$ on -T cv_monitor_t -u 1000:1000 cat /dev/clearview/status
+mode=clear blind="" missing="" intent=0 degraded=0 frame=141 late=0 timeouts=134
+  -> exit 0
+$ on -T cv_voice_t -u 1000:1000 cat /dev/clearview/status
+mode=clear blind="" missing="" intent=0 degraded=0 frame=141 late=0 timeouts=134
+  -> exit 0
+$ on -T cv_scope_t -u 1000:1000 cat /dev/clearview/status
+cat: /dev/clearview/status: Operation not permitted
+  -> exit 1
+$ on -T cv_ham_t -u 1000:1000 cat /dev/clearview/status
+cat: /dev/clearview/status: Operation not permitted
+  -> exit 1
+== priority: uid 1000 asking for FIFO 63, and for the level its type allows
+$ on -T cv_scope_t -u 1000:1000 -p 63f /bin/echo ran-at-63
+on: Operation not permitted (/bin/echo)
+  -> exit 1
+$ on -T cv_monitor_t -u 1000:1000 -p 63f /bin/echo ran-at-63
+on: Operation not permitted (/bin/echo)
+  -> exit 1
+$ on -T cv_scope_t -u 1000:1000 -p 30f /bin/echo ran-at-30
+ran-at-30
+  -> exit 0
+$ on -u 1000:1000 -p 63f /bin/echo untyped-ran-at-63
+untyped-ran-at-63
+  -> exit 0
+== gate still working (5 reads, 1 s apart)
+mode=clear blind="" missing="" intent=0 degraded=0 frame=141 late=0 timeouts=135
+mode=clear blind="" missing="" intent=0 degraded=0 frame=152 late=0 timeouts=144
+mode=clear blind="" missing="" intent=0 degraded=0 frame=163 late=0 timeouts=154
+mode=clear blind="" missing="" intent=0 degraded=0 frame=171 late=0 timeouts=163
+mode=clear blind="" missing="" intent=0 degraded=0 frame=182 late=0 timeouts=173

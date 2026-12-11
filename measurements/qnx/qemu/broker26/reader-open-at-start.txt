@@ -1,0 +1,16 @@
+reader 688164 gate 688160
+== reader stopped, gate killed: slm restarts the gate, which has had no reading yet
+new gate 2179104
+readings logged by new gate: 1
+$ on -T cv_reader_t -u 1102:521 cat /dev/clearview/status
+cat: /dev/clearview/status: Operation not permitted
+  -> exit 1
+$ on -T cv_monitor_t -u 1105:521 cat /dev/clearview/status
+mode=starting blind="" missing="" intent=0 degraded=0 frame=0 late=0 timeouts=5
+  -> exit 0
+== afterwards
+  688164 cv-reader           25f       1102
+  688164 cv-reader           25f       1102
+ 2179104 cv-gate             40f       1101
+ 2179104 cv-gate              8r       1101
+mode=clear blind="" missing="" intent=0 degraded=0 frame=3361 late=0 timeouts=81

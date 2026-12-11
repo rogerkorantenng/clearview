@@ -1,0 +1,14 @@
+Pre-registered before any download or replay of these operations (2026-12-11, committed before the first result).
+
+Population: every Cholec80-CVS operation that is held out of training (not in c80cvs_labels.NOT_HELD_OUT) and has a
+surgeons' label at its first clip-applier second: 60 operations. 16 were replayed earlier (../clip-moment-wide/).
+The other 44 are queued in ascending order of their compressed size in the Cholec80 zip (download time is the only
+constraint), ties by video number:
+  74 52 65 18 25 14 76 51 45 26 41 32 5 64 6 35 19 15 29 36 43 78 77 53 30 60 16 42 62 9 57 2 44 11 38 54 63 61
+  31 7 80 58 3 79
+Stopping rule: a fixed wall-clock budget of about 60 minutes from the first download. Every operation whose replay
+finished inside the budget is reported; none is dropped for its result. Operations not reached are listed as not run.
+Same model (sha256 cf6c1a2e...), same cv-replay binary, same QNX 8.0 target (1 GB / 2 vCPU), same excerpt cut
+(75 s before to 45 s after the first clip second) and same scoring rules as ../clip-moment-wide/
+(tools/eval/clip_moment.py: on time <= 5 s, late <= 30 s; at a clip the surgeons scored as achieved, a warning within
+5 s is false). Intervals: exact Clopper-Pearson 95%, by operation.

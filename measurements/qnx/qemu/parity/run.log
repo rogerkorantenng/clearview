@@ -1,0 +1,48 @@
+0036d47b input sha256 8074c865afe07d2c 8074c865afe07d2c host 900 qnx 900
+0041dfb1 input sha256 061d469b982814ed 061d469b982814ed host 900 qnx 900
+10784ea7 input sha256 d03ca3e7b4b67eee d03ca3e7b4b67eee host 900 qnx 900
+144fef8d input sha256 a8f78f3de11fa545 a8f78f3de11fa545 host 900 qnx 900
+21d31e09 input sha256 ce326c7d19126cac ce326c7d19126cac host 900 qnx 900
+280aaeb3 input sha256 027d7523bf3d7a51 027d7523bf3d7a51 host 900 qnx 900
+3bc4fd26 input sha256 44279a726e8a376b 44279a726e8a376b host 900 qnx 900
+5afd3ce3 input sha256 1a2b431e545d51bc 1a2b431e545d51bc host 900 qnx 900
+7567a428 input sha256 9ac7f8224adceb05 9ac7f8224adceb05 host 900 qnx 900
+8f2a273a input sha256 3596192b7c8a0d07 3596192b7c8a0d07 host 900 qnx 900
+9c53f59b input sha256 196e4d289d5eaacb 196e4d289d5eaacb host 900 qnx 900
+add75e5a input sha256 27e5f17cf9dd7d8b 27e5f17cf9dd7d8b host 900 qnx 900
+be61a76a input sha256 44ed4ea7b1927d0c 44ed4ea7b1927d0c host 900 qnx 900
+ca2f7ca8 input sha256 72d11d2cd3ae0770 72d11d2cd3ae0770 host 900 qnx 900
+db0927f2 input sha256 1704e5b32e0d6bf0 1704e5b32e0d6bf0 host 900 qnx 900
+e60de21a input sha256 d49a6836bfd83d43 d49a6836bfd83d43 host 900 qnx 900
+ed130f1f input sha256 a05b2c30bba9013a a05b2c30bba9013a host 900 qnx 900
+f6034371 input sha256 81794fdef47695d4 81794fdef47695d4 host 900 qnx 900
+{
+ "clips": {
+  "0036d47b": {
+   "host_frames": 900,
+   "qnx_frames": 900,
+   "decision_mismatch": 0,
+   "say_mismatch": 0,
+   "max_abs_p_diff": 0.0,
+   "first_mode_mismatch_frame": null,
+   "clear_frames_host": 0,
+   "qnx_infer_us_median": 8082
+  },
+  "0041dfb1": {
+   "host_frames": 900,
+   "qnx_frames": 900,
+   "decision_mismatch": 0,
+   "say_mismatch": 0,
+   "max_abs_p_diff": 0.0,
+   "first_mode_mismatch_frame": null,
+   "clear_frames_host": 0,
+   "qnx_infer_us_median": 7551
+  },
+  "10784ea7": {
+   "host_frames": 900,
+   "qnx_frames": 900,
+   "decision_mismatch": 0,
+   "say_mismatch": 0,
+   "max_abs_p_diff": 0.0,
+   "first_mode_mismatch_frame": null,
+   "clear_frames_host": 50,

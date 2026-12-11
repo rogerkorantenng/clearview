@@ -1,0 +1,8 @@
+Thu Dec 10 23:13:16 UTC 2026
+mode=watching blind="" missing="Two structures" intent=0 degraded=0 frame=328 late=0 timeouts=313
+  729120 cv-gate                  1101
+  729121 cv-scope                 1103
+  729122 cv-ham                   1104
+  729123 cv-voice                 1106
+  729124 cv-reader                1102
+ 1048607 cv-monitor               1105

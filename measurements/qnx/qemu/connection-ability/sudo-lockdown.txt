@@ -1,0 +1,24 @@
+uid=1000(qnxuser) gid=1000(qnxuser) groups=1000(qnxuser),36(screen)
+== sudo -n true
+sudo: a password is required
+rc=1
+== sudo -n /usr/bin/shutdown -S reboot
+sudo: a password is required
+rc=1
+== sudo -n reboot
+sudo: a password is required
+rc=1
+== sudo -n -l
+sudo: a password is required
+rc=1
+== su root with password root (pty)
+Password:
+su: Authentication error
+
+== uptime (VM still up)
+bash: line 1: uptime: command not found
+== qnxuser: /usr/bin/shutdown -S reboot (no sudo)
+Error:  Unable to lock process address space.
+rc=1
+still-up
+0

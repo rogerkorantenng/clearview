@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<!-- clearview under its own slm instance on the QNX 8.0 QEMU quick-start image:
+       slm -n /dev/slm-clearview -R 120/min clearview-qemu.slm.xml      (tools/qemu/target/cv-start.sh)
+     The image has no security policy and locks abilities, and <SLM:ability> is refused there
+     ("Unable to apply abilities"), so each component is started through `on`, which execs in
+     place (slm watches the real process): `-u` drops to the component's own uid, `-A` grants
+     only the abilities a non-root process lacks for what it does.
+     -R 120/min and backoff 1 s: slm's default (2/min) abandons a component that crashes
+     three times in a minute, which the fault drill does on purpose.
+     No <SLM:depend>: with it, slm restarted cv-scope and cv-reader each time it restarted
+     cv-gate and left the old readers running (five at once in the first fault drill). The
+     order is kept by waitfor, and scope and reader wait for the gate on their own.
+     __UNIT__ is the camera unit (2 = SAGES e60de21a, 3 = Cholec80 v39 clip applier). -->
+<SLM:system>
+
+  <SLM:component name="cv-gate">
+    <SLM:command>/proc/boot/on</SLM:command>
+    <SLM:args>-A pathspace,allow,nonroot -A public_channel,allow,nonroot __PRIOABLE_GATE__ -u 1101:521 /data/clearview/bin/cv-gate --prio 40 --stale-ms 400 --max-age-ms 250</SLM:args>
+    <SLM:waitfor wait="pathname" polltime="20:5000">/dev/clearview/state</SLM:waitfor>
+    <SLM:repair backoff="1">restart</SLM:repair>
+  </SLM:component>
+
+  <SLM:component name="cv-scope">
+    <SLM:command>/proc/boot/on</SLM:command>
+    <SLM:args>-A public_channel,allow,nonroot __PRIOABLE_SCOPE__ -u 1103:521 /data/clearview/bin/cv-scope --camera __UNIT__ --size 854x480 --prio 30</SLM:args>
+    <SLM:waitfor wait="pathname" polltime="20:10000">/var/run/clearview/scope.ep</SLM:waitfor>
+    <SLM:repair backoff="1">restart</SLM:repair>
+  </SLM:component>
+
+  <SLM:component name="cv-voice">
+    <SLM:command>/proc/boot/on</SLM:command>
+    <SLM:args>__PRIOABLE_VOICE__ -u 1106:521 /data/clearview/bin/cv-voice --prio 35 --audio-driver dummy --wav-log /data/clearview/runs/voice</SLM:args>
+    <SLM:repair backoff="1">restart</SLM:repair>
+  </SLM:component>
+
+  <SLM:component name="cv-reader">
+    <SLM:command>/proc/boot/on</SLM:command>
+    <SLM:args>-A public_channel,allow,nonroot __PRIOABLE_READER__ -u 1102:521 /data/clearview/bin/cv-reader --model /data/clearview/share/clearview_reader.onnx --threads 2 --prio 25</SLM:args>
+    <SLM:repair backoff="1">restart</SLM:repair>
+  </SLM:component>
+
+</SLM:system>

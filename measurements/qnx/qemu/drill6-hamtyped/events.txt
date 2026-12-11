@@ -1,0 +1,21 @@
+161062209465 start
+225377739179 at-onset not-clear
+225441921581 camera-stall-begin 1
+229484423408 camera-stall-end 1
+301132465972 at-onset not-clear
+301185685757 frozen-begin 1
+307236479175 frozen-end 1
+379375170367 at-onset not-clear
+379410561082 reader-slow-begin 1
+383479667283 reader-slow-end 1
+455321912305 at-onset not-clear
+455362687029 reader-crash 1 pid=2170923
+530967537134 at-onset not-clear
+531007882589 reader-hang 1 pid=46346283
+539056042796 reader-hang-check 1 newpid=57688107
+610250619828 at-onset not-clear
+610285830035 gate-hang 1 pid=2170921
+618324010919 gate-hang-check 1 newpid=68976685
+691669744539 at-onset not-clear
+691704520652 gate-kill 1 pid=68976685
+703739839516 end

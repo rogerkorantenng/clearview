@@ -1,0 +1,6 @@
+# tools/qemu/cv_rcvid_probe.c, qcc -Vgcc_ntox86_64, run as root on the QSTI VM (QNX 8.0 x86_64), 2026-12-10
+rounds 5000
+old rcvid == new rcvid: 0
+reply to old rcvid: ok 0, ESRCH 5000, other 0
+client's next send got STALE: 0, FRESH: 5000, send errors 0
+RESULT: PASS (stale replies never delivered)

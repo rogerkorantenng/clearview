@@ -1,0 +1,27 @@
+  266262   1 sensor              10r        521
+  266262   2 sensor              10r        521
+  266262   3 sensor              10r        521
+  266262   4 sensor              30r        521
+  266262   5 sensor              30r        521
+  266262   6 sensor              30r        521
+  266262   7 sensor              11r        521
+  266262   8 sensor              11r        521
+  266262   9 sensor              11r        521
+  266262  10 sensor              29r        521
+ 1093668   1 ham                 40r          0
+ 1093668   3 ham                253r          0
+ 1093668   4 ham                253r          0
+ 1093668   5 ham                 10r          0
+ 1093668   6 ham                 10r          0
+ 1093668   7 ham                 10r          0
+ 1093668   8 ham                 10r          0
+ 1093668   9 ham                 40r          0
+ 1110053   1 ham                 10r          0
+ 1835052   1 cv-gate             40f       1101
+ 1835052   2 cv-gate             10r       1101
+ 1835053   1 cv-scope            30f       1103
+ 1835053   2 cv-scope            10r       1103
+ 1835053   3 cv-scope            10r       1103
+ 1835054   1 cv-reader           10f       1102
+ 1835054   2 cv-reader           10f       1102
+16904240   1 cv-state            70f          0

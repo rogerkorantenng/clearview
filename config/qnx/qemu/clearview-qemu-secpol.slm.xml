@@ -1,0 +1,47 @@
+<!-- clearview on the quick-start image with the security policy pushed (load-policy.sh).
+     Same components as clearview-qemu.slm.xml, but SLM itself runs in cv_slm_t and starts each
+     component directly in its own type and uid (SLM refuses untyped components once a policy is in).
+     __UNIT__ is the camera unit. -->
+<SLM:system>
+  <SLM:component name="cv-gate">
+    <SLM:command>/data/clearview/bin/cv-gate</SLM:command>
+    <SLM:args>--prio 40 --stale-ms 400 --max-age-ms 250</SLM:args>
+    <SLM:user>1101:521</SLM:user>
+    <SLM:type>cv_gate_t</SLM:type>
+    <SLM:waitfor wait="pathname" polltime="20:5000">/dev/clearview/state</SLM:waitfor>
+    <SLM:repair backoff="1">restart</SLM:repair>
+  </SLM:component>
+  <SLM:component name="cv-scope">
+    <SLM:command>/data/clearview/bin/cv-scope</SLM:command>
+    <SLM:args>--camera __UNIT__ --size 854x480 --prio 30</SLM:args>
+    <SLM:user>1103:521</SLM:user>
+    <SLM:type>cv_scope_t</SLM:type>
+    <SLM:waitfor wait="pathname" polltime="20:10000">/var/run/clearview/scope.ep</SLM:waitfor>
+    <SLM:repair backoff="1">restart</SLM:repair>
+  </SLM:component>
+  <SLM:component name="cv-hambroker">
+    <!-- Beats HAM for the reader (cv_reader_t has no HAM access). uid 1104, gid 521 = HAM's group. -->
+    <SLM:command>/data/clearview/bin/cv-ham</SLM:command>
+    <SLM:args>--broker 26</SLM:args>
+    <SLM:user>1104:521</SLM:user>
+    <SLM:type>cv_ham_t</SLM:type>
+    <SLM:waitfor wait="pathname" polltime="20:5000">/var/run/clearview/hb.ep</SLM:waitfor>
+    <SLM:repair backoff="1">restart</SLM:repair>
+  </SLM:component>
+  <SLM:component name="cv-voice">
+    <!-- The image has io-snd but no audio hardware driver: SDL's dummy driver keeps the device timing and drops the samples,
+         and every line is also kept as a WAV in runs/voice (made by cv-start.sh, owned by 1106). -->
+    <SLM:command>/data/clearview/bin/cv-voice</SLM:command>
+    <SLM:args>--prio 35 --audio-driver dummy --wav-log /data/clearview/runs/voice</SLM:args>
+    <SLM:user>1106:521</SLM:user>
+    <SLM:type>cv_voice_t</SLM:type>
+    <SLM:repair backoff="1">restart</SLM:repair>
+  </SLM:component>
+  <SLM:component name="cv-reader">
+    <SLM:command>/data/clearview/bin/cv-reader</SLM:command>
+    <SLM:args>--model /data/clearview/share/clearview_reader.onnx --threads 2 --prio 25 --hb-broker</SLM:args>
+    <SLM:user>1102:521</SLM:user>
+    <SLM:type>cv_reader_t</SLM:type>
+    <SLM:repair backoff="1">restart</SLM:repair>
+  </SLM:component>
+</SLM:system>

@@ -1,0 +1,149 @@
+{
+ "model": "clearview_reader.onnx",
+ "ort": "1.31.1",
+ "when": "2026-11-05 17:31",
+ "endoscapes": {
+  "two_structures": {
+   "frames": 1799,
+   "videos": 40,
+   "positives": 423,
+   "balanced_accuracy": 0.676510356534169,
+   "bacc_ci95": [
+    0.5981232148838892,
+    0.7641956245347339
+   ],
+   "sensitivity": 0.6052009456264775,
+   "specificity": 0.7478197674418605,
+   "average_precision": 0.4954144677575482,
+   "always_no_bacc": 0.5
+  },
+  "triangle": {
+   "frames": 1799,
+   "videos": 40,
+   "positives": 302,
+   "balanced_accuracy": 0.6695919432684354,
+   "bacc_ci95": [
+    0.609138479099992,
+    0.7396741128216188
+   ],
+   "sensitivity": 0.48013245033112584,
+   "specificity": 0.8590514362057449,
+   "average_precision": 0.4458406485482409,
+   "always_no_bacc": 0.5
+  },
+  "plate": {
+   "frames": 1799,
+   "videos": 40,
+   "positives": 501,
+   "balanced_accuracy": 0.6925055897450092,
+   "bacc_ci95": [
+    0.6104727802086751,
+    0.7550017367904779
+   ],
+   "sensitivity": 0.6207584830339321,
+   "specificity": 0.7642526964560863,
+   "average_precision": 0.4990859341726921,
+   "always_no_bacc": 0.5
+  },
+  "mean_balanced_accuracy": 0.6795359631825378,
+  "mean_average_precision": 0.48011368349282707,
+  "tool_head_fires_on_cvs_frames": {
+   "clipper": 0.06392440244580322,
+   "scissors": 0.0005558643690939411
+  }
+ },
+ "sages": {
+  "two_structures": {
+   "frames": 3870,
+   "videos": 215,
+   "positives": 443,
+   "balanced_accuracy": 0.635049905774157,
+   "bacc_ci95": [
+    0.5940480898776811,
+    0.67456837824834
+   ],
+   "sensitivity": 0.49887133182844245,
+   "specificity": 0.7712284797198716,
+   "average_precision": 0.25795450168212863,
+   "always_no_bacc": 0.5
+  },
+  "triangle": {
+   "frames": 3870,
+   "videos": 215,
+   "positives": 975,
+   "balanced_accuracy": 0.6141384349674506,
+   "bacc_ci95": [
+    0.5807795015377345,
+    0.6447499980389388
+   ],
+   "sensitivity": 0.7712820512820513,
+   "specificity": 0.45699481865284974,
+   "average_precision": 0.45162761301115506,
+   "always_no_bacc": 0.5
+  },
+  "plate": {
+   "frames": 3870,
+   "videos": 215,
+   "positives": 445,
+   "balanced_accuracy": 0.651559091281883,
+   "bacc_ci95": [
+    0.5952494575682554,
+    0.6988730348139615
+   ],
+   "sensitivity": 0.6134831460674157,
+   "specificity": 0.6896350364963504,
+   "average_precision": 0.28365603955324675,
+   "always_no_bacc": 0.5
+  },
+  "mean_balanced_accuracy": 0.6335824773411636,
+  "mean_average_precision": 0.3310793847488435,
+  "tool_head_fires_on_cvs_frames": {
+   "clipper": 0.03591731266149871,
+   "scissors": 0.003875968992248062
+  }
+ },
+ "cholec80": {
+  "clipper": {
+   "frames": 1647,
+   "videos": 1,
+   "positives": 137,
+   "balanced_accuracy": 0.5072992700729927,
+   "bacc_ci95": [
+    0.5072992700729927,
+    0.5072992700729927
+   ],
+   "sensitivity": 0.014598540145985401,
+   "specificity": 1.0,
+   "average_precision": 0.41105188421467503,
+   "always_no_bacc": 0.5
+  },
+  "scissors": {
+   "frames": 1647,
+   "videos": 1,
+   "positives": 41,
+   "balanced_accuracy": 0.5121951219512195,
+   "bacc_ci95": [
+    0.5121951219512195,
+    0.5121951219512195
+   ],
+   "sensitivity": 0.024390243902439025,
+   "specificity": 1.0,
+   "average_precision": 0.2835254308752671,
+   "always_no_bacc": 0.5
+  },
+  "clipper_onset": {
+   "episodes": 8,
+   "detected": 2,
+   "missed": 6,
+   "median_delay_s": 35.0,
+   "p90_delay_s": 55.8
+  },
+  "scissors_onset": {
+   "episodes": 2,
+   "detected": 1,
+   "missed": 1,
+   "median_delay_s": 25.0,
+   "p90_delay_s": 25.0
+  }
+ }
+}

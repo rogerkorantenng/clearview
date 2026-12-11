@@ -1,0 +1,13 @@
+error: type 'cv_reader_t' cannot be allowed to connect to type 'cv_gate_t' as it is relabeled
+    connecting of type 'cv_reader_t' to 'cv_gate_t' occurred in:
+        config/qnx/clearview.secpol:61:37
+    relabeling of type 'cv_gate_t' occurred in:
+        config/qnx/clearview.secpol:52:45
+        config/qnx/clearview.secpol:53:46
+error: type 'ham_t' cannot be allowed to connect to type 'cv_gate_t' as it is relabeled
+    connecting of type 'ham_t' to 'cv_gate_t' occurred in:
+        config/qnx/clearview.secpol:84:31
+    relabeling of type 'cv_gate_t' occurred in:
+        config/qnx/clearview.secpol:52:45
+        config/qnx/clearview.secpol:53:46
+2 errors, 0 warnings

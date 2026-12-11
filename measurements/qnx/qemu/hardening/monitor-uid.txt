@@ -1,0 +1,7 @@
+Thu Dec 10 10:57:16 UTC 2026
+     pid        uid sibling name               prio
+ 4845599       1105   16386 135186 188437 245777 286744 294938 385046 606237 667671 667684 835626 8397212064412 cv-monitor           8r
+ 4845599       1105   16386 135186 188437 245777 286744 294938 385046 606237 667671 667684 835626 8397212064412 cv-monitor           8r
+     pid type             name                                                                             
+ 4845599 cv_monitor_t     data/clearview/bin/cv-monitor                                                    
+nrw-r-----  3 1103 sensor 9838656 2026-12-10 08:52 /dev/shmem/clearview.frames

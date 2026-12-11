@@ -1,0 +1,14 @@
+{"t": 1796883609.78871, "kind": "sync", "who": "", "text": "{\"wall\": 1796883609.6974788, \"rtt\": 0.18237900733947754, \"mono_ns\": \"550060297130\"}"}
+{"t": 1796883609.7898839, "kind": "grab-start", "who": "", "text": "reboot"}
+{"t": 1796883609.789943, "kind": "cmd", "who": "root", "text": "shutdown -S reboot"}
+{"t": 1796883610.0628042, "kind": "out", "who": "root", "text": "8\nConnection to 127.0.0.1 closed by remote host."}
+{"t": 1796883620.4032953, "kind": "info", "who": "", "text": "root SSH answered and /dev/clearview/status exists 10.3 s after the reboot command"}
+{"t": 1796883620.4033453, "kind": "cmd", "who": "root", "text": "date; pidin -f a_n | grep -E 'cv_|ham_t'; ls /proc/ham"}
+{"t": 1796883620.6499507, "kind": "out", "who": "root", "text": "Thu Dec 10 06:20:19 UTC 2026\n  565277 ham_t            data/clearview/bin/ham                                                           \n  581662 ham_t            data/clearview/bin/ham                                                           \n  602140 cv_slm_t         proc/boot/slm                                                                    \n  614432 cv_gate_t        data/clearview/bin/cv-gate                                                       \n  614433 cv_scope_t       data/clearview/bin/cv-scope                                                      \n  614434 cv_ham_t         data/clearview/bin/cv-ham                                                        \n  614435 cv_reader_t      data/clearview/bin/cv-reader                                                     \n  737311 cv_monitor_t     data/clearview/bin/cv-monitor                                                    \ncv-gate-hb\ncv-reader\ncv-reader-hb"}
+{"t": 1796883620.6500177, "kind": "cmd", "who": "qnxuser", "text": "sudo -n true; bin/cv-spin 1 63 2"}
+{"t": 1796883622.8005443, "kind": "out", "who": "qnxuser", "text": "cv-spin: uid 1000, 1 threads at FIFO 63 for 2 s\ncv-spin: thread wants FIFO 63: Operation not permitted, runs at 10 (other)\nsudo: a password is required"}
+{"t": 1796883622.800614, "kind": "cmd", "who": "root", "text": "cat /dev/clearview/status"}
+{"t": 1796883623.0336528, "kind": "out", "who": "root", "text": "mode=clear blind=\"\" missing=\"\""}
+{"t": 1796883643.1393867, "kind": "grab-stop", "who": "", "text": ""}
+{"t": 1796883643.3075216, "kind": "sync", "who": "", "text": "{\"wall\": 1796883643.2234786, \"rtt\": 0.16802453994750977, \"mono_ns\": \"31662811651\"}"}
+{"t": 1796883643.3075573, "kind": "done", "who": "", "text": "reboot"}
